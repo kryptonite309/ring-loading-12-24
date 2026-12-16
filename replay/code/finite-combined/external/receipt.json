@@ -1,0 +1,64 @@
+{
+  "manifest": "b3075f16243e0ccd2c51f3d8506301f0e3d4ac659b9907ced6618d5750ed55c4",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "checker": "nanoda_bin 0.4.17",
+  "tool_sha256": {
+    "leanexport": "8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5",
+    "nanoda_bin": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "kernel_replay": true,
+  "entry": "C95",
+  "roots": [
+    "C95.Ring.sequence_six_iff",
+    "C95.Ring.sequence_seven_iff",
+    "C95.Ring.peak_boundary",
+    "C95.Ring.edge_boundary",
+    "C95.Ring.peak_four_to_thirteen",
+    "C95.Ring.peak_fourteen_to_fifteen",
+    "C95.Ring.PeakBoundAt.sixteen",
+    "C95.Ring.PeakBoundAt.twentyFour",
+    "C95.Ring.Lower.Graph14.optimal_count",
+    "C95.Ring.Lower.Graph16.optimal_count",
+    "C95.Ring.Lower.Graph24.optimal_count",
+    "C95.Ring.Lower.realization24"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "export_meta": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "version": "4.36.0"
+    }
+  },
+  "lines": 2952748,
+  "bytes": 157467969,
+  "export_sha256": "1a716499292242b4ce879632eb2e575750853b5fa1032240c0e71dd4ebc6de91",
+  "declarations": 13176,
+  "statements_sha256": "7b8e95d7dc1447cc9dd0d4baf32c7de746f508dc1c6d298ec6b88d79d4036e18",
+  "negative_controls": {
+    "last_theorem_id": 219082,
+    "before": 2721207,
+    "after": 2720711,
+    "forbidden": {
+      "status": 1,
+      "diagnostic": "unpermitted axiom \"propext\""
+    },
+    "incorrect": {
+      "status": 101,
+      "diagnostic": "assertion failed: self.def_eq(u, v)"
+    }
+  },
+  "checker_config_sha256": "de175b2b6530a24c00be8ea9dd07f819b4b5ee4d7bdee8eac7aa66577242969d",
+  "replay_sha256": "42537407f4c2a67c839a42cf5299778485708303c5b9aa6dc7c5e7bc6c2c3912"
+}

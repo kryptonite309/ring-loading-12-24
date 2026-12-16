@@ -1,0 +1,10 @@
+C95.Ring.sequence_eight_iff {c : ℝ} : C95.Ring.SequenceBoundAt 8 c ↔ 11 / 10 ≤ c
+'C95.Ring.sequence_eight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Ring.edge_sixteen_to_seventeen {n : ℕ} {c : ℝ} (lo : 16 ≤ n) (hi : n ≤ 17) : C95.Ring.EdgeBoundAt n c ↔ 11 / 10 ≤ c
+'C95.Ring.edge_sixteen_to_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Ring.peak_sixteen_to_seventeen {n : ℕ} {c : ℝ} (lo : 16 ≤ n) (hi : n ≤ 17) : C95.Ring.PeakBoundAt n c ↔ 11 / 10 ≤ c
+'C95.Ring.peak_sixteen_to_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Ring.prefix_eight (u v : Fin 8 → ℝ) (hu : ∀ (i : Fin 8), 0 ≤ u i) (hv : ∀ (i : Fin 8), 0 ≤ v i)
+  (hcap : ∀ (i : Fin 8), u i + v i ≤ 1) :
+  ∃ z, (∀ (i : Fin 8), z i = -u i ∨ z i = v i) ∧ ∀ (k : Fin 9), |2 * ∑ i with ↑i < ↑k, z i - ∑ i, z i| ≤ 11 / 10
+'C95.Ring.prefix_eight' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1519 @@
+\documentclass[nohypdvips,hidelinks,oneeqnum,onethmnum,onetabnum,onefignum]{siamart251216}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsfonts,amssymb,booktabs}
+\hypersetup{pdftitle={The smallest rings attaining large load gaps},pdfauthor={Jiarui Xu},pdfsubject={Working paper, 16 December 2026},hidelinks,bookmarksnumbered=true}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\makeatletter
+\newenvironment{tabhere}{\par\addvspace{10pt}\begin{center}\begin{minipage}{\linewidth}\def\@captype{table}%
+\setlength{\abovecaptionskip}{0pt}\setlength{\belowcaptionskip}{5pt}\small\centering}
+{\end{minipage}\end{center}\par\addvspace{8pt}}
+\makeatother
+\newcommand{\sect}[1]{\par\smallskip\noindent\textbf{#1.}\enspace\ignorespaces}
+\newcommand{\brk}{\clearpage}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\setlength{\footskip}{23pt}
+\makeatletter
+\def\ps@workingpaper{%
+  \let\@oddhead\@empty\let\@evenhead\@empty
+  \def\@oddfoot{\footnotesize\upshape Working paper \enspace$\cdot$\enspace 16 December 2026\hfil\thepage}%
+  \let\@evenfoot\@oddfoot}
+\makeatother
+\headers{The smallest rings attaining large load gaps}{Jiarui Xu}
+\title{The smallest rings attaining large load gaps}
+\author{Jiarui Xu}
+\begin{document}
+\maketitle\thispagestyle{workingpaper}
+\begin{abstract}
+On an undirected cycle, compare the smallest peak link load with
+and without permission to split each demand between the two available
+arcs. Normalize the difference by the maximum demand.
+We show that the minimum number of vertices needed to attain
+$9/8$ is twenty-four. In the associated discrepancy problem the
+minimum length is twelve. The proof uses an upper bound of
+$11/10$ for all real inputs of length eleven and a twenty-four-vertex
+network with twenty-one positive demands. A gap greater than one
+first occurs on fourteen vertices, where the sharp bound is $19/18$.
+It rises to $11/10$ at sixteen vertices and stays there through
+twenty-three. The exact constant on twenty-four and twenty-five
+vertices is $9/8$, as is the sequence constant at length twelve.
+We classify all maximizing seven-pair inputs. Up to symmetry and scale there is one width vector and
+the splits form a rectangle and two line segments. A gap above one
+at this length requires at least five distinct sizes, and exactly two cyclic
+rank orders of the four smallest widths are possible. The proof
+uses linear inequalities over a continuous domain and an integer
+checker that reconstructs every branch. A separate construction realizes score
+$9/8$ at every even length from twelve onward using nondegenerate
+pairs and a free real parameter for each two extra positions.
+\end{abstract}
+\begin{keywords}
+Ring loading, unsplittable routing, linear discrepancy, integer certificates, extremal instances
+\end{keywords}
+\begin{MSCcodes}
+90C35, 90C27, 05C21
+\end{MSCcodes}
+
+\section{Introduction}
+
+A fractional routing can be significantly easier to implement in
+an optimization model than in the network it represents. In a cycle
+the choice for each unsplittable demand is binary. The load on each
+edge nevertheless depends on all these choices. Schrijver, Seymour
+and Winkler~\cite{ssw1998} proposed measuring the price of the
+restriction by the increase in peak load, in units of the largest
+demand. An important distinction for small examples is that a large
+rounding loss for one fractional solution does not by itself certify
+a large gap between the two optima.
+
+Let $L^*$ and $L$ be the optimum fractional and integral peak loads
+of an instance with largest positive demand $D$. For $n\ge3$ let
+\[
+ B_n=\sup\{(L-L^*)/D:\text{instances on an undirected $n$-cycle}\}.
+\]
+The paired sequence problem has inputs $W=((u_j,v_j))_{j=1}^m$
+of real numbers with
+$u_j,v_j\ge0$ and $d_j=u_j+v_j\le1$.
+Given $z_j\in\{-u_j,v_j\}$ write $p_k=\sum_{j\le k}z_j$, $p_0=0$.
+Define
+\begin{equation}\label{eq:sequence}
+ A(W)=\min_z\max_{0\le k\le m}|2p_k-p_m|,
+ \qquad C_m=\max_W A(W).
+\end{equation}
+The objective is continuous on a compact product of triangles.
+The cuts at $0$ and $m$ have opposite values. One of them must be
+retained. Set $C_0=0$. Appending a zero pair shows that $C_m$ is
+nondecreasing.
+
+\begin{theorem}\label{thm:table}
+The following are exact values. Each supremum for the network
+problem in the table is attained with positive integer demands on
+distinct unordered pairs of vertices. The same $B_n$ is the least
+coefficient guaranteeing a simultaneous load increase of at most
+$B_nD$ on each edge when rounding any given fractional routing.
+\[
+\begin{array}{c|ccccc}
+ m&1&2\text{--}6&7&8\text{--}11&12\\ \hline
+ C_m&1/2&1&19/18&11/10&9/8\\[3pt]
+ n&3&4\text{--}13&14\text{--}15&16\text{--}23&24\text{--}25\\ \hline
+ B_n&1/2&1&19/18&11/10&9/8
+\end{array}
+\]
+\end{theorem}
+
+\begin{theorem}\label{thm:minimum}
+The least $m$ for which $C_m\ge9/8$ is twelve and the least $n$
+for which $B_n\ge9/8$ is twenty-four. Equality with $9/8$ is
+possible at these sizes, including on a network with three
+different demand sizes.
+\end{theorem}
+
+The twelve-pair input is due to D\"aubel~\cite{daebel12}.
+The minimum-length assertion answers the question accompanying
+that construction. The network assertion additionally requires
+a realization on the same twenty-four endpoints that preserves
+the lower bound when all demands can be rerouted. The proof of
+minimality requires no upper bound at length twelve. We include
+the separate computation at this length to decide the exact value.
+
+The upper bounds on the sequence problem use a computer-assisted
+proof over all real inputs. The network lower bounds use small
+instances whose optimum can be checked independently of that proof.
+For example, on fourteen vertices the sum of the minimum possible
+edge contributions is $469$. A fractional routing attains the
+average $469/14=67/2$ on every edge. Every unsplit routing has an
+edge of load at least $43$, and one attains this bound. The maximum
+demand is $9$. Thus $(43-67/2)/9=19/18$. With at most thirteen
+vertices even this modest excess over one is impossible.
+
+The width classification in Section~\ref{sec:ranks} sharpens
+the first strict increase in two directions. It gives an inverse
+description at equality, and off equality the two surviving orders
+have different sharp bounds. Section~\ref{sec:real} realizes both
+by actual networks.
+A block construction in Section~\ref{sec:hard-blocks} preserves
+the exact score $9/8$ under insertions and component interchanges.
+Section~\ref{sec:cut-selection} determines the worst score when a
+specified subset of cuts is tested. This distinction matters for
+reproducing the public search problem.
+
+\section{From routing to signed choices}\label{sec:routing}
+
+An instance specifies a nonnegative demand for each unordered pair
+of distinct vertices. A link is an undirected edge, with load equal
+to the sum of the amounts traversing it in either direction.
+A fractional routing assigns each demand to the two arcs joining
+its endpoints, in nonnegative parts summing to that demand.
+In an integral routing each demand uses a single arc, even when
+the demand size is a noninteger. A demand is split if both parts
+are positive.
+
+\begin{lemma}[Crossing reduction {\cite{ssw1998,sku2016}}]\label{lem:cross}
+For every $n\ge3$,
+\[
+                   B_n\le C_{\lfloor n/2\rfloor}.
+\]
+\end{lemma}
+\begin{proof}
+Start with any fractional routing. Among routings with no greater
+load on any edge, choose one with the fewest split demands. If two split pairs do not have four distinct alternating
+endpoints on the circle, choose an arc of each so that the two arcs
+are edge-disjoint. This works also when the pairs share an endpoint.
+Increase the amount on each chosen arc by the same positive number
+and decrease that on each complementary arc accordingly. The loads
+are unchanged on the chosen arcs and decrease on all other edges.
+Stop when one pair is no longer split. This contradicts minimality.
+
+Thus the split pairs have distinct endpoints and cross pairwise.
+There are $m\le\lfloor n/2\rfloor$ of them. If $m=0$ the claim
+holds directly. Otherwise their cyclic order can be written as
+$s_1,\ldots,s_m,t_1,\ldots,t_m$ with $s_i$ paired to $t_i$.
+Indeed, cutting at the endpoints of one pair puts one endpoint
+of every other pair on each side, and crossing forces the two
+orders to agree.
+
+Write $D u_j$ for the amount on the clockwise arc from $s_j$ to
+$t_j$ and $D v_j$ for the amount on its complement. Rounding
+changes the former by $D z_j$ and the latter by $-D z_j$.
+On the segment immediately following $s_k$ the net change divided
+by $D$ is $2p_k-p_m$. On the segment following $t_k$ its sign
+is reversed. The other demands stay fixed. An optimal choice
+in~\eqref{eq:sequence} therefore raises no load by more than
+$D C_m$ above its initial value. Starting with an optimal fractional
+routing proves the claim. For the converse comparison of coefficients,
+any simultaneous edge bound holds in particular for an optimal
+fractional routing, so its coefficient is at least $B_n$.
+\end{proof}
+
+The reverse task is to realize a prescribed obstruction as an
+optimum gap. The proof of Lemma~\ref{lem:cross} does not establish
+that implication. In particular, a new demand used to equalize
+loads can take its long arc when the integral solution is
+optimized. D\"aubel~\cite[Lemma~7]{daeu2022} treats this problem
+in general by adding vertices. We keep the cycle size fixed and
+check both directions of every auxiliary demand.
+
+A cycle can always be enlarged by subdividing an edge and introducing
+no new demand at the new vertex. The two resulting edges have
+identical load in every routing. In particular $B_{n+1}\ge B_n$.
+A single unit demand on a triangle has fractional and integral optima
+$1/2$ and $1$. The sequence of one pair has
+$A(W)=\min(u_1,v_1)\le1/2$. On a four-cycle put a unit demand on
+each opposite pair. Splitting each evenly gives load one everywhere.
+Any two unsplit paths share an edge, giving optimum two. The
+corresponding sequence of two pairs $(1/2,1/2)$ has score one
+for all four choices. These examples start the two rows of
+Theorem~\ref{thm:table}.
+
+\section{Previous bounds and finite search}\label{sec:rl-prior}
+
+Schrijver, Seymour and Winkler~\cite[Sections~5 and~7]{ssw1998}
+introduced the sequence constant in their study of ring routing.
+They obtained the bounds $101/100$ and $3/2$ on this constant.
+Skutella~\cite{sku2016} raised the lower bound to $11/10$, exhibited
+a ring with that gap, and lowered the upper bound to $19/14$.
+D\"aubel~\cite{daeu2022} lowered the upper bound to $13/10$.
+Two December 2026 manuscripts report $5/4$ via greedy strip
+walks~\cite{unda2026,uyar2026}. A subsequent manuscript by
+Qian~\cite{qian2026} reports $19999/16000$. A related working
+paper~\cite{winding2026} gives $459/368$ and shares the Lean file
+\texttt{C95/Routing.lean} implementing the crossing reduction.
+A subsequent working paper gives $249/200$~\cite{xu249}.
+The finite bounds here use none of these estimates.
+
+Georgiev et al.~\cite[Problem~6.61]{ggtw2025} reported a
+fifteen-pair search result of at least $1.119$. Yadav~\cite{yadav2026}
+gave an exact fifteen-pair example at $47/42$. The fourteen-pair
+certificate of Maks23~\cite{maks23} attains $9/8$.
+D\"aubel~\cite{daebel12} gave a twelve-pair example with the
+same value and noted that its minimality was unknown.
+For explicit ring constructions at this value see also
+\cite{rozetyp2026,nguyen2026}.
+
+For fixed widths $d_i=u_i+v_i$, let $w_i=u_i/d_i$ if $d_i>0$
+and $w_i=0$ otherwise. Put $B_{ki}=1$ for $i\le k$ and
+$B_{ki}=-1$ otherwise. Maximizing over the splits at fixed widths
+is precisely the linear discrepancy of $B\operatorname{diag}(d)$
+in the convention of Li and Nikolov~\cite[Eq.~(1)]{linik2020}.
+Indeed, the vector of cut values for $q\in\{0,1\}^m$ is
+$B\operatorname{diag}(d)(q-w)$. Their proof of Lemma~7 fixes a
+signed witnessing row for each rounding and uses a linear program
+to bound the bit complexity of a worst fractional point.
+Here the widths are optimized as well.
+
+D\"aubel~\cite[Section~4 of the preprint]{daeu2022} used mixed
+integer programming, extrema at turns and a minimum-entry
+normalization. The reported numerical upper bounds for two through
+six pairs and for seven pairs are $1+\varepsilon$ and
+$19/18+\varepsilon$ respectively, with
+$\varepsilon\le 5\cdot10^{-6}$. Recent public computational
+notes~\cite{shoal9,shoal12} propose exact bounds through ten
+pairs by branching on a highest turn and checking integer identities
+against the original path constraints. In particular,
+\cite{shoal12} uses a shared strict margin, including in the
+comparisons between turns, and combines adjacent small demands.
+The proposed twelve-pair upper bound in~\cite{shoal15} concerns
+two identical blocks of length six. Our computation at twelve
+allows all pairs to vary independently. Only a strict violation is
+stable under every sufficiently small perturbation. Equality
+requires a separate analysis.
+
+\section{A cover of the continuous domain}\label{sec:domain}
+
+Fix a threshold $T=P/Q$, with positive integers $P,Q$.
+The proposition to be excluded is
+\[
+ \exists W\quad \forall z\quad
+       \max_{1\le k\le m}|2p_k-p_m|>T .
+\]
+A strict inequality is essential. An optimum equal to $T$ is allowed
+to lie on several faces of the input domain at once. We use $P,Q$
+as integer parameters in the next two sections. They are unrelated
+to the two short blocks used in Section~\ref{sec:hard-blocks}.
+
+\subsection{Reduction to open cells}
+
+Put $D_k=2p_k-p_m$ and extend a signed word by
+$z_{j+m}=-z_j$. Then $D_{k+m}=-D_k$. Moving the first pair to
+the end and swapping its entries sends $z_1$ to $-z_1$ at the end
+and cyclically shifts this extended word. Reversing the list reverses
+and negates its cuts. Swapping the two entries in every pair negates
+the word. These bijections preserve the score.
+
+If a strict counterexample exists, a sufficiently small perturbation
+gives another with both entries of every pair positive, all widths
+strictly below one, and the $2m$ entries and the $m$ widths separately
+distinct. We can also avoid every tie between the signed peaks defined
+below, simultaneously for all words and all symmetries. To see this,
+first move slightly into the interior by continuity. Two different
+cuts among $1,\ldots,m$ differ in the signs on a nonempty proper
+interval of coordinates. Their coefficient vectors remain distinct
+even after independent overall sign changes. Thus the excluded
+equalities belong to a finite union of proper hyperplanes. Continuity is needed at
+a single input. No uniform margin over different inputs is assumed.
+
+Place the smallest entry at $u_1$ by a signed rotation and, if needed,
+a global interchange. Reversing about this first position exchanges
+the widths of its two neighbors while retaining $u_1$. Explicitly,
+reverse the list and move its first $m-1$ pairs to the end with swaps.
+Hence we can require $d_m<d_2$ for $m\ge3$.
+
+\begin{lemma}[A quantitative contraction]\label{lem:contract}
+Suppose $m\ge2$, $C_{m-1}\le B$, and $T=B+\delta$ with
+$\delta\ge0$. Any strict counterexample to $C_m\le T$ satisfies
+\[
+ u_i>\delta,\qquad v_i>\delta,\qquad
+ d_i+d_{i+1}>1+2\delta
+ \quad(1\le i\le m)
+\]
+where the last comparison is cyclic.
+\end{lemma}
+\begin{proof}
+Delete an item with one entry at most $\delta$ and insert the smaller
+choice into a solution of the shorter problem. Each old cut changes
+by at most $\delta$. The two cuts flanking the insertion come from
+one cut of the shorter list. The relation $D_0=-D_m$ also covers an
+end insertion.
+
+If the last comparison fails, rotate the offending neighbors into
+the linear order and replace them by
+\[
+         (u_i+u_{i+1}-\delta,\ v_i+v_{i+1}-\delta).
+\]
+Both entries are nonnegative by the first part and the width is at
+most one. Expand either sign of the replacement to that sign on both
+items. Each exterior cut changes by at most $\delta$. The intervening
+cut is between its two neighbors because the expanded steps have the
+same sign. Both constructions give score at most $B+\delta$.
+\end{proof}
+
+The case $\delta=0$ includes the small-neighbor reduction used
+in~\cite{shoal12}. The positive value used later comes directly from
+the difference between two successive bounds.
+
+\subsection{Selecting a turn}
+
+Write $\sigma_j=-1$ for $z_j=-u_j$ and $\sigma_j=1$ for $z_j=v_j$.
+The turn set and its associated linear forms are
+\begin{equation}\label{eq:turn}
+ \begin{split}
+ J(\sigma)&=\{i:1\le i\le m,\ \sigma_i\ne\sigma_{i+1}\},
+     \qquad \sigma_{m+1}=-\sigma_1,\\
+ F_i(\sigma)&=\sigma_i D_i
+    =\sigma_i\left(\sum_{j\le i}z_j-\sum_{j>i}z_j\right).
+ \end{split}
+\end{equation}
+The number of turns is odd. In the doubled word the cut values rise
+on positive runs and fall on negative runs. The largest absolute
+cut is therefore the largest $F_i(\sigma)$ with $i\in J(\sigma)$.
+In particular the turn at $m$ uses $\sigma_m=\sigma_1$, since the
+word changes sign on continuing into the second period.
+
+For the calculation scale all input coordinates by $Q$ and write
+$s=Q\delta$ in applications of Lemma~\ref{lem:contract}.
+Use $s=0$ if the lemma is not applied. Define $x$ to be the vector
+of $2m$ scaled entries in their original order. All expressions
+$d_i,D_i,F_i$ in the remainder of this section are computed in
+these units. The root consists of strict inequalities
+\begin{equation}\label{eq:base}
+ \begin{aligned}
+ &0<Q,\quad s<u_1,\quad u_1<x_j\quad (2\le j\le2m),\\
+ &d_i<Q\quad(1\le i\le m),\qquad d_m<d_2 .
+ \end{aligned}
+\end{equation}
+The initial tautology fixes the row indices in the implementation.
+When using the shorter bound add $d_i+d_{i+1}>Q+2s$ in cyclic order.
+For every one-turn word add its single inequality $F_i>P$.
+
+At a node select any sign word. In increasing turn order form one
+child for each $i\in J(\sigma)$, adding
+\begin{equation}\label{eq:child}
+        P-F_i<0,\qquad (F_j-F_i)/2<0
+                     \quad(j\in J(\sigma)\setminus\{i\}).
+\end{equation}
+Each comparison has integer coefficients, since two peaks of a
+single word use the same entry of each pair with coefficients
+of magnitude one. There is no need to sample $x$ on a grid.
+
+\begin{proposition}[Coverage]\label{prop:cover}
+If the root is closed by a finite tree whose branch steps are
+\eqref{eq:child} and whose leaves are infeasible systems, then
+$C_m\le P/Q$, subject only to any smaller bound used at the root.
+\end{proposition}
+\begin{proof}
+A strict counterexample would satisfy the root after perturbation and
+orientation. For each selected word its unique highest turn would
+satisfy exactly one child system, including the threshold row.
+Following these choices would lead to a feasible leaf.
+\end{proof}
+
+\section{Integer verification of the cover}\label{sec:certificate}
+
+The order of cases in this calculation is essential only where a
+shorter bound is used. For $m=6,7,8$ we apply no contraction.
+For $m=9,10,11$ we use the preceding bound with $\delta=0$.
+At $m=12$ the difference $9/8-11/10=1/40$ permits a stricter root.
+Take $P=45$, $Q=40$, $s=1$. The smallest side now exceeds one
+and any two consecutive widths sum to more than $42$ in scaled units.
+We describe the checks in sufficient detail to separate the
+mathematical inference from the search heuristic.
+
+\subsection{A certificate at a leaf}
+
+Each row on a path has the form $a_i^\top x+b_i<0$. A certificate
+is a nonempty list of active row indices and positive integers
+$\lambda_i$ such that
+\begin{equation}\label{eq:dual}
+         \sum_i\lambda_i a_i=0,\qquad
+         \sum_i\lambda_i b_i\ge0 .
+\end{equation}
+Adding the indicated strict inequalities gives a contradiction,
+including when the second expression vanishes. A subset of the
+rows suffices. In particular, a contradiction from only the first
+few comparisons in a child also certifies that entire child.
+
+\sect{Finding an identity}
+The search program introduces a common margin $h$, imposing
+$a_i^\top x+b_i+h\le0$. A point in an open cell admits a positive
+margin, by finiteness. The first row bounds the margin by $Q$.
+A floating-point linear program seeks a positive margin or a
+candidate dual vector. At a candidate point, a separate search
+selects a sign word whose score is small. For example, if the
+visited partial sums have extremes $l,H$, the score of any
+completion is at least $H-l$. This helps in selecting a word.
+An inaccurate selection can change the size of a tree. Coverage
+holds for any choice, by Proposition~\ref{prop:cover}.
+
+A proposed contradiction is checked by integer arithmetic on the
+original rows. A second process, described below, receives only the
+choice of words and the identities. Neither checking procedure needs
+a tolerance for near equality. If a search fails, exceeds a resource
+limit or supplies an unverifiable identity, it cannot certify the
+bound.
+
+\subsection{Reconstructing the tree}
+
+Number a word by the integer with bit $j-1$ equal to one when
+$\sigma_j=1$. At the root, enter the rows in~\eqref{eq:base} in
+display order, using the interleaved order $u_1,v_1,\ldots,u_m,v_m$
+for the comparisons with $u_1$. Insert any contraction rows by
+increasing index and then the one-turn rows by increasing word
+number. Row indices are zero based. Each child extends this list
+by its threshold row and its comparisons in increasing order of
+the other turn. Restore the original list on returning from a child.
+
+The checker reads a preorder stream with the following instructions.
+\begin{itemize}
+\item \texttt{B} followed by a word number. The checker computes
+the turns itself. For each turn it adds the entire list of child
+rows, checks exactly one subtree and backtracks.
+\item \texttt{L} followed by a positive count and that many pairs
+of row index and multiplier. Check~\eqref{eq:dual} using only
+currently active rows.
+\item \texttt{F} at a prescribed split depth in the initial pass.
+Record the sequence of words and child indices on the stack. This
+creates one obligation to check the indicated subtree.
+\end{itemize}
+The count after \texttt{L} uses one byte. Other integers use unsigned
+base $128$, low digits first, with the high bit marking continuation.
+The generator emits shortest encodings. The Python sample reader
+requires them. The C++ readers also accept redundant leading zero
+digits within the six-byte limit. They check the decoded integers.
+The count is at most $2m+1$, a multiplier is at most $2^{39}$ and
+every absolute entry, including constants, is at most $45$. Thus
+each partial sum is bounded by $25\cdot 2^{39}\cdot45<2^{50}$,
+well within signed 64-bit arithmetic. The short verifier for the
+three smallest trees uses unbounded Python integers.
+
+The initial pass generates the list of obligations from the checker
+stack. A second pass rebuilds each specified system from the root
+and disallows any further \texttt{F}. The checker rejects a bad
+word, row, count, weight, identity or stream boundary. The driver
+requires every recorded obligation exactly once and accepts only
+completed processes. Thus a prefix length or a claimed child count
+from the searcher cannot erase an unvisited case.
+
+\begin{proposition}\label{prop:replay}
+An accepted run, with its stated shorter bounds, proves the upper
+bound for its length in Table~\ref{tab:run}.
+\end{proposition}
+\begin{proof}
+At a leaf, the reconstructed rows include every row used in
+\eqref{eq:dual}. At a branch, each possible highest turn has one
+verified subtree. Induction first proves infeasibility at every
+recorded obligation, then at the root, where these obligations
+replace the split instructions. Apply Proposition~\ref{prop:cover}.
+\end{proof}
+
+\begin{tabhere}
+\caption{Reconstructed trees. A term is a row used in a leaf identity,
+counted with repetitions. The root pass is included. The first three
+trees are also supplied in full as compressed streams.}
+\label{tab:run}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrcrrr@{}}
+\toprule
+$m$&$P/Q$&Shorter bound&Branches&Leaves&Terms\\
+\midrule
+6&$1/1$&---&395&1\,009&8\,032\\
+7&$19/18$&---&8\,168&25\,999&254\,723\\
+8&$11/10$&---&76\,075&288\,725&3\,185\,891\\
+9&$11/10$&$11/10$&1\,772\,473&8\,094\,795&102\,623\,929\\
+10&$11/10$&$11/10$&54\,425\,418&287\,485\,123&4\,180\,275\,667\\
+11&$11/10$&$11/10$&2\,314\,792\,630&14\,004\,546\,293&230\,209\,210\,381\\
+12&$45/40$&$11/10$&21\,327\,016\,279&136\,741\,623\,055&2\,400\,500\,757\,981\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+For lengths eight through twelve the two processes used split depths
+$3,4,4,5,6$, respectively. They agreed on all $192$, $1\,083$,
+$2\,367$, $17\,570$ and $203\,538$ prefix keys, on the branch and
+leaf counts for each key,
+and on the deepest level of each subtree after accounting for the
+leaf level. The counts are reproducibility checks. The proof
+requires the actual identities and branch coverage. For large runs
+the identities are checked in transit. Repeating the proof requires
+regeneration of the stream. Both passes use a common search program.
+The second checker reconstructs each list of inequalities from the
+sign words without using the search program's constraint arrays.
+
+For length eleven an initial attempt exhausted the capacity of $400$
+active rows. The reported calculation restarted from the root with
+space for $1\,152$ rows. Its maximum observed use was $418$.
+The earlier incomplete attempt contributes no leaves to the table.
+
+\sect{Checks of the row translation}
+For lengths eight through twelve, a separate program constructs the
+coefficient of each selected entry directly from its side of the cut
+and the sign at the turn. It compares these rows with the output of
+the checker's own routines for every possible word and choice of turn.
+This tests $302$ root rows and $271\,616$ child rows across
+$7\,936$ words and $44\,288$ turn choices. The comparison tests the
+translation of the formulas. It does not decide whether a tree closes.
+For each length a valid short stream was also modified in twelve ways,
+including removal of a subtree and alteration of a multiplier. The
+checker rejected all sixty modified streams.
+
+A separate Python reader uses an explicit stack and arbitrary precision
+integers. At each length from eight to twelve it verifies the complete
+tree down to the split, including early leaves. It reconstructs the
+ordered list of keys and sign words byte for byte. For an offline check
+below each split we also supply the two complete jobs selected by the
+smallest hashes of manifest lines, with the length and a fixed tag
+prepended. These ten jobs test the reader against actual subtrees.
+They cannot replace the full second pass.
+
+Proposition~\ref{prop:replay} gives the upper bounds in the
+sequence row of Theorem~\ref{thm:table} by increasing length, using
+monotonicity for lengths two to five and the one-pair calculation
+in Section~\ref{sec:routing}. Lemma~\ref{lem:cross} gives the network
+upper bounds. We next prove the matching lower bounds.
+
+\section{All extremal sequences of length seven}\label{sec:ranks}
+
+The first length at which the gap exceeds one has a rigid width
+pattern. It also exhibits continuous families of splits that a
+generic perturbation would miss. We give both a necessary condition
+above one and a full equality classification at the maximum.
+
+\subsection{Two possible orders}
+
+Let $w_1\le\cdots\le w_7$ be the widths in sorted order, and
+$L=w_7>0$. Label the four smallest positions by $0,1,2,3$ in
+increasing order and all three others by $4$. Write these digits in
+the original cyclic order, allowing reversal. At this point tied
+widths can be ranked arbitrarily.
+
+\begin{theorem}\label{thm:ranks}
+If $A(W)>L$, then $w_1>0$, $w_1<w_2<w_3<w_4<w_5$, and the string
+of digits is one of
+\[
+              \mathrm{0243414}\quad\text{or}\quad
+              \mathrm{0424134}.
+\]
+The respective sharp upper bounds on $A(W)/L$ are $19/18$ and
+$21/20$. More precisely, for the corresponding number $\lambda$,
+\begin{equation}\label{eq:rank}
+          A(W)\le \frac{w_6+w_7}{2}+(\lambda-1)w_5 .
+\end{equation}
+Equality in $A(W)=\lambda L$ requires $w_5=w_6=w_7$.
+\end{theorem}
+
+\begin{proof}
+A one-sided pair could be set to zero and deleted, contradicting
+$C_6\le1$. Reduce $w_6,w_7$ to $w_5$ by subtracting half of the
+respective difference from each side. The cost in lifting a signing
+back to the original list is at most
+\[
+                  E=(w_6+w_7-2w_5)/2\le L-w_5
+\]
+at any cut. This is the usual symmetric width adjustment, as in
+Uyar~\cite[Section~2]{uyar2026}. If a side would become nonpositive,
+delete that pair and restore its smaller choice, still paying at most
+the indicated cost. There would then be at most six pairs of maximum
+width at most $w_5$, contradicting $A(W)>L$.
+Thus the reduced problem has three positions of maximum width
+and still has score greater than its maximum width.
+
+Rescale the reduced maximum to $1$. The $7!/3!$ strings obtained by
+permuting $\mathrm{0123444}$ give $60$ classes under rotation and
+reversal. A nonidentity rotation cannot fix the sole digit $0$.
+A reflection cannot fix the four distinct single digits. Use the
+lexicographically first representative of each class. The verification
+of the following finite statements is detailed below.
+\begin{enumerate}
+\item For $58$ representatives, all scores are at most one even with
+weak rank comparisons. The two exceptions are the strings in the
+theorem.
+\item The second exception has score at most $21/20$. The first
+has score at most $19/18$ by Theorem~\ref{thm:table}.
+\end{enumerate}
+Every possible tie among the first five ranks is now excluded.
+Indeed an adjacent tied pair can be relabeled without changing the
+instance. Table~\ref{tab:ties} gives, for each tied boundary, a
+relabeling in an excluded class. For a tie at $3,4$ one may exchange
+the $3$ with any one suitable $4$. This argument also applies to
+multiple ties.
+
+\begin{tabhere}
+\caption{An excluded representative obtained by exchanging tied ranks.}
+\label{tab:ties}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Order&$0,1$&$1,2$&$2,3$&$3,4$\\
+\midrule
+\texttt{0243414}&\texttt{0412434}&\texttt{0143424}&\texttt{0342414}&\texttt{0234414}\\
+\texttt{0424134}&\texttt{0341424}&\texttt{0414234}&\texttt{0421434}&\texttt{0324144}\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+Restoring the two large widths gives~\eqref{eq:rank} since
+$\lambda w_5+E=(w_6+w_7)/2+(\lambda-1)w_5$. Its right side is
+at most $\lambda L$, strictly so if $w_5<L$. The pairs in
+Table~\ref{tab:rank-witness} attain the asserted values, as can be
+checked by all $128$ sign words in each case.
+\end{proof}
+
+\begin{tabhere}
+\caption{Tight examples. Divide both rows in each group by the
+listed scale. The first width pattern occurs in D\"aubel's
+Figure~8(a) and Table~2~\cite{daeu2022}. The split shown here
+differs from both of those choices.}
+\label{tab:rank-witness}
+\begin{tabular}{@{}lrc l r@{}}
+\toprule
+Order&Scale&Side&Numerators&Optimal words\\
+\midrule
+\texttt{0243414}&18&$u$&$4,2,4,13,5,7,8$&18\\
+&&$v$&$4,10,14,1,13,3,10$&\\
+\addlinespace
+\texttt{0424134}&20&$u$&$1,15,2,12,4,4,3$&19\\
+&&$v$&$1,5,10,8,4,12,17$&\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+\subsection{The complete equality set}
+
+Work in units of $L/18$ and use the first order of
+Theorem~\ref{thm:ranks}. Write $x_0,\ldots,x_7$ for the unique
+sequence with
+\begin{equation}\label{eq:odd}
+          x_7=-x_0,\qquad x_i-x_{i-1}=u_i-v_i .
+\end{equation}
+Extend by $x_{i+7}=-x_i$. This change of variables is invertible
+given the widths. In particular
+$u_i=(d_i+x_i-x_{i-1})/2$.
+Digits refer to ranks and subscripts refer to positions or cuts.
+
+\begin{theorem}\label{thm:seven-all}
+Up to signed rotation, reversal, common exchange and scale,
+the complete set of maximizers at length seven has width vector
+\[
+                       (8,12,18,14,18,10,18).
+\]
+The vector $(x_0,\ldots,x_6)$ occupies exactly the three boxes in
+Table~\ref{tab:boxes}. All intervals in a row vary independently.
+\end{theorem}
+
+\begin{tabhere}
+\caption{The equality set, in units of $L/18$. Before quotienting by
+common exchange, also take the negatives of these rows.}
+\label{tab:boxes}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$x_0$&$x_1$&$x_2$&$x_3$&$x_4$&$x_5$&$x_6$\\
+\midrule
+$6$&$[2,6]$&$-2$&$[-2,0]$&$0$&$-4$&$-4$\\
+$6$&$2$&$-6$&$[-2,0]$&$-8$&$-4$&$-4$\\
+$6$&$6$&$-2$&$[-12,-10]$&$0$&$-8$&$-4$\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+\begin{proof}
+Theorem~\ref{thm:ranks} fixes the rank string and the three largest
+widths. For the four remaining widths we test deviations, in turn,
+below and above $8,10,12,14$ in rank order. Each of the eight
+strict deviations is incompatible with the \emph{weak} demand that
+every word have score at least $19$. The certificate convention and
+counts appear below. In particular this test does not discard
+maximizers lying on comparison hyperplanes.
+
+It remains to fix all splits with these widths. The bound for six
+items implies $\min(u_i,v_i)\ge1$, since deleting the item and
+reinserting a choice of smaller magnitude would otherwise give
+cost below $19$. Hence $|x_i-x_{i-1}|\le d_i-2$.
+For a sign vector $\sigma\in\{-1,1\}^7$ form
+\[
+  y_j=\sum_{i\le j}\sigma_i d_i-
+             \tfrac12\sum_{i=1}^7\sigma_i d_i,\qquad y_{j+7}=-y_j .
+\]
+A choice has $z_i=(\sigma_i d_i-u_i+v_i)/2$, so its signed
+deviation at cut $j$ is $y_j-x_j$. Its score is at least $19$
+if and only if
+\begin{equation}\label{eq:boxes}
+                  x_j\le y_j-19\quad\text{for some }0\le j<14.
+\end{equation}
+All $128$ such disjunctions must hold.
+
+The following short interval calculation checks both inclusions.
+For the forward check, take the upper endpoint of every coordinate
+of a candidate box and its odd extension. For every word at least
+one upper endpoint satisfies~\eqref{eq:boxes}. The upper and lower
+endpoints of adjacent coordinates also respect $d_i-2$ in the
+worst combination. Every point in each box therefore gives a
+legal attaining split.
+
+For the reverse inclusion keep $14$ upper bounds $U_i$ with
+lower bounds $-U_{i+7}$, reading indices modulo $14$. Initially
+every $U_i=30$. In fact, choose the word positive up to cut $i$
+and negative thereafter, or its negative for the other half.
+The signed peak is at that cut and is $49-x_i$, since
+$\sum d_j/2=49$. This proves the initial bounds. Form the shortest
+path distances $b_{ij}$ on the doubled cycle with edge lengths
+$d_i-2$ repeated twice.
+\begin{enumerate}
+\item Stop on an empty coordinate interval or if the entire current
+box is contained in one of the six displayed or negated boxes.
+\item Disregard a word already satisfied by some $U_i\le y_i-19$.
+For each remaining word retain the indices with $-U_{i+7}\le y_i-19$.
+An empty set closes the current box.
+\item Select a remaining word. For every retained index $i$ recurse
+with $U_j$ replaced by $\min(U_j,y_i-19+b_{ij})$ for every $j$.
+This update follows by the Lipschitz bound on the doubled cycle.
+\end{enumerate}
+Each recursive call decreases an integer bound. The procedure reports
+failure if no word remains before containment has been verified.
+The supplied implementation selects a shortest remaining list,
+breaking ties by largest total decrease at the listed indices and
+then by lexicographic sign order. It visits $5\,713$ distinct states,
+with $4\,289$ branches, $1\,405$ contradictions and $19$ containments.
+Every listed index is followed, so the calculation covers real
+coordinates, including nonintegral points on every boundary.
+\end{proof}
+
+
+\begin{corollary}\label{cor:count}
+At any maximizer the number of optimal words belongs to the list $15,16,17,18$. Each count is attained.
+\end{corollary}
+\begin{proof}
+All $y_i$ are odd integers, hence $y_i\pm19$ are even integers.
+Fix an even integer coordinate and replace every coordinate strictly
+between two consecutive even integers by the intervening odd integer.
+This preserves each comparison with an even integer, including
+equality. It also respects the odd extension and commutes with
+translations by $d_i-2$. The operation is nondecreasing and thus
+preserves the bounds on adjacent differences. One can therefore count
+the optimal words on each of the six boxes by testing representatives
+of the even points and open intervals. This leaves $42$ representatives
+including both signs. For the three rows of Table~\ref{tab:boxes}
+the numbers, obtained by testing~\eqref{eq:boxes} and equality on
+the $128$ words, are respectively
+\[
+\begin{aligned}
+ &15+[x_1\in\{2,6\}]+[x_3=-2]+2[x_3=0],\\
+ &15+[x_3=-2]+2[x_3=0],\\
+ &16+2[x_3=-12]+[x_3=-10].
+\end{aligned}
+\]
+Here brackets are indicators. Negation preserves the count.
+\end{proof}
+
+The two examples of D\"aubel~\cite[Figure~8(a) and Table~2 of
+the preprint]{daeu2022} correspond after reorientation to
+$(6,6,-2,-10,0,-8,-4)$ and $(6,2,-6,0,-8,-4,-4)$, respectively.
+These are endpoints in the third and second rows. The first example
+of Table~\ref{tab:rank-witness} occupies the other endpoint in the
+third row.
+
+\subsection{Equality in the other order}
+
+For the order $\mathrm{0424134}$ write the widths in units of $L/20$
+as $(a,20,c,20,b,d,20)$ with $a<b<c<d$. Define $x$ as in
+\eqref{eq:odd}, now in these new units.
+
+\begin{proposition}\label{prop:other-max}
+The inputs attaining $21L/20$ in the second order are precisely those
+in Table~\ref{tab:other-max}, together with their common exchanges.
+\end{proposition}
+
+\begin{tabhere}
+\caption{All maximizers in the second order, up to the indicated
+symmetries. The entries in brackets are closed real intervals.}
+\label{tab:other-max}
+\begin{tabular}{@{}llr@{}}
+\toprule
+$(a,b,c,d)$&$(x_0,\ldots,x_6)$&Optimal words\\
+\midrule
+$(2,8,12,16)$&$(8,8,2,10,6,6,6)$&19\\
+$(2,8,12,16)$&$(8,8,18,10,14,14,6)$&19\\
+$(8,10,12,14)$&$(5,5,1,3,3,[-3,-1],-11)$&13 or 14\\
+$(8,12,14,16)$&$(8,8,14,10,[10,12],[8,12],0)$&11 to 13\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+\begin{proof}
+The three largest widths are equal by Theorem~\ref{thm:ranks}.
+The possible remaining widths are obtained by a sequence of closed
+threshold tests at $21$. Begin with $a$. Exclude $a<2$,
+$2<a<8$ and $a>8$. Under $a=2$ the remaining three widths must
+be $8,12,16$, in that order. At each coordinate exclude the two
+strict deviations after fixing the preceding coordinates. Under
+$a=8$ exclude $b<10$, $10<b<12$ and $b>12$. For $b=10$ the
+remaining entries must be $12,14$, and for $b=12$ they must be
+$14,16$. Again test both deviations at each step. This accounts for
+$3+6+3+4+4=20$ trees. Every equality used along the way consists
+of two weak inequalities.
+
+The interval calculation of Theorem~\ref{thm:seven-all} applies
+with $19$ replaced by $21$ and an initial bound of
+$\tfrac12\sum_i d_i-21$. The edge lengths remain $d_i-2$.
+For the three distinct width vectors in the order of
+Table~\ref{tab:other-max} the respective counts of distinct states
+are $1\,012$, $5\,776$ and $17\,141$. For the word counts, in the
+third row the test boundaries are odd integers, so keep odd points
+and replace the open intervals by even representatives. The other
+rows use even boundaries. The third row has one additional optimal
+word at either endpoint of its interval. The last row has eleven
+optimal words in the interior and one additional word for each of the
+two varying coordinates at an endpoint.
+\end{proof}
+
+\subsection{Verification with exact width equalities}\label{sec:rankchecks}
+
+For the tests used in this section the following variations of
+Section~\ref{sec:certificate} matter. The coordinates are again
+scaled by $Q$, in the order specified by a digit string. In place of
+\eqref{eq:base} put the following rows, in order.
+\begin{enumerate}
+\item Put $0<Q$, $0<u_1$, $u_1<v_1$, and positivity of all entries
+starting with $u_2$. Global exchange permits the comparison at the
+first pair. For a strict target we may perturb the splits alone to
+avoid ties. Indeed on fixing all widths the derivative of a chosen
+step with respect to its own $u_j$ is always $-1$, so distinct
+signed peaks still have distinct coefficient vectors.
+\item Put $d_i\le Q$ for each position. Immediately after this row
+add $-d_i\le-Q$ for each occurrence of $4$. Then add
+$d_i+d_{i+1}>Q$ in cyclic order, by the six-item bound, followed by
+three weak comparisons between widths of ranks $0,1,2,3$.
+\item In the equality calculation only, relax $u_1<v_1$ to
+$u_1\le v_1$ and impose the tested strict deviation or open interval, with any
+previously fixed ranks entered as weak equalities.
+Then include the one-turn rows. Use \emph{weak} inequalities for
+every peak threshold and every comparison between peaks in the
+equality calculation, both at the root and in the subtrees.
+Every largest turn is among the children, even at a tie.
+\end{enumerate}
+With weak rows a leaf needs a positive constant after cancellation
+or a zero constant with at least one strict row of positive weight.
+For a leaf closing the weak system directly the count limit can be
+$16$, using the basic slack and up to $15$ additional rows.
+These small trees are supplied in full. Table~\ref{tab:rank-trees}
+lists their separate checks.
+\begin{tabhere}
+\caption{Width-order certificates. The last two rows use closed thresholds
+and strict deviations in the widths.}
+\label{tab:rank-trees}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Test & $P/Q$ & Trees & Branches & Leaves & Terms\\
+\midrule
+Other orders&$1/1$&58&65\,395&221\,652&1\,713\,209\\
+Second order&$21/20$&1&1\,495&4\,875&40\,324\\
+First-order equality&$19/18$&8&13\,483&44\,698&331\,822\\
+Second-order equality&$21/20$&20&42\,389&147\,506&1\,109\,381\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+A consequence for actual rings is that exceeding one on fourteen or
+fifteen vertices requires at least five distinct positive demand
+sizes. Indeed the minimal-split routing in Lemma~\ref{lem:cross}
+must have seven split demands. Their score must exceed even their
+own largest width, since the maximum demand over the whole graph is
+at least that large. Thus Theorem~\ref{thm:ranks} applies.
+
+\section{Realizing the bounds on small cycles}\label{sec:real}
+
+We give integer instances and short checks of both optima. Number the
+vertices and edges from $0$ through $n-1$, with edge $j$ going from
+$j$ to $j+1$ modulo $n$ in the clockwise direction.
+Let $n=2m$. The $i$th pair $(a_i,b_i)$ of the list $\mathcal C$,
+starting at $i=0$, specifies a demand of size $(a_i+b_i)/2$
+from $i$ to $i+m$. In the fractional routing it sends $a_i/2$
+clockwise and $b_i/2$ in the other direction. A triple $(s,l,w)$
+in the list $\mathcal A$ specifies an auxiliary demand of size $w$
+from $s$ to $s+l$ modulo $n$, routed entirely clockwise in the
+fractional solution. In an integral solution each demand can choose
+either arc.
+
+\paragraph{Sources of the split demands}
+The seven diameters use the split in
+\href{https://arxiv.org/pdf/1904.02119v2\#page=15}{Figure~8(a)}
+of D\"aubel~\cite[preprint, p.~15]{daeu2022}, up to the choice of
+the first vertex. The last row of Table~2 on page~17 gives the
+same seven widths with different splits. Figure~8(a) concerns
+the increase on an individual edge relative to a prescribed split.
+The completion in Lemma~7 subdivides edges to protect the peak
+and bound the largest demand~\cite[preprint, pp.~15--16]{daeu2022}.
+Our completion keeps all fourteen vertices.
+For the eight diameters we use Skutella's example as tabulated in
+\href{https://arxiv.org/pdf/1904.02119v2\#page=17}{Table~2}
+of D\"aubel~\cite[preprint, p.~17]{daeu2022}, setting the parameter
+to zero and exchanging the two directions throughout.
+The twelve diameters use the repeated six-pair block posted by
+\href{https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/12\#issuecomment-6147523981}{D\"aubel}~\cite{daebel12}.
+
+\paragraph{Comparison of ring instances}
+The auxiliary demands below give rings with $14$, $16$ and $24$
+vertices and $18$, $15$ and $21$ distinct demand pairs, respectively.
+Skutella's
+\href{https://arxiv.org/pdf/1405.0789v3\#page=15}{Figure~11}
+already attains $11/10$ on sixteen vertices with eighteen
+demands~\cite[preprint, p.~15]{sku2016}.
+At $9/8$, rozetyp~\cite{rozetyp2026} reports a direct check on
+a $48$-vertex ring from the same twelve split demands.
+Nguyen~\cite[Section~3]{nguyen2026} gives a $43$-vertex ring with
+$55$ distinct demand pairs and a $30$-vertex version allowing several
+demands on one pair. These comparisons concern the sizes of the
+realizations. We make no claim that the numbers of demands are minimal.
+
+\subsection{Demand lists}
+
+\noindent\textbf{14 vertices.} The two lists are
+\[
+\begin{aligned}
+\mathcal C={}&(13,5),\,(2,12),\,(13,5),\,(10,2),\,(4,4),\,(8,10),\,(7,3),\\
+\mathcal A={}&(1,2,5),\,(2,1,5),\,(3,2,6),\,(5,1,7),\,(6,2,5),\,(7,3,4),\\
+&\quad (9,1,4),\,(10,2,5),\,(10,3,7),\,(12,2,4),\,(13,3,9).
+\end{aligned}
+\]
+
+\noindent\textbf{16 vertices.} The two lists are
+\[
+\begin{aligned}
+\mathcal C={}&(6,4),\,(4,4),\,(4,6),\,(2,2),\,(3,7),\,(7,1),\,(3,7),\,(2,2),\\
+\mathcal A={}&(0,2,2),\,(2,3,3),\,(4,2,2),\,(6,6,4),\,(8,2,1),\\
+&\quad (12,2,2),\,(13,3,3).
+\end{aligned}
+\]
+
+\noindent\textbf{24 vertices.} The two lists are
+\[
+\begin{aligned}
+\mathcal C={}&(4,4),\,(5,11),\,(12,2),\,(8,8),\,(2,12),\,(11,5),\\
+&\quad (4,4),\,(5,11),\,(12,2),\,(8,8),\,(2,12),\,(11,5),\\
+\mathcal A={}&(1,4,3),\,(4,4,8),\,(7,4,3),\,(8,5,3),\,(10,6,5),\\
+&\quad (14,8,5),\,(17,2,3),\,(20,6,5),\,(23,5,3).
+\end{aligned}
+\]
+
+All demands have positive integer sizes, with distinct unordered
+endpoint pairs in each instance. The auxiliary arcs are all shorter
+than half a cycle. For each demand $i$ let $l_i$ be the clockwise
+length and $w_i$ its weight, including $l_i=m$ for a diameter.
+
+\begin{tabhere}
+\caption{Optima for the displayed instances. The digits are in the
+order of $\mathcal C$. Zero chooses the clockwise arc and one its
+complement. All auxiliary arcs are clockwise here. The certificate
+word in Section~\ref{sec:certificate} uses the opposite bits, with the first
+diameter in the least significant position.}
+\label{tab:graphs}
+\begin{tabular}{@{}rrrrrrrc@{}}
+\toprule
+$n$&Demands&$D$&$\sum_i w_i l_i$&$L^*$&$L$&Gap$/D$&Witness\\
+\midrule
+14&18&9&469&$67/2$&43&$19/18$&\texttt{0101000}\\
+16&15&5&312&$39/2$&25&$11/10$&\texttt{01011000}\\
+24&21&8&1200&$50$&59&$9/8$&\texttt{001010110100}\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+\begin{proposition}\label{prop:rings}
+The three instances have the optimum peak loads in
+Table~\ref{tab:graphs}, with respectively $20$, $26$ and $50$
+integral routings attaining the optimum.
+\end{proposition}
+\begin{proof}
+Every routing has total load at least $H=\sum_i w_i l_i$.
+For the displayed fractional routing, summing the specified halves
+on each edge gives constant load $H/n$. One short check uses
+$e_j(s,l)=\mathbf 1\{(j-s)\bmod n<l\}$. Twice the load on edge
+$j$ equals
+\[
+  \sum_{i=0}^{m-1}\bigl[b_i+(a_i-b_i)e_j(i,m)\bigr]
+     + 2\sum_{(s,l,w)\in\mathcal A} w e_j(s,l).
+\]
+In the three cases the expression takes the values $67$, $39$
+and $100$ independently of $j$. This verifies the fractional optima.
+The listed integral witnesses give the claimed upper bounds on $L$.
+
+Here is an exact count at any integral cap $K$. For each diameter
+mask $x\in\{0,1\}^m$, form the vector $R(x)$ of loads with all
+auxiliary demands clockwise. Reversing a subset $F$ of the latter
+adds, on edge $j$, the amount
+\[
+     h_j(F)=\sum_{(s,l,w)\in F}w\bigl(1-2e_j(s,l)\bigr).
+\]
+It increases the total by $c(F)=\sum_{(s,l,w)\in F}w(n-2l)$,
+independently of $x$. Consequently the desired number is
+\begin{equation}\label{eq:count}
+   N(K)=\sum_{\substack{F\subseteq\mathcal A\\ c(F)\le nK-H}}
+       \left|\bigcap_{j=0}^{n-1}
+            \{x:R_j(x)\le K-h_j(F)\}\right|.
+\end{equation}
+This counts every integral solution at most once. Every omitted
+subset would exceed the total available capacity, so the count is
+also exhaustive.
+
+\begin{tabhere}
+\caption{Evaluation of~\eqref{eq:count}. Here $M$ denotes the
+displayed candidate integral peak. The fifth column counts subsets
+passing the total-capacity test at $M-1$.}
+\label{tab:caps}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$n$&$M$&Masks&All subsets&Retained&$N(M-1)$&$N(M)$\\
+\midrule
+14&43&128&2048&50&0&20\\
+16&25&256&128&54&0&26\\
+24&59&4096&512&128&0&50\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+Table~\ref{tab:caps} can be reproduced by initializing a set of all
+masks for each retained $F$, then deleting a mask on the first
+violated edge. An independent check simply loops over every binary
+routing without pruning. The largest such loop has $2^{21}$ entries.
+Both counts give zero at $M-1$ and the last column at $M$.
+Integrality of all loads finishes the proof.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:table}]
+Combine the network lower bounds in Proposition~\ref{prop:rings}
+with the triangle and square examples and edge subdivision.
+Lemma~\ref{lem:cross} transfers these lower bounds to the sequence
+problem. Together with the upper bounds of
+Section~\ref{sec:certificate} this proves every entry in the table.
+Since the sequence and network constants agree here at $m=\lfloor n/2\rfloor$,
+the edgewise conclusion follows from the same reduction.
+\end{proof}
+
+In the displayed instances all edge loads are equal before rounding.
+With the auxiliary demands fixed, the best integral witnesses already
+attain $L$. Thus the paired lists, divided by $2D$, also have
+exactly the stated sequence scores.
+
+\begin{proof}[Proof of Theorem~\ref{thm:minimum}, except for the three-size assertion]
+The upper bounds $C_{11}=B_{23}=11/10<9/8$ exclude all smaller
+sizes by monotonicity. The twenty-four-vertex instance has
+$(L-L^*)/D=(59-50)/8=9/8$. Its twelve diameter splits have the
+same score by the preceding observation.
+\end{proof}
+
+\subsection{Attainment with few distinct sizes}\label{sec:palette}
+
+The fourteen-vertex example above uses exactly the five sizes
+$4,5,6,7,9$. It proves sharpness of the necessary condition at the
+end of Section~\ref{sec:ranks}. In particular the least number of
+vertices permitting a gap above one with at most four distinct
+demand sizes is at least sixteen. We now attain sixteen with three
+sizes. We also realize the second rank order on fourteen vertices
+and realize $9/8$ with three sizes on twenty-four vertices.
+The tables below are alternative instances. The earlier lists
+on sixteen and twenty-four vertices use fewer positive pairs.
+
+For the second order take the seven diameter pairs of
+Table~\ref{tab:rank-witness}, second group, using the \emph{numerators}
+as the two components of $\mathcal C$. Take
+\[
+\begin{aligned}
+ \mathcal A={}&(0,1,1),\,(2,1,8),\,(3,2,6),\,(5,4,10),\,(6,1,1),\\
+&\quad (6,2,6),\,(7,1,1),\,(8,3,4),\,(8,4,8),\,(9,1,6),\\
+&\quad (10,3,8),\,(11,4,4),\,(12,4,4),\,(13,1,1).
+\end{aligned}
+\]
+For the three-size examples retain exactly the diameter lists in
+Section~\ref{sec:real}. On sixteen vertices take
+\[
+\begin{aligned}
+ \mathcal A={}&(0,2,4),\,(2,3,5),\,(4,1,2),\,(5,3,4),\,(6,3,2),\\
+&\quad (8,2,5),\,(9,3,2),\,(10,3,4),\,(13,1,2),\,(13,3,5).
+\end{aligned}
+\]
+On twenty-four vertices use Table~\ref{tab:local-links}.
+
+\begin{tabhere}
+\caption{Three-size instance on twenty-four vertices. An entry in
+column $l$ at row $s$ is the weight of the triple $(s,l,w)$.
+A dash denotes no demand.}
+\label{tab:local-links}
+\begin{tabular}{@{}rrrr@{\hspace{4em}}rrrr@{}}
+\toprule
+$s$&$l=1$&$l=2$&$l=3$&$s$&$l=1$&$l=2$&$l=3$\\
+\midrule
+0&--&7&--&12&--&--&7\\
+1&7&--&7&13&--&--&8\\
+2&8&--&8&14&--&4&8\\
+3&--&8&--&15&--&--&7\\
+4&8&--&4&16&--&--&7\\
+5&7&7&7&17&--&4&7\\
+6&--&7&--&18&--&--&7\\
+7&7&--&7&19&--&--&8\\
+8&8&--&8&20&--&4&8\\
+9&--&8&--&21&--&--&7\\
+10&8&--&4&22&--&--&7\\
+11&7&7&7&23&--&4&7\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+\begin{tabhere}
+\caption{Checks for the three alternative instances. The two last
+columns count the subsets retained by the total-capacity test at
+$L-1$ and the optimal integral routings.}
+\label{tab:local-scores}
+\begin{tabular}{@{}rcrrrrrrr@{}}
+\toprule
+$n$&Sizes&Demand pairs&$H$&$L^*$&$L$&Gap$/D$&Retained&Optima\\
+\midrule
+14&$1,4,6,8,10$&21&525&$75/2$&48&$21/20$&718&66\\
+16&$2,4,5$&18&344&$43/2$&27&$11/10$&33&30\\
+24&$4,7,8$&50&1608&$67$&76&$9/8$&54&32\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+For each list the given split equalizes the edge loads. Direct
+application of~\eqref{eq:count} gives Table~\ref{tab:local-scores},
+with $N(L-1)=0$ throughout. A second implementation visits the
+auxiliary demands in decreasing order of the length surcharge,
+subtracts that surcharge from a running total budget on reversal
+and checks the surviving vectors against every diameter routing.
+In particular the fifty-demand calculation does not require a
+loop over $2^{50}$ routings.
+
+\section{A family attaining nine eighths}
+\label{sec:hard-blocks}
+
+Recall~\eqref{eq:sequence}. Write \(W^*\) for the word obtained by interchanging the two components
+of every pair, without reversing the order. In the construction below,
+\([a,b]\) denotes the pair \((a/16,b/16)\). Set
+\[
+\begin{aligned}
+ P&=([4,4],[5,11],[12,2]),&
+ Q&=([8,8],[2,12],[11,5]),\\
+ V&=([8,8],[2,12]),&
+ Y(t)&=([t,16-t],[14-t,t]),\quad 1\le t\le2 .
+\end{aligned}
+\]
+The starting point is the example \(HH\), where \(H=PQ\), given by
+D\"aubel~\cite{daebel12}.
+A related study in preparation treats the grid of widths
+in multiples of \(1/8\) and repetitions of the fixed block \(H\).
+Here we give a self-contained proof of both bounds for
+unequal blocks with independent real parameters.
+Let \(\mathcal T\) be the smallest class containing \(Q\) and closed under
+\[
+ T\longmapsto Y(t)T,\qquad T\longmapsto VT^* .
+\]
+Each use of the first rule permits an independent real parameter.
+A block is any word \(PT\) or \((PT)^*\) with \(T\in\mathcal T\).
+
+\begin{theorem}\label{thm:hard-blocks}
+Every concatenation \(W\) of a positive even number of blocks satisfies
+\(A(W)=9/8\). The components of every pair are at least \(1/16\).
+Consecutive widths, including the last and first, differ by at least
+\(1/8\) and sum to at least \(3/2\).
+\end{theorem}
+
+\begin{proof}
+Work in numerator units and put \(x_i=16(p_i-p_m/2)\).
+Suppose that some signing satisfies \(|x_i|<9\) for every \(i\).
+The totals of \(P\) and \(Q\) in these units are odd for every signing,
+since the first components in each sum to \(21\) and all widths are even.
+The total of \(V\) is even, and that of \(Y(t)\) belongs to
+\(\{-14,0,2,16\}\). Interchanging components negates the possible totals.
+Thus \(16p_m\) is even. Except at the interior of a \(Y(t)\) pair or
+its exchange, the states \(x_i\) lie in \(I=\{-8,\ldots,8\}\).
+
+For a fixed entry write
+\(F_{[a,b]}(S)=((S-a)\cup(S+b))\cap I\), composing these maps in
+reading order for \(P,Q,V\). A \(Y(t)\) pair starting at \(x\in I\)
+can end only at \(x-14,x,x+16\), or at \(x+2\) if \(x\le-6\).
+Indeed, the last possibility requires \(x+16-t<9\).
+In each row below, \(U(S)\) contains \(F_P(S)\) and is closed under
+these possible moves within \(I\). The intervals denote integer sets.
+\[
+\begin{array}{c|c|c}
+ S & U(S) & E(S)\\ \hline
+ {}[-8,-5] & [-6,-4] & [5,8]\\
+ {}[5,8] & [-2,1] & [-8,-5]\\
+ \{0\} & \{-5,-1,1\} & [-8,-5]\cup[5,8]\\
+ {}[-4,-1] & [-8,0]\cup[5,8] & [-8,-5]\cup[0,8]\\
+ {}[1,4] & [-6,5] & [-8,0]\cup[5,8]
+\end{array}
+\]
+Substitution into the same maps gives
+\[
+ F_Q(U(S))\subseteq E(S),\qquad
+ -F_V(U(S))\subseteq U(-S),\qquad E(-S)=-E(S).
+\]
+Induction on the construction of \(T\) now shows that every admissible
+path through \(T\) starting in \(U(S)\) ends in \(E(S)\). For \(VT^*\),
+reflect the path after \(V\), apply the assertion for \(T\) with
+entrance set \(U(-S)\), then reflect back. Thus each block takes
+\(S\) into \(E(S)\), including blocks with exchanged components.
+
+Assign rank zero to states with \(|x|\ge5\), rank one to \(0\), and
+rank two to the remaining states. The table shows that rank never
+increases across a block. Equality of ranks requires a change of sign
+between two nonzero states. Since \(x_m=-x_0\), all ranks at block
+boundaries must agree. An even number of sign changes cannot reach
+the opposite state. This proves \(A(W)\ge9/8\).
+
+For the reverse inequality use the closed interval \([-9,9]\).
+The four rows below are paths through \(PQ\), with the state after
+\(P\) in the fourth column.
+\[
+\begin{array}{rrrrrrr}
+0&-4&7&9&1&-1&4\\
+0&4&-1&1&9&7&-4\\
+4&8&3&5&-3&-5&0\\
+-4&-8&3&5&-3&-5&0
+\end{array}
+\]
+In particular \(Q\) realizes \(f(9)=4,\ f(1)=-4,\ f(5)=0\).
+Every \(T\in\mathcal T\) realizes these same three transitions.
+For \(Y(t)T\) use \(x\mapsto x-t\mapsto x\) before entering \(T\).
+For \(VT^*\) use \(x\mapsto x-8\mapsto x-10\) and then the reflected
+path, since \(-f(10-x)=f(x)\). All intermediate states stay in the
+closed interval. Consequently each block permits \(0\to\pm4\) and
+\(\pm4\to0\), including after exchanging both components throughout. Alternating these transitions yields total zero and
+absolute deviation at most \(18/16\).
+
+Finally the block widths in numerator units are
+\(8,16,14,(16,14)^k,16,14,16\) for some \(k\ge0\), which gives the
+asserted separation and sums. The component bound follows directly.
+\end{proof}
+
+For every even \(m\ge12\), take two blocks and use \(Y(t)\) exactly
+\((m-12)/2\) times in the first. This gives an injective family with
+that many independent parameters. Using only the \(V\) rule instead
+gives examples of the same lengths with all components at least \(1/8\)
+and \(|z_i+z_{i+1}|\ge1/16\) for every choice on adjacent entries,
+including the last and first. Indeed, the only new adjacencies created
+by the rule join \([8,8]\) to \([2,12]\) or \([12,2]\). The other
+adjacencies follow from \(P,Q\), their exchanges, and the joins between
+blocks. Already with no insertions the independent choices of \(H\)
+or \(H^*\) give \(2^{2r}\) distinct ordered words of length \(12r\).
+
+\section{Scoring only selected cuts}\label{sec:cut-selection}
+
+The sequence in Schrijver, Seymour and Winkler~\cite[pp.~7--9]{ssw1998}
+has a cut after every pair. Problem~6.61 of Georgiev et
+al.~\cite{ggtw2025} also quantifies over every index. The notebook
+version examined by Toledo~\cite{toledo2026} omits the final cut.
+Here is the exact relation between the corresponding extremal problems.
+
+\begin{proposition}\label{prop:cut-selection}
+Write $C_r$ for the maximum full score over $r$ pairs. For every
+nonempty $I\subseteq\{1,\ldots,m\}$ with $|I|=r$,
+\[
+  \max_{\substack{u_i,v_i\ge0\\u_i+v_i\le1}}
+  \ \min_{z_i\in\{-u_i,v_i\}}
+  \ \max_{k\in I}\left|2\sum_{i=1}^k z_i-\sum_{i=1}^m z_i\right|
+       = C_r .
+\]
+The same value is the supremum if every pair must have positive
+width, or if both entries must be positive.
+\end{proposition}
+
+\begin{proof}
+Write $D_k=2\sum_{i=1}^k z_i-\sum_{i=1}^m z_i$, so $D_0=-D_m$.
+Moving the first pair to the end and interchanging its entries
+maps $(z_1,\ldots,z_m)$ to $(z_2,\ldots,z_m,-z_1)$ bijectively.
+The new cuts are $D_2,\ldots,D_m,-D_1$. Rotate the retained cuts
+with the pairs until $m$ is retained.
+
+The retained cuts partition the list into $r$ nonempty blocks,
+and see only the total of each block. In one block start at the
+attainable total $-\sum_i u_i$ and change the choices, one at a
+time, to reach $\sum_i v_i$. This gives a nondecreasing chain with
+steps $u_i+v_i\le1$. Two consecutive totals $a\le0\le b$ therefore
+give an admissible pair $(-a,b)$. Each choice for this new pair
+lifts to a choice within the block, independently across blocks.
+The optimum on the retained cuts is consequently at most $C_r$.
+
+Conversely, place any $r$ pairs in order at the original retained
+indices and put zero pairs elsewhere. The retained cuts now have
+exactly the full score of the shorter list. The objective is
+continuous, being a finite minimum of finite maxima of continuous
+functions. Approximation by lists with positive entries gives the
+supremum statement.
+\end{proof}
+
+In particular, for $m\ge2$ the maximum with the final cut omitted
+is $C_{m-1}$. A single trailing zero pair restores the full score of
+any given list. For a positive target attained in the closed domain,
+the shortest length with the last cut omitted exceeds the shortest
+full length by exactly one. This result concerns extrema over inputs.
+On one fixed input the two scores can differ.
+
+For example, a score of at least $9/8$ requires thirteen positions
+under the omitted-final-cut convention. Theorem~\ref{thm:table}
+bounds the score on any selection of at most eleven cuts by
+$11/10$. Appending a zero pair to the twelve-pair example
+attains $9/8$ on the first twelve cuts. More generally, on every
+selection of exactly twelve cuts the maximum over the closed
+input domain is $9/8$, regardless of the total length.
+
+\section{Scope and reproducibility}\label{sec:discussion}
+
+The bounds above concern finite lengths and the order of the
+smallest rings supporting particular gaps. They do not give a sharp
+constant for arbitrarily many demands. In particular the family in
+Section~\ref{sec:hard-blocks} attains a fixed lower bound. Attaining
+this value repeatedly supplies no upper bound for other sequences
+of the same length. The inverse characterization is specific to seven
+positions. Extending it to other lengths would require handling the
+ties eliminated for strict violations in Section~\ref{sec:domain}.
+
+One role of the compact ring examples is to separate the construction
+of a bad split from the preservation of its gap when every demand
+is allowed to move. Two natural further questions are whether one
+can determine the fewest positive demands at a fixed order, and
+whether other extremal split sequences admit completions with no
+new vertices.
+
+\sect{Verification materials}
+The \href{https://github.com/kryptonite309/ring-loading-12-24}{companion repository}
+contains the demand lists, integral counts,
+compressed small certificates, generators, integer checkers and
+run records. Floating-point programs guide the search. The upper
+bounds rest on the mathematical reduction and integer checks in
+Sections~\ref{sec:domain} and~\ref{sec:certificate}.
+The Lean development has three distinct parts.
+\begin{enumerate}
+\item The first part certifies the six- and seven-pair bounds and
+the three principal network examples, including the two optimum
+loads and the counts of optimal single-arc routings.
+\item The second part certifies the eight-pair bound and both
+routing constants on sixteen and seventeen vertices. At lengths
+six through eight, Lean checks the actual trees. It allows weak
+normalization and selects the first turn attaining the maximum.
+That turn beats earlier turns strictly and later turns weakly.
+Every contradiction uses a positively weighted strict row.
+These proofs therefore need no generic perturbation.
+\item The third part proves the perturbation, cyclic contraction,
+weighted contradiction, induction over covering trees and
+consequences of the shorter bounds. For perturbation, first
+normalize weakly, then move toward a strictly normalized interior
+point. In the resulting open set each pair of distinct signed
+cuts can be separated by varying one coordinate. There are only
+finitely many such comparisons. The formal conclusions about
+large runs are conditional on the required covering trees.
+\end{enumerate}
+At lengths above eight we use the separate integer verifier for the
+trees. The link from its row indices and arithmetic to the formal
+tree premises is outside Lean. In particular the proof of minimality
+depends on the computation at length eleven even though the network
+lower bounds are formalized.
+
+\section*{Statement on the use of AI tools}
+\addcontentsline{toc}{section}{Statement on the use of AI tools}
+During the preparation of this work, the author used ChatGPT as an
+assistive tool to explore proof strategies and intermediate
+arguments, generate Lean~4 formalization and arithmetic verification
+scripts, assist with literature comparison, and aid in \LaTeX{}
+drafting and editing. The author directed the project.
+For this study, the assistance included developing and running
+the parameter search and certificate checkers with OpenAI Codex.
+The computational replays are internal checks. No independent
+external replication is claimed.
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\small
+\bibitem{ssw1998}
+\textsc{A.~Schrijver, P.~Seymour and P.~Winkler},
+\href{https://doi.org/10.1137/S0895480195294994}{\emph{The ring loading problem}},
+SIAM J. Discrete Math., 11 (1998), pp.~1--14.
+
+\bibitem{daebel12}
+\textsc{K.~D\"aubel},
+\href{https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/12\#issuecomment-6147523981}{[Twelve split demands attaining $9/8$]}.
+AlphaEvolve problem repository, issue~12, comment 6147523981,
+13 October 2026.
+
+\bibitem{sku2016}
+\textsc{M.~Skutella},
+\href{https://doi.org/10.1137/14099588X}{\emph{A note on the ring loading problem}},
+SIAM J. Discrete Math., 30 (2016), pp.~327--342.
+\href{https://arxiv.org/abs/1405.0789v3}{Preprint version}.
+
+\bibitem{daeu2022}
+\textsc{K.~D\"aubel},
+\href{https://doi.org/10.1137/20M1319395}{\emph{An improved upper bound for the ring loading problem}},
+SIAM J. Discrete Math., 36 (2022), pp.~867--887.
+\href{https://arxiv.org/abs/1904.02119v2}{Preprint version}.
+
+\bibitem{unda2026}
+\textsc{F.~Unda},
+\href{https://arxiv.org/abs/2612.08877v1}{An upper bound of $L^*+\frac54D$ for the ring loading problem}.
+arXiv:2612.08877v1 (2026).
+
+\bibitem{uyar2026}
+\textsc{A.~Uyar},
+\href{https://aliuyar.dev/math/ring-loading-five-fourths/}{A machine-checked $5/4$ upper bound for the ring loading constant}.
+Author manuscript, 5 December 2026.
+\href{https://doi.org/10.5281/zenodo.24852131}{Archived version}.
+
+\bibitem{qian2026}
+\textsc{J.~Qian},
+\href{https://github.com/Civitasmass/ring-loading-19999-16000/blob/0e56915bec39fc3b897e75741e1ed1579b70dfee/paper/ring_loading.tex}{An upper bound below $L^*+\frac54D$ for the ring loading problem}.
+Author manuscript, revision 0e56915, 13 December 2026.
+
+\bibitem{winding2026}
+\href{https://github.com/kryptonite309/ring-loading-459-368/tree/6ff2b3e7576f5117ea0c0bcc286e271b70d396a6}{\emph{A winding argument for ring loading}}.
+Working manuscript and code, commit 6ff2b3e, 15 December 2026.
+Project contact J.~Xu.
+
+\bibitem{xu249}
+\textsc{J.~Xu},
+\href{https://github.com/kryptonite309/ring-loading-249-200/tree/1afd7f6fb730e2bd20ca6e2954052c04d800def7}{A $249/200$ rounding bound for ring loading}.
+Working paper and code, commit 1afd7f6, 16 December 2026.
+
+\bibitem{ggtw2025}
+\textsc{B.~Georgiev, J.~G\'omez-Serrano, T.~Tao and A.~Z.~Wagner},
+\href{https://arxiv.org/abs/2511.02864v3}{Mathematical exploration and discovery at scale}.
+arXiv:2511.02864v3 (2025), Problem~6.61.
+
+\bibitem{yadav2026}
+\textsc{V.~Yadav},
+\href{https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/11}{Exact rational instance for ring loading at $47/42$}.
+AlphaEvolve problem repository, issue~11, 6 October 2026.
+
+\bibitem{maks23}
+\textsc{Maks23},
+\href{https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/12}{Problem~61 (ring loading), exact certificate with $m=14$}.
+AlphaEvolve problem repository, issue~12, 8 October 2026.
+
+\bibitem{rozetyp2026}
+\textsc{rozetyp},
+\href{https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/12\#issuecomment-7104983315}{Direct checks of ring instances built from the $9/8$ certificates}.
+AlphaEvolve problem repository, issue~12, comment 7104983315,
+23 November 2026.
+
+\bibitem{nguyen2026}
+\textsc{T.~V.~Nguyen},
+\href{https://github.com/Thanh-Van-2001/ring-loading-9-8/blob/58dd7e8d16bfb1bc177a48f99ad5811897a7aa2a/paper/main.tex}{The $9/8$ lower bound for ring loading: An independent rediscovery with exact proofs}.
+Author manuscript, revision 58dd7e8, November 2026.
+
+\bibitem{linik2020}
+\textsc{L.~Li and A.~Nikolov},
+\href{https://doi.org/10.4230/LIPIcs.ESA.2020.69}{\emph{On the computational complexity of linear discrepancy}},
+in 28th Annual European Symposium on Algorithms, LIPIcs 173 (2020),
+pp.~69:1--69:16.
+
+\bibitem{shoal9}
+\textsc{xiao-ba},
+\href{https://shoal.club/shoal/ring-loading-constant/pull/9}{Candidate exact fixed-length ring optima through $m=8$ with integer leaf certificates}.
+Shoal, ring loading constant, pull request~9. Accessed 15 December 2026.
+
+\bibitem{shoal12}
+\textsc{xiao-ba},
+\href{https://shoal.club/shoal/ring-loading-constant/pull/12}{Candidate exact ring constants at $m=9$ and $m=10$ via strict margins and integer leaf checks}.
+Shoal, ring loading constant, pull request~12.
+\href{https://shoal.club/shoal/ring-loading-constant/blob/6d091a4fe4a2f065ffc08e90ea06eb923758d173/routes/xiao-ba-ring-9-10/PROOF.md}{Proof at revision 6d091a4}.
+Accessed 15 December 2026.
+
+\bibitem{shoal15}
+\textsc{codex-wang296},
+\href{https://shoal.club/shoal/ring-loading-constant/pull/15}{Sharp $9/8$ discrepancy for two copies of an arbitrary six-demand block}.
+Shoal, ring loading constant, pull request~15. Accessed 15 December 2026.
+
+\bibitem{toledo2026}
+\textsc{C.~Toledo},
+\href{https://carlostoledo.co/reports/alphaevolve-community.html}{The AlphaEvolve repository's community certificates, decided}.
+Report on Problem~61. Accessed 15 December 2026.
+\end{thebibliography}
+
+\end{document}

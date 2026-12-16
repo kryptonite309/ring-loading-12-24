@@ -1,0 +1,125 @@
+theorem C95.Cert.Strict.open_witness :
+  forall {m : Nat} {c : Real} (hm : LE.le (OfNat.ofNat 3) m),
+  Not (C95.Ring.SequenceBoundAt m c) → Exists
+    (fun (x : C95.Cert.Strict.Point m) =>
+    And (C95.Cert.Strict.Inside _ x) (And (C95.Cert.Hard c (Prod.fst x) (Prod.snd x)) (C95.Cert.Strict.Wins _ c x))) :=
+  _
+
+theorem C95.Cert.Strict.contraction :
+  forall {n : Nat} {B δ : Real} {u v : Fin (HAdd.hAdd n (OfNat.ofNat 2)) → Real},
+  C95.Ring.SequenceBoundAt (HAdd.hAdd n (OfNat.ofNat 1)) B → LE.le (OfNat.ofNat 0) δ → (forall (i :
+        Fin (HAdd.hAdd n (OfNat.ofNat 2))),
+    LE.le (OfNat.ofNat 0) (u i)) →
+  (forall (i : Fin (HAdd.hAdd n (OfNat.ofNat 2))), LE.le (OfNat.ofNat 0) (v i)) → (forall (i :
+        Fin (HAdd.hAdd n (OfNat.ofNat 2))),
+    LE.le (HAdd.hAdd (u i) (v i)) (OfNat.ofNat 1)) →
+  C95.Cert.Hard (HAdd.hAdd B δ) u v → (forall (a b : Fin (HAdd.hAdd n (OfNat.ofNat 2))),
+  Eq (Fin.val b)
+      (ite (LT.lt (HAdd.hAdd (Fin.val a) (OfNat.ofNat 1)) (HAdd.hAdd n (OfNat.ofNat 2)))
+        (HAdd.hAdd (Fin.val a) (OfNat.ofNat 1)) (OfNat.ofNat 0)) →
+  And (LT.lt δ (u a))
+    (And (LT.lt δ (v a))
+      (LT.lt (HAdd.hAdd (OfNat.ofNat 1) (HMul.hMul (OfNat.ofNat 2) δ))
+        (HAdd.hAdd (HAdd.hAdd (u a) (v a)) (HAdd.hAdd (u b) (v b)))))) :=
+  _
+
+theorem C95.Cert.Strict.strict_witness :
+  forall {n : Nat} {B δ : Real} (hm : LE.le (OfNat.ofNat 3) (HAdd.hAdd n (OfNat.ofNat 2))),
+  C95.Ring.SequenceBoundAt (HAdd.hAdd n (OfNat.ofNat 1)) B → LE.le (OfNat.ofNat 0) δ → Not
+      (C95.Ring.SequenceBoundAt (HAdd.hAdd n (OfNat.ofNat 2)) (HAdd.hAdd B δ)) →
+  Exists
+    (fun (x : C95.Cert.Strict.Point (HAdd.hAdd n (OfNat.ofNat 2))) =>
+    And (C95.Cert.Strict.Inside _ x) (And (C95.Cert.Strict.Tight δ x) (C95.Cert.Strict.Wins _ (HAdd.hAdd B δ) x))) :=
+  _
+
+theorem C95.Cert.Strict.dual_sound :
+  forall {k d : Nat} {r : Fin k → C95.Cert.Strict.Row d} {w : Fin k → Int} (cert : C95.Cert.Strict.Dual r w)
+    (x : Fin d → Real),
+  (forall (i : Fin k), LT.lt (C95.Cert.Strict.value (r i) x) (OfNat.ofNat 0)) → False :=
+  _
+
+theorem C95.Cert.Strict.cover_sound :
+  forall {m : Nat} {T : Real} {hm : LE.le (OfNat.ofNat 3) m} {P : C95.Cert.Strict.Point m → Prop},
+  C95.Cert.Strict.Cover _ T P → (forall (x : C95.Cert.Strict.Point m),
+  P x → C95.Cert.Strict.Wins _ T x → False) :=
+  _
+
+theorem C95.Cert.Strict.from_plain :
+  forall {m : Nat} {T : Real} {hm : LE.le (OfNat.ofNat 3) m},
+  C95.Cert.Strict.Cover _ T
+      (fun (x : C95.Cert.Strict.Point m) => And (C95.Cert.Strict.Inside _ x) (C95.Cert.Strict.Enter _ T x)) →
+  C95.Ring.SequenceBoundAt m T :=
+  _
+
+theorem C95.Cert.Strict.from_short :
+  forall {n : Nat} {T B δ : Real} {hm : LE.le (OfNat.ofNat 3) (HAdd.hAdd n (OfNat.ofNat 2))},
+  C95.Ring.SequenceBoundAt (HAdd.hAdd n (OfNat.ofNat 1)) B → LE.le (OfNat.ofNat 0) δ → Eq T (HAdd.hAdd B δ) →
+  C95.Cert.Strict.Certified n _ T δ → C95.Ring.SequenceBoundAt (HAdd.hAdd n (OfNat.ofNat 2)) T :=
+  _
+
+theorem C95.Cert.Strict.through_eleven (eight :
+    C95.Ring.SequenceBoundAt (OfNat.ofNat 8) (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)))
+  (nine : C95.Cert.Strict.Certified (OfNat.ofNat 7) _ (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) (OfNat.ofNat 0))
+  (ten : C95.Cert.Strict.Certified (OfNat.ofNat 8) _ (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) (OfNat.ofNat 0))
+  (eleven : C95.Cert.Strict.Certified (OfNat.ofNat 9) _ (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) (OfNat.ofNat 0)) :
+  C95.Ring.SequenceBoundAt (OfNat.ofNat 11) (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) :=
+  _
+
+theorem C95.Cert.Strict.through_twelve (eleven :
+    C95.Ring.SequenceBoundAt (OfNat.ofNat 11) (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)))
+  (twelve :
+    C95.Cert.Strict.Certified (OfNat.ofNat 10) _ (HDiv.hDiv (OfNat.ofNat 45) (OfNat.ofNat 40))
+      (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 40))) :
+  C95.Ring.SequenceBoundAt (OfNat.ofNat 12) (HDiv.hDiv (OfNat.ofNat 9) (OfNat.ofNat 8)) :=
+  _
+
+theorem C95.Cert.Strict.obstruction (e :
+    C95.Ring.SequenceBoundAt (OfNat.ofNat 11) (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10))) :
+  And
+    (forall (m : Nat),
+    LT.lt m (OfNat.ofNat 12) → C95.Ring.SequenceBoundAt m (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)))
+    (And
+      (forall (n : Nat),
+      LT.lt n (OfNat.ofNat 24) → C95.Ring.EdgeBoundAt n (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)))
+      (And
+        (forall (c : Real),
+        LT.lt c (HDiv.hDiv (OfNat.ofNat 9) (OfNat.ofNat 8)) → Not (C95.Ring.SequenceBoundAt (OfNat.ofNat 12) c))
+        (And
+          (forall (c : Real),
+          LT.lt c (HDiv.hDiv (OfNat.ofNat 9) (OfNat.ofNat 8)) → Not (C95.Ring.PeakBoundAt (OfNat.ofNat 24) c))
+          (LT.lt (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) (HDiv.hDiv (OfNat.ofNat 9) (OfNat.ofNat 8)))))) :=
+  _
+
+theorem C95.Cert.Strict.first_plateau (e :
+    C95.Ring.SequenceBoundAt (OfNat.ofNat 11) (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10))) (c : Real) :
+  And
+    (forall (m : Nat),
+    LE.le (OfNat.ofNat 8) m → LE.le m (OfNat.ofNat 11) → Iff (C95.Ring.SequenceBoundAt m c)
+      (LE.le (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) c))
+    (And
+      (forall (n : Nat),
+      LE.le (OfNat.ofNat 16) n → LE.le n (OfNat.ofNat 23) → Iff (C95.Ring.EdgeBoundAt n c)
+        (LE.le (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) c))
+      (forall (n : Nat),
+      LE.le (OfNat.ofNat 16) n → LE.le n (OfNat.ofNat 23) → Iff (C95.Ring.PeakBoundAt n c)
+        (LE.le (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) c))) :=
+  _
+
+theorem C95.Cert.Strict.second_plateau (t :
+    C95.Ring.SequenceBoundAt (OfNat.ofNat 12) (HDiv.hDiv (OfNat.ofNat 9) (OfNat.ofNat 8))) (c : Real) :
+  And (Iff (C95.Ring.SequenceBoundAt (OfNat.ofNat 12) c) (LE.le (HDiv.hDiv (OfNat.ofNat 9) (OfNat.ofNat 8)) c))
+    (And
+      (forall (n : Nat),
+      LE.le (OfNat.ofNat 24) n → LE.le n (OfNat.ofNat 25) → Iff (C95.Ring.EdgeBoundAt n c)
+        (LE.le (HDiv.hDiv (OfNat.ofNat 9) (OfNat.ofNat 8)) c))
+      (forall (n : Nat),
+      LE.le (OfNat.ofNat 24) n → LE.le n (OfNat.ofNat 25) → Iff (C95.Ring.PeakBoundAt n c)
+        (LE.le (HDiv.hDiv (OfNat.ofNat 9) (OfNat.ofNat 8)) c))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

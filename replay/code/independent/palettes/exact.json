@@ -1,0 +1,93 @@
+{
+  "rings_sha256": "1f2b41b65925e7ce7785379fbaa186710b6443d5dcbb41a188df028369a59afe",
+  "results": {
+    "daubel12": {
+      "n": 24,
+      "sizes": [
+        4,
+        7,
+        8
+      ],
+      "demands": 50,
+      "shortest": 1608,
+      "fractional": "67",
+      "integral": 76,
+      "gap": "9/8",
+      "below": {
+        "patterns": 54,
+        "accepted": 0
+      },
+      "equal": {
+        "patterns": 146,
+        "accepted": 32
+      }
+    },
+    "skutella8": {
+      "n": 16,
+      "sizes": [
+        2,
+        4,
+        5
+      ],
+      "demands": 18,
+      "shortest": 344,
+      "fractional": "43/2",
+      "integral": 27,
+      "gap": "11/10",
+      "below": {
+        "patterns": 33,
+        "accepted": 0
+      },
+      "equal": {
+        "patterns": 59,
+        "accepted": 30
+      }
+    },
+    "daubel7": {
+      "n": 14,
+      "sizes": [
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "demands": 18,
+      "shortest": 469,
+      "fractional": "67/2",
+      "integral": 43,
+      "gap": "19/18",
+      "below": {
+        "patterns": 50,
+        "accepted": 0
+      },
+      "equal": {
+        "patterns": 73,
+        "accepted": 20
+      }
+    },
+    "sevenB": {
+      "n": 14,
+      "sizes": [
+        1,
+        4,
+        6,
+        8,
+        10
+      ],
+      "demands": 21,
+      "shortest": 525,
+      "fractional": "75/2",
+      "integral": 48,
+      "gap": "21/20",
+      "below": {
+        "patterns": 718,
+        "accepted": 0
+      },
+      "equal": {
+        "patterns": 951,
+        "accepted": 66
+      }
+    }
+  }
+}

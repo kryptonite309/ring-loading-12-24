@@ -1,0 +1,102 @@
+[
+  {
+    "n": 8,
+    "good_accepted": true,
+    "bytes": 733,
+    "sha256": "4d7120c9a34605b99aa45e679f4ca76e57c35b7a57540caefd6b792aff877c29",
+    "rejected": {
+      "truncated": "REJECT unexpected end of proof",
+      "trailing": "REJECT trailing bytes or read error",
+      "missing_subtree": "REJECT unauthorized delegation",
+      "wrong_depth": "REJECT unauthorized delegation",
+      "root_delegation": "REJECT unauthorized delegation",
+      "branch_out_of_range": "REJECT word out of range",
+      "empty_leaf": "REJECT empty or oversize certificate",
+      "fake_constant": "REJECT wrong constant",
+      "excessive_weight": "REJECT weight or row outside range",
+      "unknown_row": "REJECT weight or row outside range",
+      "zero_weight": "REJECT weight or row outside range",
+      "price_imbalance": "REJECT uncancelled magnitude"
+    }
+  },
+  {
+    "n": 9,
+    "good_accepted": true,
+    "bytes": 632,
+    "sha256": "1ee8c67643f016847226455237b591362745d06c003ba78961c18c4e5d0c6d50",
+    "rejected": {
+      "truncated": "REJECT unexpected end of proof",
+      "trailing": "REJECT trailing bytes or read error",
+      "missing_subtree": "REJECT uncancelled magnitude",
+      "wrong_depth": "REJECT unauthorized delegation",
+      "root_delegation": "REJECT unauthorized delegation",
+      "branch_out_of_range": "REJECT word out of range",
+      "empty_leaf": "REJECT empty or oversize certificate",
+      "fake_constant": "REJECT wrong constant",
+      "excessive_weight": "REJECT weight or row outside range",
+      "unknown_row": "REJECT weight or row outside range",
+      "zero_weight": "REJECT weight or row outside range",
+      "price_imbalance": "REJECT uncancelled magnitude"
+    }
+  },
+  {
+    "n": 10,
+    "good_accepted": true,
+    "bytes": 1535,
+    "sha256": "270c416ab83bd57af60d6158545d94668c1369d0b5a493c60ef6902051cc0067",
+    "rejected": {
+      "truncated": "REJECT unexpected end of proof",
+      "trailing": "REJECT trailing bytes or read error",
+      "missing_subtree": "REJECT unauthorized delegation",
+      "wrong_depth": "REJECT unauthorized delegation",
+      "root_delegation": "REJECT unauthorized delegation",
+      "branch_out_of_range": "REJECT word out of range",
+      "empty_leaf": "REJECT empty or oversize certificate",
+      "fake_constant": "REJECT wrong constant",
+      "excessive_weight": "REJECT weight or row outside range",
+      "unknown_row": "REJECT weight or row outside range",
+      "zero_weight": "REJECT weight or row outside range",
+      "price_imbalance": "REJECT uncancelled magnitude"
+    }
+  },
+  {
+    "n": 11,
+    "good_accepted": true,
+    "bytes": 1311,
+    "sha256": "afac879268aecf34002790f101d15f3737d89745ffa2389fa255fce27ae852cc",
+    "rejected": {
+      "truncated": "REJECT unexpected end of proof",
+      "trailing": "REJECT trailing bytes or read error",
+      "missing_subtree": "REJECT uncancelled magnitude",
+      "wrong_depth": "REJECT unauthorized delegation",
+      "root_delegation": "REJECT unauthorized delegation",
+      "branch_out_of_range": "REJECT word out of range",
+      "empty_leaf": "REJECT empty or oversize certificate",
+      "fake_constant": "REJECT wrong constant",
+      "excessive_weight": "REJECT weight or row outside range",
+      "unknown_row": "REJECT weight or row outside range",
+      "zero_weight": "REJECT weight or row outside range",
+      "price_imbalance": "REJECT uncancelled magnitude"
+    }
+  },
+  {
+    "n": 12,
+    "good_accepted": true,
+    "bytes": 2238,
+    "sha256": "a3c947bd2906d9e377fc7f4163d30c5752e6ffa90dcee7a99a5c01d6c3b87a0e",
+    "rejected": {
+      "truncated": "REJECT unexpected end of proof",
+      "trailing": "REJECT trailing bytes or read error",
+      "missing_subtree": "REJECT unauthorized delegation",
+      "wrong_depth": "REJECT unauthorized delegation",
+      "root_delegation": "REJECT unauthorized delegation",
+      "branch_out_of_range": "REJECT word out of range",
+      "empty_leaf": "REJECT empty or oversize certificate",
+      "fake_constant": "REJECT wrong constant",
+      "excessive_weight": "REJECT weight or row outside range",
+      "unknown_row": "REJECT weight or row outside range",
+      "zero_weight": "REJECT weight or row outside range",
+      "price_imbalance": "REJECT uncancelled magnitude"
+    }
+  }
+]

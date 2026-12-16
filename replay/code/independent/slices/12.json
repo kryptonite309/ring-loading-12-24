@@ -1,0 +1,18 @@
+{
+  "producer_source_sha256": "39ffe7b78c5d9a6481b472507e867a0943e64c011b18240ba37d9ad2145db741",
+  "manifest_sha256": "1eeea264db283e12b99bc29756f5b9032df4efa0ce157a0a11714a0bc518f6a0",
+  "keys": [
+    "a74163",
+    "094318"
+  ],
+  "parts": {
+    "top": {
+      "bytes": 1478700,
+      "stream_sha256": "bbc1f412effb7854f7c2a6ef3a571c0cf1ac3ba9af509bfdcb3de9bae04dd4b2"
+    },
+    "pair": {
+      "bytes": 315733229,
+      "stream_sha256": "e9f6c5713505f1e81e2319f096b40f2487329d01be42813bc889574689355b08"
+    }
+  }
+}

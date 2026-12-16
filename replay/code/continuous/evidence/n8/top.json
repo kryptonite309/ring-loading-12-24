@@ -1,0 +1,18 @@
+{
+  "add": 1539,
+  "anchored": 0,
+  "completed": 3,
+  "contraction": 0,
+  "depth": 2,
+  "find": 52,
+  "full": 0,
+  "leaves": 47,
+  "m": 8,
+  "nodes": 52,
+  "pivots": 1060,
+  "rows": 62,
+  "slack": 0,
+  "strategy": 1,
+  "target": "11/10",
+  "tie": 0
+}

@@ -1,0 +1,261 @@
+\section{Realizing the bounds on small cycles}\label{sec:real}
+
+We give integer instances and short checks of both optima. Number the
+vertices and edges from $0$ through $n-1$, with edge $j$ going from
+$j$ to $j+1$ modulo $n$ in the clockwise direction.
+Let $n=2m$. The $i$th pair $(a_i,b_i)$ of the list $\mathcal C$,
+starting at $i=0$, specifies a demand of size $(a_i+b_i)/2$
+from $i$ to $i+m$. In the fractional routing it sends $a_i/2$
+clockwise and $b_i/2$ in the other direction. A triple $(s,l,w)$
+in the list $\mathcal A$ specifies an auxiliary demand of size $w$
+from $s$ to $s+l$ modulo $n$, routed entirely clockwise in the
+fractional solution. In an integral solution each demand can choose
+either arc.
+
+\paragraph{Sources of the split demands.}
+The seven diameters use the split in
+\href{https://arxiv.org/pdf/1904.02119v2\#page=15}{Figure~8(a)}
+of D\"aubel~\cite[preprint, p.~15]{daeu2022}, up to the choice of
+the first vertex. The last row of Table~2 on page~17 gives the
+same seven widths with different splits. Figure~8(a) concerns
+the increase on an individual edge relative to a prescribed split.
+The completion in Lemma~7 subdivides edges to protect the peak
+and bound the largest demand~\cite[preprint, pp.~15--16]{daeu2022}.
+Our completion keeps all fourteen vertices.
+For the eight diameters we use Skutella's example as tabulated in
+\href{https://arxiv.org/pdf/1904.02119v2\#page=17}{Table~2}
+of D\"aubel~\cite[preprint, p.~17]{daeu2022}, setting the parameter
+to zero and exchanging the two directions throughout.
+The twelve diameters use the repeated six-pair block posted by
+\href{https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/12\#issuecomment-6147523981}{D\"aubel}~\cite{daebel12}.
+
+\paragraph{Comparison of ring instances.}
+The auxiliary demands below give rings with $14$, $16$ and $24$
+vertices and $18$, $15$ and $21$ distinct demand pairs, respectively.
+Skutella's
+\href{https://arxiv.org/pdf/1405.0789v3\#page=15}{Figure~11}
+already attains $11/10$ on sixteen vertices with eighteen
+demands~\cite[preprint, p.~15]{sku2016}.
+At $9/8$, rozetyp~\cite{rozetyp2026} reports a direct check on
+a $48$-vertex ring from the same twelve split demands.
+Nguyen~\cite[Section~3]{nguyen2026} gives a $43$-vertex ring with
+$55$ distinct demand pairs and a $30$-vertex version allowing several
+demands on one pair. These comparisons concern the sizes of the
+realizations. We make no claim that the numbers of demands are minimal.
+
+\subsection{Demand lists}
+
+\noindent\textbf{14 vertices.} The two lists are
+\[
+\begin{aligned}
+\mathcal C={}&(13,5),\,(2,12),\,(13,5),\,(10,2),\,(4,4),\,(8,10),\,(7,3),\\
+\mathcal A={}&(1,2,5),\,(2,1,5),\,(3,2,6),\,(5,1,7),\,(6,2,5),\,(7,3,4),\\
+&\quad (9,1,4),\,(10,2,5),\,(10,3,7),\,(12,2,4),\,(13,3,9).
+\end{aligned}
+\]
+
+\noindent\textbf{16 vertices.} The two lists are
+\[
+\begin{aligned}
+\mathcal C={}&(6,4),\,(4,4),\,(4,6),\,(2,2),\,(3,7),\,(7,1),\,(3,7),\,(2,2),\\
+\mathcal A={}&(0,2,2),\,(2,3,3),\,(4,2,2),\,(6,6,4),\,(8,2,1),\\
+&\quad (12,2,2),\,(13,3,3).
+\end{aligned}
+\]
+
+\noindent\textbf{24 vertices.} The two lists are
+\[
+\begin{aligned}
+\mathcal C={}&(4,4),\,(5,11),\,(12,2),\,(8,8),\,(2,12),\,(11,5),\\
+&\quad (4,4),\,(5,11),\,(12,2),\,(8,8),\,(2,12),\,(11,5),\\
+\mathcal A={}&(1,4,3),\,(4,4,8),\,(7,4,3),\,(8,5,3),\,(10,6,5),\\
+&\quad (14,8,5),\,(17,2,3),\,(20,6,5),\,(23,5,3).
+\end{aligned}
+\]
+
+All demands have positive integer sizes, with distinct unordered
+endpoint pairs in each instance. The auxiliary arcs are all shorter
+than half a cycle. For each demand $i$ let $l_i$ be the clockwise
+length and $w_i$ its weight, including $l_i=m$ for a diameter.
+
+\begin{tabhere}
+\caption{Optima for the displayed instances. The digits are in the
+order of $\mathcal C$. Zero chooses the clockwise arc and one its
+complement. Every auxiliary arc in these particular witnesses is
+clockwise.}
+\label{tab:graphs}
+\begin{tabular}{@{}rrrrrrrc@{}}
+\toprule
+$n$&Demands&$D$&$\sum_i w_i l_i$&$L^*$&$L$&Gap$/D$&Witness\\
+\midrule
+14&18&9&469&$67/2$&43&$19/18$&\texttt{0101000}\\
+16&15&5&312&$39/2$&25&$11/10$&\texttt{01011000}\\
+24&21&8&1200&$50$&59&$9/8$&\texttt{001010110100}\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+\begin{proposition}\label{prop:rings}
+The three instances have the optimum peak loads in
+Table~\ref{tab:graphs}, with respectively $20$, $26$ and $50$
+integral routings attaining the optimum.
+\end{proposition}
+\begin{proof}
+Every routing has total load at least $H=\sum_i w_i l_i$.
+For the displayed fractional routing, summing the specified halves
+on each edge gives constant load $H/n$. One short check uses
+$e_j(s,l)=\mathbf 1\{(j-s)\bmod n<l\}$. Twice the load on edge
+$j$ equals
+\[
+  \sum_{i=0}^{m-1}\bigl[b_i+(a_i-b_i)e_j(i,m)\bigr]
+     + 2\sum_{(s,l,w)\in\mathcal A} w e_j(s,l).
+\]
+In the three cases the expression takes the values $67$, $39$
+and $100$ independently of $j$. This verifies the fractional optima.
+The listed integral witnesses give the claimed upper bounds on $L$.
+
+Here is an exact count at any integral cap $K$. For each diameter
+mask $x\in\{0,1\}^m$, form the vector $R(x)$ of loads with all
+auxiliary demands clockwise. Reversing a subset $F$ of the latter
+adds, on edge $j$, the amount
+\[
+     h_j(F)=\sum_{(s,l,w)\in F}w\bigl(1-2e_j(s,l)\bigr).
+\]
+It increases the total by $c(F)=\sum_{(s,l,w)\in F}w(n-2l)$,
+independently of $x$. Consequently the desired number is
+\begin{equation}\label{eq:count}
+   N(K)=\sum_{\substack{F\subseteq\mathcal A\\ c(F)\le nK-H}}
+       \left|\bigcap_{j=0}^{n-1}
+            \{x:R_j(x)\le K-h_j(F)\}\right|.
+\end{equation}
+This counts every integral solution at most once. Every omitted
+subset would exceed the total available capacity, so the count is
+also exhaustive.
+
+\begin{tabhere}
+\caption{Evaluation of~\eqref{eq:count}. Here $M$ denotes the
+displayed candidate integral peak. The fifth column counts subsets
+passing the total-capacity test at $M-1$.}
+\label{tab:caps}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$n$&$M$&Masks&All subsets&Retained&$N(M-1)$&$N(M)$\\
+\midrule
+14&43&128&2048&50&0&20\\
+16&25&256&128&54&0&26\\
+24&59&4096&512&128&0&50\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+Table~\ref{tab:caps} can be reproduced by initializing a set of all
+masks for each retained $F$, then deleting a mask on the first
+violated edge. An independent check simply loops over every binary
+routing without pruning. The largest such loop has $2^{21}$ entries.
+Both counts give zero at $M-1$ and the last column at $M$.
+Integrality of all loads finishes the proof.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:table}]
+Combine the network lower bounds in Proposition~\ref{prop:rings}
+with the triangle and square examples and edge subdivision.
+Lemma~\ref{lem:cross} transfers these lower bounds to the sequence
+problem. Together with the upper bounds of
+Section~\ref{sec:certificate} this proves every entry in the table.
+Since the sequence and network constants agree here at $m=\lfloor n/2\rfloor$,
+the edgewise conclusion follows from the same reduction.
+\end{proof}
+
+In the displayed instances all edge loads are equal before rounding.
+With the auxiliary demands fixed, the best integral witnesses already
+attain $L$. Thus the paired lists, divided by $2D$, also have
+exactly the stated sequence scores.
+
+\begin{proof}[Proof of Theorem~\ref{thm:minimum}, except for the three-size assertion]
+The upper bounds $C_{11}=B_{23}=11/10<9/8$ exclude all smaller
+sizes by monotonicity. The twenty-four-vertex instance has
+$(L-L^*)/D=(59-50)/8=9/8$. Its twelve diameter splits have the
+same score by the preceding observation.
+\end{proof}
+
+\subsection{Attainment with few distinct sizes}\label{sec:palette}
+
+The fourteen-vertex example above uses exactly the five sizes
+$4,5,6,7,9$. It proves sharpness of the necessary condition at the
+end of Section~\ref{sec:ranks}. In particular the least number of
+vertices permitting a gap above one with at most four distinct
+demand sizes is at least sixteen. We now attain sixteen with three
+sizes. We also realize the second rank order on fourteen vertices
+and realize $9/8$ with three sizes on twenty-four vertices.
+The tables below are alternative instances. The earlier lists
+on sixteen and twenty-four vertices use fewer positive pairs.
+
+For the second order take the seven diameter pairs of
+Table~\ref{tab:rank-witness}, second group, using the \emph{numerators}
+as the two components of $\mathcal C$. Take
+\[
+\begin{aligned}
+ \mathcal A={}&(0,1,1),\,(2,1,8),\,(3,2,6),\,(5,4,10),\,(6,1,1),\\
+&\quad (6,2,6),\,(7,1,1),\,(8,3,4),\,(8,4,8),\,(9,1,6),\\
+&\quad (10,3,8),\,(11,4,4),\,(12,4,4),\,(13,1,1).
+\end{aligned}
+\]
+For the three-size examples retain exactly the diameter lists in
+Section~\ref{sec:real}. On sixteen vertices take
+\[
+\begin{aligned}
+ \mathcal A={}&(0,2,4),\,(2,3,5),\,(4,1,2),\,(5,3,4),\,(6,3,2),\\
+&\quad (8,2,5),\,(9,3,2),\,(10,3,4),\,(13,1,2),\,(13,3,5).
+\end{aligned}
+\]
+On twenty-four vertices use Table~\ref{tab:local-links}.
+
+\begin{tabhere}
+\caption{Three-size instance on twenty-four vertices. An entry in
+column $l$ at row $s$ is the weight of the triple $(s,l,w)$.
+A dash denotes no demand.}
+\label{tab:local-links}
+\begin{tabular}{@{}rrrr@{\hspace{4em}}rrrr@{}}
+\toprule
+$s$&$l=1$&$l=2$&$l=3$&$s$&$l=1$&$l=2$&$l=3$\\
+\midrule
+0&--&7&--&12&--&--&7\\
+1&7&--&7&13&--&--&8\\
+2&8&--&8&14&--&4&8\\
+3&--&8&--&15&--&--&7\\
+4&8&--&4&16&--&--&7\\
+5&7&7&7&17&--&4&7\\
+6&--&7&--&18&--&--&7\\
+7&7&--&7&19&--&--&8\\
+8&8&--&8&20&--&4&8\\
+9&--&8&--&21&--&--&7\\
+10&8&--&4&22&--&--&7\\
+11&7&7&7&23&--&4&7\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+\begin{tabhere}
+\caption{Checks for the three alternative instances. The two last
+columns count the subsets retained by the total-capacity test at
+$L-1$ and the optimal integral routings.}
+\label{tab:local-scores}
+\begin{tabular}{@{}rcrrrrrrr@{}}
+\toprule
+$n$&Sizes&Demand pairs&$H$&$L^*$&$L$&Gap$/D$&Retained&Optima\\
+\midrule
+14&$1,4,6,8,10$&21&525&$75/2$&48&$21/20$&718&66\\
+16&$2,4,5$&18&344&$43/2$&27&$11/10$&33&30\\
+24&$4,7,8$&50&1608&$67$&76&$9/8$&54&32\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+For each list the given split equalizes the edge loads. Direct
+application of~\eqref{eq:count} gives Table~\ref{tab:local-scores},
+with $N(L-1)=0$ throughout. A second implementation visits the
+auxiliary demands in decreasing order of the length surcharge,
+subtracts that surcharge from a running total budget on reversal
+and checks the surviving vectors against every diameter routing.
+In particular the fifty-demand calculation does not require a
+loop over $2^{50}$ routings.

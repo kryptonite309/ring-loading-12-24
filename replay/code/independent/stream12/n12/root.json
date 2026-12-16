@@ -1,0 +1,11 @@
+{
+  "manifest_sha256": "1eeea264db283e12b99bc29756f5b9032df4efa0ce157a0a11714a0bc518f6a0",
+  "root": {
+    "branches": 44363,
+    "frontier": 203538,
+    "leaves": 102117,
+    "max_depth": 6,
+    "terms": 461324
+  },
+  "setup_sha256": "d3b2acb1bd64ef2d9ddd6ec84996e80754c3e474e3a47ead28786244f7fac264"
+}

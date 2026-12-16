@@ -1,0 +1,263 @@
+{
+  "counterexample_at_109_over_100": {
+    "U": [
+      65792,
+      260608,
+      195456,
+      258688,
+      260608,
+      390272,
+      195456,
+      388992
+    ],
+    "V": [
+      194816,
+      389632,
+      194176,
+      391552,
+      260608,
+      259968,
+      195456,
+      258688
+    ],
+    "denominator": 652800,
+    "minimizers": 16,
+    "minimizers_without_last": 1,
+    "score": 714112,
+    "value": "5579/5100",
+    "without_last": 582528,
+    "words": 256
+  },
+  "damaged_leaf": {
+    "compact.cpp": {
+      "exit_code": 2,
+      "failure": "STOP objective or constant path 2730.0 1364.0 676.0 2322.0 1570.0",
+      "options": [
+        "--num",
+        "45",
+        "--den",
+        "40",
+        "--slack",
+        "1",
+        "--contract",
+        "--strategy",
+        "1"
+      ],
+      "summary": {
+        "add": "93",
+        "anchored": "0",
+        "completed": "0",
+        "contraction": "1",
+        "depth": "4",
+        "find": "5",
+        "full": "0",
+        "leaves": "0",
+        "m": "12",
+        "nodes": "5",
+        "pivots": "33",
+        "rows": "118",
+        "slack": "1",
+        "strategy": "1",
+        "target": "45/40",
+        "tie": "0"
+      }
+    },
+    "search.cpp": {
+      "exit_code": 2,
+      "failure": "STOP objective or constant path 682.0",
+      "options": [
+        "--num",
+        "11",
+        "--den",
+        "10",
+        "--slack",
+        "0",
+        "--tie",
+        "0",
+        "--strategy",
+        "1",
+        "--contract"
+      ],
+      "summary": {
+        "add": "55",
+        "anchored": "0",
+        "completed": "0",
+        "contraction": "1",
+        "depth": "0",
+        "find": "1",
+        "full": "0",
+        "leaves": "0",
+        "m": "11",
+        "nodes": "1",
+        "pivots": "13",
+        "rows": "78",
+        "slack": "0",
+        "strategy": "1",
+        "target": "11/10",
+        "tie": "0"
+      }
+    }
+  },
+  "lower": {
+    "10": {
+      "U": [
+        6,
+        4,
+        4,
+        2,
+        3,
+        7,
+        3,
+        2,
+        0,
+        0
+      ],
+      "V": [
+        4,
+        4,
+        6,
+        2,
+        7,
+        1,
+        7,
+        2,
+        0,
+        0
+      ],
+      "denominator": 10,
+      "minimizers": 88,
+      "minimizers_without_last": 88,
+      "score": 11,
+      "without_last": 11,
+      "words": 1024
+    },
+    "11": {
+      "U": [
+        6,
+        4,
+        4,
+        2,
+        3,
+        7,
+        3,
+        2,
+        0,
+        0,
+        0
+      ],
+      "V": [
+        4,
+        4,
+        6,
+        2,
+        7,
+        1,
+        7,
+        2,
+        0,
+        0,
+        0
+      ],
+      "denominator": 10,
+      "minimizers": 176,
+      "minimizers_without_last": 176,
+      "score": 11,
+      "without_last": 11,
+      "words": 2048
+    },
+    "12": {
+      "U": [
+        4,
+        5,
+        12,
+        8,
+        2,
+        11,
+        4,
+        5,
+        12,
+        8,
+        2,
+        11
+      ],
+      "V": [
+        4,
+        11,
+        2,
+        8,
+        12,
+        5,
+        4,
+        11,
+        2,
+        8,
+        12,
+        5
+      ],
+      "denominator": 16,
+      "minimizers": 32,
+      "minimizers_without_last": 2,
+      "score": 18,
+      "without_last": 12,
+      "words": 4096
+    },
+    "8": {
+      "U": [
+        6,
+        4,
+        4,
+        2,
+        3,
+        7,
+        3,
+        2
+      ],
+      "V": [
+        4,
+        4,
+        6,
+        2,
+        7,
+        1,
+        7,
+        2
+      ],
+      "denominator": 10,
+      "minimizers": 22,
+      "minimizers_without_last": 2,
+      "score": 11,
+      "without_last": 7,
+      "words": 256
+    },
+    "9": {
+      "U": [
+        6,
+        4,
+        4,
+        2,
+        3,
+        7,
+        3,
+        2,
+        0
+      ],
+      "V": [
+        4,
+        4,
+        6,
+        2,
+        7,
+        1,
+        7,
+        2,
+        0
+      ],
+      "denominator": 10,
+      "minimizers": 44,
+      "minimizers_without_last": 44,
+      "score": 11,
+      "without_last": 11,
+      "words": 512
+    }
+  }
+}

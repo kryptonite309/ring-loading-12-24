@@ -1,0 +1,347 @@
+\section{All extremal sequences of length seven}\label{sec:ranks}
+
+The first length at which the gap exceeds one has a rigid width
+pattern. It also exhibits continuous families of splits that a
+generic perturbation would miss. We give both a necessary condition
+above one and a full equality classification at the maximum.
+
+\subsection{Two possible orders}
+
+Let $w_1\le\cdots\le w_7$ be the widths in sorted order, and
+$L=w_7>0$. Label the four smallest positions by $0,1,2,3$ in
+increasing order and all three others by $4$. Write these digits in
+the original cyclic order, allowing reversal. At this point tied
+widths can be ranked arbitrarily.
+
+\begin{theorem}\label{thm:ranks}
+If $A(W)>L$, then $w_1>0$, $w_1<w_2<w_3<w_4<w_5$, and the string
+of digits is one of
+\[
+              \mathrm{0243414}\quad\text{or}\quad
+              \mathrm{0424134}.
+\]
+The respective sharp upper bounds on $A(W)/L$ are $19/18$ and
+$21/20$. More precisely, for the corresponding number $\lambda$,
+\begin{equation}\label{eq:rank}
+          A(W)\le \frac{w_6+w_7}{2}+(\lambda-1)w_5 .
+\end{equation}
+Equality in $A(W)=\lambda L$ requires $w_5=w_6=w_7$.
+\end{theorem}
+
+\begin{proof}
+A one-sided pair could be set to zero and deleted, contradicting
+$C_6\le1$. Reduce $w_6,w_7$ to $w_5$ by subtracting half of the
+respective difference from each side. The cost in lifting a signing
+back to the original list is at most
+\[
+                  E=(w_6+w_7-2w_5)/2\le L-w_5
+\]
+at any cut. This is the usual symmetric width adjustment, as in
+Uyar~\cite[Section~2]{uyar2026}. If a side would become nonpositive,
+delete that pair and restore its smaller choice, still paying at most
+the indicated cost. There would then be at most six pairs of maximum
+width at most $w_5$, contradicting $A(W)>L$.
+Thus the reduced problem has three positions of maximum width
+and still has score greater than its maximum width.
+
+Rescale the reduced maximum to $1$. The $7!/3!$ strings obtained by
+permuting $\mathrm{0123444}$ give $60$ classes under rotation and
+reversal. A nonidentity rotation cannot fix the sole digit $0$.
+A reflection cannot fix the four distinct single digits. Use the
+lexicographically first representative of each class. The verification
+of the following finite statements is detailed below.
+\begin{enumerate}
+\item For $58$ representatives, all scores are at most one even with
+weak rank comparisons. The two exceptions are the strings in the
+theorem.
+\item The second exception has score at most $21/20$. The first
+has score at most $19/18$ by Theorem~\ref{thm:table}.
+\end{enumerate}
+Every possible tie among the first five ranks is now excluded.
+Indeed an adjacent tied pair can be relabeled without changing the
+instance. Table~\ref{tab:ties} gives, for each tied boundary, a
+relabeling in an excluded class. For a tie at $3,4$ one may exchange
+the $3$ with any one suitable $4$. This argument also applies to
+multiple ties.
+
+\begin{tabhere}
+\caption{An excluded representative obtained by exchanging tied ranks.}
+\label{tab:ties}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Order&$0,1$&$1,2$&$2,3$&$3,4$\\
+\midrule
+\texttt{0243414}&\texttt{0412434}&\texttt{0143424}&\texttt{0342414}&\texttt{0234414}\\
+\texttt{0424134}&\texttt{0341424}&\texttt{0414234}&\texttt{0421434}&\texttt{0324144}\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+Restoring the two large widths gives~\eqref{eq:rank} since
+$\lambda w_5+E=(w_6+w_7)/2+(\lambda-1)w_5$. Its right side is
+at most $\lambda L$, strictly so if $w_5<L$. The pairs in
+Table~\ref{tab:rank-witness} attain the asserted values, as can be
+checked by all $128$ sign words in each case.
+\end{proof}
+
+\begin{tabhere}
+\caption{Tight examples. Divide both rows in each group by the
+listed scale. The first width pattern occurs in D\"aubel's
+Figure~8(a) and Table~2~\cite{daeu2022}. The split shown here
+differs from both of those choices.}
+\label{tab:rank-witness}
+\begin{tabular}{@{}lrc l r@{}}
+\toprule
+Order&Scale&Side&Numerators&Optimal words\\
+\midrule
+\texttt{0243414}&18&$u$&$4,2,4,13,5,7,8$&18\\
+&&$v$&$4,10,14,1,13,3,10$&\\
+\addlinespace
+\texttt{0424134}&20&$u$&$1,15,2,12,4,4,3$&19\\
+&&$v$&$1,5,10,8,4,12,17$&\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+\subsection{The complete equality set}
+
+Work in units of $L/18$ and use the first order of
+Theorem~\ref{thm:ranks}. Write $x_0,\ldots,x_7$ for the unique
+sequence with
+\begin{equation}\label{eq:odd}
+          x_7=-x_0,\qquad x_i-x_{i-1}=u_i-v_i .
+\end{equation}
+Extend by $x_{i+7}=-x_i$. This change of variables is invertible
+given the widths. In particular
+$u_i=(d_i+x_i-x_{i-1})/2$.
+Digits refer to ranks and subscripts refer to positions or cuts.
+
+\begin{theorem}\label{thm:seven-all}
+Up to signed rotation, reversal, common exchange and scale,
+the complete set of maximizers at length seven has width vector
+\[
+                       (8,12,18,14,18,10,18).
+\]
+The vector $(x_0,\ldots,x_6)$ occupies exactly the three boxes in
+Table~\ref{tab:boxes}. All intervals in a row vary independently.
+\end{theorem}
+
+\begin{tabhere}
+\caption{The equality set, in units of $L/18$. Before quotienting by
+common exchange, also take the negatives of these rows.}
+\label{tab:boxes}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$x_0$&$x_1$&$x_2$&$x_3$&$x_4$&$x_5$&$x_6$\\
+\midrule
+$6$&$[2,6]$&$-2$&$[-2,0]$&$0$&$-4$&$-4$\\
+$6$&$2$&$-6$&$[-2,0]$&$-8$&$-4$&$-4$\\
+$6$&$6$&$-2$&$[-12,-10]$&$0$&$-8$&$-4$\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+\begin{proof}
+Theorem~\ref{thm:ranks} fixes the rank string and the three largest
+widths. For the four remaining widths we test deviations, in turn,
+below and above $8,10,12,14$ in rank order. Each of the eight
+strict deviations is incompatible with the \emph{weak} demand that
+every word have score at least $19$. The certificate convention and
+counts appear below. In particular this test does not discard
+maximizers lying on comparison hyperplanes.
+
+It remains to fix all splits with these widths. The bound for six
+items implies $\min(u_i,v_i)\ge1$, since deleting the item and
+reinserting a choice of smaller magnitude would otherwise give
+cost below $19$. Hence $|x_i-x_{i-1}|\le d_i-2$.
+For a sign vector $\sigma\in\{-1,1\}^7$ form
+\[
+  y_j=\sum_{i\le j}\sigma_i d_i-
+             \tfrac12\sum_{i=1}^7\sigma_i d_i,\qquad y_{j+7}=-y_j .
+\]
+A choice has $z_i=(\sigma_i d_i-u_i+v_i)/2$, so its signed
+deviation at cut $j$ is $y_j-x_j$. Its score is at least $19$
+if and only if
+\begin{equation}\label{eq:boxes}
+                  x_j\le y_j-19\quad\text{for some }0\le j<14.
+\end{equation}
+All $128$ such disjunctions must hold.
+
+The following short interval calculation checks both inclusions.
+For the forward check, take the upper endpoint of every coordinate
+of a candidate box and its odd extension. For every word at least
+one upper endpoint satisfies~\eqref{eq:boxes}. The upper and lower
+endpoints of adjacent coordinates also respect $d_i-2$ in the
+worst combination. Every point in each box therefore gives a
+legal attaining split.
+
+For the reverse inclusion keep $14$ upper bounds $U_i$ with
+lower bounds $-U_{i+7}$, reading indices modulo $14$. Initially
+every $U_i=30$. In fact, choose the word positive up to cut $i$
+and negative thereafter, or its negative for the other half.
+The signed peak is at that cut and is $49-x_i$, since
+$\sum d_j/2=49$. This proves the initial bounds. Form the shortest
+path distances $b_{ij}$ on the doubled cycle with edge lengths
+$d_i-2$ repeated twice.
+\begin{enumerate}
+\item Stop on an empty coordinate interval or if the entire current
+box is contained in one of the six displayed or negated boxes.
+\item Disregard a word already satisfied by some $U_i\le y_i-19$.
+For each remaining word retain the indices with $-U_{i+7}\le y_i-19$.
+An empty set closes the current box.
+\item Select a remaining word. For every retained index $i$ recurse
+with $U_j$ replaced by $\min(U_j,y_i-19+b_{ij})$ for every $j$.
+This update follows by the Lipschitz bound on the doubled cycle.
+\end{enumerate}
+Each recursive call decreases an integer bound. The procedure reports
+failure if no word remains before containment has been verified.
+The supplied implementation selects a shortest remaining list,
+breaking ties by largest total decrease at the listed indices and
+then by lexicographic sign order. It visits $5\,713$ distinct states,
+with $4\,289$ branches, $1\,405$ contradictions and $19$ containments.
+Every listed index is followed, so the calculation covers real
+coordinates, including nonintegral points on every boundary.
+\end{proof}
+
+
+\begin{corollary}\label{cor:count}
+At the maximum the number of optimal words is one of $15,16,17,18$.
+All four occur.
+\end{corollary}
+\begin{proof}
+All $y_i$ are odd integers, hence $y_i\pm19$ are even integers.
+Fix an even integer coordinate and replace every coordinate strictly
+between two consecutive even integers by the intervening odd integer.
+This preserves each comparison with an even integer, including
+equality. It also respects the odd extension and commutes with
+translations by $d_i-2$. The operation is nondecreasing and thus
+preserves the bounds on adjacent differences. One can therefore count
+the optimal words on each of the six boxes by testing representatives
+of the even points and open intervals. This leaves $42$ representatives
+including both signs. For the three rows of Table~\ref{tab:boxes}
+the numbers, obtained by testing~\eqref{eq:boxes} and equality on
+the $128$ words, are respectively
+\[
+\begin{aligned}
+ &15+[x_1\in\{2,6\}]+[x_3=-2]+2[x_3=0],\\
+ &15+[x_3=-2]+2[x_3=0],\\
+ &16+2[x_3=-12]+[x_3=-10].
+\end{aligned}
+\]
+Here brackets are indicators. Negation preserves the count.
+\end{proof}
+
+The two examples of D\"aubel~\cite[Figure~8(a) and Table~2 of
+the preprint]{daeu2022} correspond after reorientation to
+$(6,6,-2,-10,0,-8,-4)$ and $(6,2,-6,0,-8,-4,-4)$, respectively.
+These are endpoints in the third and second rows. The first example
+of Table~\ref{tab:rank-witness} occupies the other endpoint in the
+third row.
+
+\subsection{Equality in the other order}
+
+For the order $\mathrm{0424134}$ write the widths in units of $L/20$
+as $(a,20,c,20,b,d,20)$ with $a<b<c<d$. Define $x$ as in
+\eqref{eq:odd}, now in these new units.
+
+\begin{proposition}\label{prop:other-max}
+The inputs attaining $21L/20$ in the second order are precisely those
+in Table~\ref{tab:other-max}, together with their common exchanges.
+\end{proposition}
+
+\begin{tabhere}
+\caption{All maximizers in the second order, up to the indicated
+symmetries. The entries in brackets are closed real intervals.}
+\label{tab:other-max}
+\begin{tabular}{@{}llr@{}}
+\toprule
+$(a,b,c,d)$&$(x_0,\ldots,x_6)$&Optimal words\\
+\midrule
+$(2,8,12,16)$&$(8,8,2,10,6,6,6)$&19\\
+$(2,8,12,16)$&$(8,8,18,10,14,14,6)$&19\\
+$(8,10,12,14)$&$(5,5,1,3,3,[-3,-1],-11)$&13 or 14\\
+$(8,12,14,16)$&$(8,8,14,10,[10,12],[8,12],0)$&11 to 13\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+\begin{proof}
+The three largest widths are equal by Theorem~\ref{thm:ranks}.
+The possible remaining widths are obtained by a sequence of closed
+threshold tests at $21$. Begin with $a$. Exclude $a<2$,
+$2<a<8$ and $a>8$. Under $a=2$ the remaining three widths must
+be $8,12,16$, in that order. At each coordinate exclude the two
+strict deviations after fixing the preceding coordinates. Under
+$a=8$ exclude $b<10$, $10<b<12$ and $b>12$. For $b=10$ the
+remaining entries must be $12,14$, and for $b=12$ they must be
+$14,16$. Again test both deviations at each step. This accounts for
+$3+6+3+4+4=20$ trees. Every equality used along the way consists
+of two weak inequalities.
+
+The interval calculation of Theorem~\ref{thm:seven-all} applies
+with $19$ replaced by $21$ and an initial bound of
+$\tfrac12\sum_i d_i-21$. The edge lengths remain $d_i-2$.
+For the three distinct width vectors in the order of
+Table~\ref{tab:other-max} the respective counts of distinct states
+are $1\,012$, $5\,776$ and $17\,141$. For the word counts, in the
+third row the test boundaries are odd integers, so keep odd points
+and replace the open intervals by even representatives. The other
+rows use even boundaries. The third row has one additional optimal
+word at either endpoint of its interval. The last row has eleven
+optimal words in the interior and one additional word for each of the
+two varying coordinates at an endpoint.
+\end{proof}
+
+\subsection{Verification with exact width equalities}\label{sec:rankchecks}
+
+For the tests used in this section the following variations of
+Section~\ref{sec:certificate} matter. The coordinates are again
+scaled by $Q$, in the order specified by a digit string. In place of
+\eqref{eq:base} put the following rows, in order.
+\begin{enumerate}
+\item Put $0<Q$, $0<u_1$, $u_1<v_1$, and positivity of all entries
+starting with $u_2$. Global exchange permits the comparison at the
+first pair. For a strict target we may perturb the splits alone to
+avoid ties. Indeed on fixing all widths the derivative of a chosen
+step with respect to its own $u_j$ is always $-1$, so distinct
+signed peaks still have distinct coefficient vectors.
+\item Put $d_i\le Q$ for each position. Immediately after this row
+add $-d_i\le-Q$ for each occurrence of $4$. Then add
+$d_i+d_{i+1}>Q$ in cyclic order, by the six-item bound, followed by
+three weak comparisons between widths of ranks $0,1,2,3$.
+\item In the equality calculation only, relax $u_1<v_1$ to
+$u_1\le v_1$ and impose the tested strict deviation or open interval, with any
+previously fixed ranks entered as weak equalities.
+Then include the one-turn rows. Use \emph{weak} inequalities for
+every peak threshold and every comparison between peaks in the
+equality calculation, both at the root and in the subtrees.
+Every largest turn is among the children, even at a tie.
+\end{enumerate}
+With weak rows a leaf needs a positive constant after cancellation
+or a zero constant with at least one strict row of positive weight.
+For a leaf closing the weak system directly the count limit can be
+$16$, using the basic slack and up to $15$ additional rows.
+These small trees are supplied in full. Table~\ref{tab:rank-trees}
+lists their separate checks.
+\begin{tabhere}
+\caption{Width-order certificates. The last two rows use closed thresholds
+and strict deviations in the widths.}
+\label{tab:rank-trees}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Test & $P/Q$ & Trees & Branches & Leaves & Terms\\
+\midrule
+Other orders&$1/1$&58&65\,395&221\,652&1\,713\,209\\
+Second order&$21/20$&1&1\,495&4\,875&40\,324\\
+First-order equality&$19/18$&8&13\,483&44\,698&331\,822\\
+Second-order equality&$21/20$&20&42\,389&147\,506&1\,109\,381\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+A consequence for actual rings is that exceeding one on fourteen or
+fifteen vertices requires at least five distinct positive demand
+sizes. Indeed the minimal-split routing in Lemma~\ref{lem:cross}
+must have seven split demands. Their score must exceed even their
+own largest width, since the maximum demand over the whole graph is
+at least that large. Thus Theorem~\ref{thm:ranks} applies.

@@ -1,0 +1,64 @@
+{
+  "manifest": "30152bde1afdb48d7d9d1fe12b583b4ef2358e5887da09da4855dfa86f81106d",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "checker": "nanoda_bin 0.4.17",
+  "tool_sha256": {
+    "leanexport": "8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5",
+    "nanoda_bin": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "kernel_replay": true,
+  "entry": "C95",
+  "roots": [
+    "C95.Cert.Strict.open_witness",
+    "C95.Cert.Strict.contraction",
+    "C95.Cert.Strict.strict_witness",
+    "C95.Cert.Strict.dual_sound",
+    "C95.Cert.Strict.cover_sound",
+    "C95.Cert.Strict.from_plain",
+    "C95.Cert.Strict.from_short",
+    "C95.Cert.Strict.through_eleven",
+    "C95.Cert.Strict.through_twelve",
+    "C95.Cert.Strict.obstruction",
+    "C95.Cert.Strict.first_plateau",
+    "C95.Cert.Strict.second_plateau"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "export_meta": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "version": "4.36.0"
+    }
+  },
+  "lines": 1280765,
+  "bytes": 68069277,
+  "export_sha256": "8df5f7f523688b5e1a9437224a1fc9dfdaf4fe06661923bf1506411f5d783823",
+  "declarations": 15636,
+  "statements_sha256": "9c248be2070139ed69c67c6a60e3afdcfbf490aa664f20b7e8e92fb28f9aa2ff",
+  "negative_controls": {
+    "last_theorem_id": 87022,
+    "before": 1178933,
+    "after": 1178850,
+    "forbidden": {
+      "status": 1,
+      "diagnostic": "unpermitted axiom \"propext\""
+    },
+    "incorrect": {
+      "status": 101,
+      "diagnostic": "assertion failed: self.def_eq(u, v)"
+    }
+  },
+  "checker_config_sha256": "6f6d9b71a6d20bab4236cc186851052b7fc12e8e2ef68767e28880b0879bc9f2",
+  "replay_sha256": "0baf0a8bba0f84abb0312af3731df7d12a2149702836bb8192639da05e0337e2"
+}

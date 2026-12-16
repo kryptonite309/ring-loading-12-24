@@ -1,0 +1,51 @@
+{
+  "small/proof6.gz": {
+    "truncated": true,
+    "trailing": true,
+    "bad_opcode": true,
+    "overlong": true,
+    "weight": true,
+    "wrong_root": true,
+    "weaker_theorem_accepted": true
+  },
+  "small/proof7.gz": {
+    "truncated": true,
+    "trailing": true,
+    "bad_opcode": true,
+    "overlong": true,
+    "weight": true,
+    "wrong_root": true
+  },
+  "palettes/ranks.gz": {
+    "truncated": true,
+    "trailing": true,
+    "bad_opcode": true,
+    "overlong": true,
+    "weight": true,
+    "wrong_root": true
+  },
+  "palettes/second.gz": {
+    "truncated": true,
+    "trailing": true,
+    "bad_opcode": true,
+    "overlong": true,
+    "weight": true,
+    "wrong_root": true
+  },
+  "palettes/unique.gz": {
+    "truncated": true,
+    "trailing": true,
+    "bad_opcode": true,
+    "overlong": true,
+    "weight": true,
+    "wrong_root": true
+  },
+  "palettes/locus.gz": {
+    "truncated": true,
+    "trailing": true,
+    "bad_opcode": true,
+    "overlong": true,
+    "weight": true,
+    "wrong_root": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "cflags": [
+    "-std=c++20",
+    "-O3",
+    "-march=native",
+    "-Wall",
+    "-Wextra",
+    "-ffp-contract=off",
+    "-mprefer-vector-width=512",
+    "-DCOUNT=12"
+  ],
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "depth": 6,
+  "hashes": {
+    "checker": "1ca7260a1d4f3a606acde088b307dc9f55522efc372cb7f61a27d3f2574220fd",
+    "checker.cpp": "dcd66c80ef922510c88d80eef53ce9cd038ce1af5915161686e74d70e582d2e8",
+    "producer": "25b58523cdaac2d6133bb92fd9f25ca090c532ad0a8bd663e91b9efca18b369e",
+    "producer.cpp": "39ffe7b78c5d9a6481b472507e867a0943e64c011b18240ba37d9ad2145db741"
+  },
+  "inputs": {
+    "check.cpp": "dcd66c80ef922510c88d80eef53ce9cd038ce1af5915161686e74d70e582d2e8",
+    "compact.cpp": "ce06be600bfc92145dc1dd4ee9fca78c2b97c4694908aedbddd61cc92e08ab3f",
+    "emit.py": "c5f8378462de841604abfdc38bfac995c0103935f682b46f0234e790f305dd08",
+    "replay.py": "9ed0552cdd4128ec73e73bbd498aabf6d1344aca4d0ce70adb8eea6d7166764f"
+  },
+  "n": 12,
+  "ratio": "9/8",
+  "requires_lower_length": true
+}

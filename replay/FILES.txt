@@ -1,0 +1,283 @@
+Relative path	Role
+FILES.txt	File index including this entry
+MANIFEST.sha256	SHA-256 digests of all other files
+README.txt	Start here. Scope, commands, prerequisites and limitations
+SOURCE.txt	Source digests and derivation of retained material
+code/continuous/audit.py	Python program
+code/continuous/compact.cpp	C++ source
+code/continuous/controls.py	Python program
+code/continuous/driver.py	Python program
+code/continuous/evidence/controls.json	Input, configuration or recorded result
+code/continuous/evidence/ledger11.json	Input, configuration or recorded result
+code/continuous/evidence/ledger12.json	Input, configuration or recorded result
+code/continuous/evidence/miniature.json	Input, configuration or recorded result
+code/continuous/evidence/n10/completed.jsonl	Per-job journal
+code/continuous/evidence/n10/meta.json	Input, configuration or recorded result
+code/continuous/evidence/n10/paths.txt	Text input or record
+code/continuous/evidence/n10/proof.json	Input, configuration or recorded result
+code/continuous/evidence/n10/search.cpp	C++ source
+code/continuous/evidence/n10/top.json	Input, configuration or recorded result
+code/continuous/evidence/n11-full/completed.jsonl	Per-job journal
+code/continuous/evidence/n11-full/meta.json	Input, configuration or recorded result
+code/continuous/evidence/n11-full/paths.txt	Text input or record
+code/continuous/evidence/n11-full/proof.json	Input, configuration or recorded result
+code/continuous/evidence/n11-full/search.cpp	C++ source
+code/continuous/evidence/n11-full/top.json	Input, configuration or recorded result
+code/continuous/evidence/n12/closed.tsv	Original supporting file
+code/continuous/evidence/n12/compact.cpp	C++ source
+code/continuous/evidence/n12/meta.json	Input, configuration or recorded result
+code/continuous/evidence/n12/paths.txt	Text input or record
+code/continuous/evidence/n12/proof.json	Input, configuration or recorded result
+code/continuous/evidence/n12/top.json	Input, configuration or recorded result
+code/continuous/evidence/n8/completed.jsonl	Per-job journal
+code/continuous/evidence/n8/meta.json	Input, configuration or recorded result
+code/continuous/evidence/n8/paths.txt	Text input or record
+code/continuous/evidence/n8/proof.json	Input, configuration or recorded result
+code/continuous/evidence/n8/search.cpp	C++ source
+code/continuous/evidence/n8/top.json	Input, configuration or recorded result
+code/continuous/evidence/n9/completed.jsonl	Per-job journal
+code/continuous/evidence/n9/meta.json	Input, configuration or recorded result
+code/continuous/evidence/n9/paths.txt	Text input or record
+code/continuous/evidence/n9/proof.json	Input, configuration or recorded result
+code/continuous/evidence/n9/search.cpp	C++ source
+code/continuous/evidence/n9/top.json	Input, configuration or recorded result
+code/continuous/evidence/scalar.json	Input, configuration or recorded result
+code/continuous/evidence/through11.json	Input, configuration or recorded result
+code/continuous/evidence/ubsan.json	Input, configuration or recorded result
+code/continuous/ledger.py	Python program
+code/continuous/miniature.py	Python program
+code/continuous/pilot/control.txt	Text input or record
+code/continuous/scalar.py	Python program
+code/continuous/search.cpp	C++ source
+code/continuous/twelve.py	Python program
+code/eight-formal/C95.lean	Lean source
+code/eight-formal/Finite8.lean	Lean source
+code/eight-formal/Verify.lean	Lean source
+code/eight-formal/assemble.py	Python program
+code/eight-formal/build8.py	Python program
+code/eight-formal/external/checker.json	Input, configuration or recorded result
+code/eight-formal/external/forbidden.log	Saved computation or checker log
+code/eight-formal/external/incorrect.log	Saved computation or checker log
+code/eight-formal/external/kernel.log	Saved computation or checker log
+code/eight-formal/external/nanoda.log	Saved computation or checker log
+code/eight-formal/external/receipt.json	Input, configuration or recorded result
+code/eight-formal/external/replay.py	Python program
+code/eight-formal/external/statements.txt	Text input or record
+code/eight-formal/external/verify.log	Saved computation or checker log
+code/eight-formal/inputs.sha256	Input digests
+code/finite-combined/C95.lean	Lean source
+code/finite-combined/C95/Cases6.lean	Lean source
+code/finite-combined/C95/Cases7.lean	Lean source
+code/finite-combined/C95/Count14.lean	Lean source
+code/finite-combined/C95/Count16.lean	Lean source
+code/finite-combined/C95/Count24.lean	Lean source
+code/finite-combined/C95/CountTree.lean	Lean source
+code/finite-combined/C95/Diameters.lean	Lean source
+code/finite-combined/C95/Finite6.lean	Lean source
+code/finite-combined/C95/Finite7.lean	Lean source
+code/finite-combined/C95/FiniteBridge.lean	Lean source
+code/finite-combined/C95/FiniteCore.lean	Lean source
+code/finite-combined/C95/FiniteMain.lean	Lean source
+code/finite-combined/C95/FiniteNetwork.lean	Lean source
+code/finite-combined/C95/FiniteNormalize.lean	Lean source
+code/finite-combined/C95/FinitePadding.lean	Lean source
+code/finite-combined/C95/FiniteTurns.lean	Lean source
+code/finite-combined/C95/Graph14.lean	Lean source
+code/finite-combined/C95/Graph16.lean	Lean source
+code/finite-combined/C95/Graph24.lean	Lean source
+code/finite-combined/C95/GraphLower.lean	Lean source
+code/finite-combined/C95/GraphOptima.lean	Lean source
+code/finite-combined/C95/Instantiate6.lean	Lean source
+code/finite-combined/C95/Instantiate7.lean	Lean source
+code/finite-combined/C95/PairTree.lean	Lean source
+code/finite-combined/C95/RealLoads.lean	Lean source
+code/finite-combined/C95/Replay6.lean	Lean source
+code/finite-combined/C95/Replay7.lean	Lean source
+code/finite-combined/C95/Replay7Part00.lean	Lean source
+code/finite-combined/C95/Replay7Part01.lean	Lean source
+code/finite-combined/C95/Replay7Part02.lean	Lean source
+code/finite-combined/C95/Replay7Part03.lean	Lean source
+code/finite-combined/C95/Replay7Part04.lean	Lean source
+code/finite-combined/C95/Replay7Part05.lean	Lean source
+code/finite-combined/C95/Replay7Part06.lean	Lean source
+code/finite-combined/C95/Replay7Part07.lean	Lean source
+code/finite-combined/C95/Routing.lean	Lean source
+code/finite-combined/C95/RoutingFinite.lean	Lean source
+code/finite-combined/C95/Signed.lean	Lean source
+code/finite-combined/Verify.lean	Lean source
+code/finite-combined/audit/inputs.sha256	Input digests
+code/finite-combined/audit/rebuild.log	Saved computation or checker log
+code/finite-combined/audit/verified.json	Input, configuration or recorded result
+code/finite-combined/external/checker.json	Input, configuration or recorded result
+code/finite-combined/external/forbidden.log	Saved computation or checker log
+code/finite-combined/external/incorrect.log	Saved computation or checker log
+code/finite-combined/external/kernel.log	Saved computation or checker log
+code/finite-combined/external/nanoda.log	Saved computation or checker log
+code/finite-combined/external/receipt.json	Input, configuration or recorded result
+code/finite-combined/external/replay.py	Python program
+code/finite-combined/external/statements.txt	Text input or record
+code/finite-combined/external/verify.log	Saved computation or checker log
+code/finite-combined/independent/graphs/rings.json	Input, configuration or recorded result
+code/finite-combined/independent/graphs/summary.json	Input, configuration or recorded result
+code/finite-combined/independent/small/proof6.gz	Compressed proof data
+code/finite-combined/independent/small/proof7.gz	Compressed proof data
+code/finite-combined/lake-manifest.json	Input, configuration or recorded result
+code/finite-combined/lakefile.toml	Project configuration
+code/finite-combined/lean-toolchain	Lean toolchain pin
+code/finite-combined/sources/SHA256SUMS	Original supporting file
+code/finite-combined/sources/build.py	Python program
+code/finite-combined/sources/generate.py	Python program
+code/finite-combined/sources/rebuild.sh.txt	Text input or record
+code/finite-combined/verify.py	Python program
+code/hard/blocks.py	Python program
+code/hard/verify.py	Python program
+code/independent/graphs/full.json	Input, configuration or recorded result
+code/independent/graphs/full.py	Python program
+code/independent/graphs/rings.json	Input, configuration or recorded result
+code/independent/graphs/rings.py	Python program
+code/independent/graphs/summary.json	Input, configuration or recorded result
+code/independent/mutate.json	Input, configuration or recorded result
+code/independent/mutate.py	Python program
+code/independent/palettes/allboxes.json	Input, configuration or recorded result
+code/independent/palettes/allboxes.py	Python program
+code/independent/palettes/alternate.json	Input, configuration or recorded result
+code/independent/palettes/boxcover.py	Python program
+code/independent/palettes/boxes.json	Input, configuration or recorded result
+code/independent/palettes/exact.json	Input, configuration or recorded result
+code/independent/palettes/exact.py	Python program
+code/independent/palettes/locus.gz	Compressed proof data
+code/independent/palettes/locus.json	Input, configuration or recorded result
+code/independent/palettes/locus.py	Python program
+code/independent/palettes/rankcheck.py	Python program
+code/independent/palettes/rankmake.py	Python program
+code/independent/palettes/ranks.gz	Compressed proof data
+code/independent/palettes/ranks.json	Input, configuration or recorded result
+code/independent/palettes/rings.json	Input, configuration or recorded result
+code/independent/palettes/second.gz	Compressed proof data
+code/independent/palettes/second.json	Input, configuration or recorded result
+code/independent/palettes/second.py	Python program
+code/independent/palettes/unique.gz	Compressed proof data
+code/independent/palettes/unique.json	Input, configuration or recorded result
+code/independent/palettes/unique.py	Python program
+code/independent/probe.cpp	C++ source
+code/independent/recompute.py	Python program
+code/independent/row_audit.json	Input, configuration or recorded result
+code/independent/row_audit.py	Python program
+code/independent/slices/10-pair.gz	Compressed proof data
+code/independent/slices/10-top.gz	Compressed proof data
+code/independent/slices/10.json	Input, configuration or recorded result
+code/independent/slices/11-pair.gz	Compressed proof data
+code/independent/slices/11-top.gz	Compressed proof data
+code/independent/slices/11.json	Input, configuration or recorded result
+code/independent/slices/12-pair.gz	Compressed proof data
+code/independent/slices/12-top.gz	Compressed proof data
+code/independent/slices/12.json	Input, configuration or recorded result
+code/independent/slices/8-pair.gz	Compressed proof data
+code/independent/slices/8-top.gz	Compressed proof data
+code/independent/slices/8.json	Input, configuration or recorded result
+code/independent/slices/9-pair.gz	Compressed proof data
+code/independent/slices/9-top.gz	Compressed proof data
+code/independent/slices/9.json	Input, configuration or recorded result
+code/independent/slices/audit.py	Python program
+code/independent/slices/make.py	Python program
+code/independent/slices/results.json	Input, configuration or recorded result
+code/independent/slices/selection.py	Python program
+code/independent/small/make.py	Python program
+code/independent/small/proof6.gz	Compressed proof data
+code/independent/small/proof7.gz	Compressed proof data
+code/independent/small/proof8.gz	Compressed proof data
+code/independent/small/smallcheck.py	Python program
+code/independent/small/summary.json	Input, configuration or recorded result
+code/independent/stream/check.cpp	C++ source
+code/independent/stream/compare.py	Python program
+code/independent/stream/early/emit.py	Python program
+code/independent/stream/emit.py	Python program
+code/independent/stream/n10-comparison.json	Input, configuration or recorded result
+code/independent/stream/n10/manifest.txt	Text input or record
+code/independent/stream/n10/replay.json	Input, configuration or recorded result
+code/independent/stream/n10/root.json	Input, configuration or recorded result
+code/independent/stream/n10/setup.json	Input, configuration or recorded result
+code/independent/stream/n10/verified.jsonl	Per-job journal
+code/independent/stream/n11-comparison.json	Input, configuration or recorded result
+code/independent/stream/n11full/manifest.txt	Text input or record
+code/independent/stream/n11full/replay.json	Input, configuration or recorded result
+code/independent/stream/n11full/root.json	Input, configuration or recorded result
+code/independent/stream/n11full/setup.json	Input, configuration or recorded result
+code/independent/stream/n11full/verified.jsonl	Per-job journal
+code/independent/stream/n8-comparison.json	Input, configuration or recorded result
+code/independent/stream/n8/manifest.txt	Text input or record
+code/independent/stream/n8/replay.json	Input, configuration or recorded result
+code/independent/stream/n8/root.json	Input, configuration or recorded result
+code/independent/stream/n8/setup.json	Input, configuration or recorded result
+code/independent/stream/n8/verified.jsonl	Per-job journal
+code/independent/stream/n9-comparison.json	Input, configuration or recorded result
+code/independent/stream/n9/manifest.txt	Text input or record
+code/independent/stream/n9/replay.json	Input, configuration or recorded result
+code/independent/stream/n9/root.json	Input, configuration or recorded result
+code/independent/stream/n9/setup.json	Input, configuration or recorded result
+code/independent/stream/n9/verified.jsonl	Per-job journal
+code/independent/stream/replay.py	Python program
+code/independent/stream12/check.cpp	C++ source
+code/independent/stream12/compare.py	Python program
+code/independent/stream12/emit.py	Python program
+code/independent/stream12/n12-comparison.json	Input, configuration or recorded result
+code/independent/stream12/n12/manifest.txt	Text input or record
+code/independent/stream12/n12/replay.json	Input, configuration or recorded result
+code/independent/stream12/n12/root.json	Input, configuration or recorded result
+code/independent/stream12/n12/setup.json	Input, configuration or recorded result
+code/independent/stream12/n12/verified.jsonl	Per-job journal
+code/independent/stream12/replay.py	Python program
+code/independent/table_audit.json	Input, configuration or recorded result
+code/independent/table_audit.py	Python program
+code/independent/tree_shape.json	Input, configuration or recorded result
+code/independent/tree_shape.py	Python program
+code/prior/box_replay.json	Input, configuration or recorded result
+code/prior/box_replay.py	Python program
+code/prior/rank_negative.json	Input, configuration or recorded result
+code/prior/rank_negative.py	Python program
+code/prior/rank_replay.json	Input, configuration or recorded result
+code/prior/rank_replay.py	Python program
+code/strict-formal/C95.lean	Lean source
+code/strict-formal/C95/Count14.lean	Lean source
+code/strict-formal/C95/Count16.lean	Lean source
+code/strict-formal/C95/Count24.lean	Lean source
+code/strict-formal/C95/CountTree.lean	Lean source
+code/strict-formal/C95/Diameters.lean	Lean source
+code/strict-formal/C95/FiniteNetwork.lean	Lean source
+code/strict-formal/C95/FiniteNormalize.lean	Lean source
+code/strict-formal/C95/FinitePadding.lean	Lean source
+code/strict-formal/C95/FiniteTurns.lean	Lean source
+code/strict-formal/C95/Graph14.lean	Lean source
+code/strict-formal/C95/Graph16.lean	Lean source
+code/strict-formal/C95/Graph24.lean	Lean source
+code/strict-formal/C95/GraphLower.lean	Lean source
+code/strict-formal/C95/GraphOptima.lean	Lean source
+code/strict-formal/C95/PairTree.lean	Lean source
+code/strict-formal/C95/RealLoads.lean	Lean source
+code/strict-formal/C95/Routing.lean	Lean source
+code/strict-formal/C95/RoutingFinite.lean	Lean source
+code/strict-formal/C95/Signed.lean	Lean source
+code/strict-formal/C95/StrictContract.lean	Lean source
+code/strict-formal/C95/StrictCover.lean	Lean source
+code/strict-formal/C95/StrictFinal.lean	Lean source
+code/strict-formal/C95/StrictOpen.lean	Lean source
+code/strict-formal/Rotate.txt	Text input or record
+code/strict-formal/Verify.lean	Lean source
+code/strict-formal/audit/inputs.sha256	Input digests
+code/strict-formal/audit/rebuild.log	Saved computation or checker log
+code/strict-formal/external/checker.json	Input, configuration or recorded result
+code/strict-formal/external/forbidden.log	Saved computation or checker log
+code/strict-formal/external/incorrect.log	Saved computation or checker log
+code/strict-formal/external/kernel.log	Saved computation or checker log
+code/strict-formal/external/nanoda.log	Saved computation or checker log
+code/strict-formal/external/receipt.json	Input, configuration or recorded result
+code/strict-formal/external/replay.py	Python program
+code/strict-formal/external/statements.txt	Text input or record
+code/strict-formal/external/verify.log	Saved computation or checker log
+code/strict-formal/lake-manifest.json	Input, configuration or recorded result
+code/strict-formal/lakefile.toml	Project configuration
+code/strict-formal/lean-toolchain	Lean toolchain pin
+paper/certification.tex	Frozen table input for the source comparison
+paper/orders.tex	Frozen table input for the source comparison
+paper/realizations.tex	Frozen table input for the source comparison
+verify.py	Main verification driver

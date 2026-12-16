@@ -1,0 +1,1426 @@
+{
+  "six": {
+    "path": "small/proof6.gz",
+    "sha256": "ad1f97db71669fef2e2494c9f1dd7e4b095b7a9fc3be18817e1d6ddabfc89b11",
+    "raw_sha256": "3a6f3edc868b4804d7d20f3840ed9adefa43afbcaf78c277ef83d0cb4caec9dd",
+    "count": 1,
+    "totals": {
+      "nodes": 395,
+      "leaves": 1009,
+      "terms": 8032,
+      "zero_constant_strict_leaves": 817,
+      "weak_only_leaves": 0
+    },
+    "by_case": {
+      "6": {
+        "bytes": 18895,
+        "nodes": 395,
+        "leaves": 1009,
+        "terms": 8032,
+        "zero_constant_strict_leaves": 817,
+        "weak_only_leaves": 0,
+        "max_terms": 13,
+        "max_depth": 12,
+        "max_coefficient": 192
+      }
+    }
+  },
+  "seven": {
+    "path": "small/proof7.gz",
+    "sha256": "1187df5bc9143af9a3fa1dc8b8ff11b794f2662fbfcc043af9f42126cebd0f4f",
+    "raw_sha256": "37e85d711b6a58d630116b6e9976d8b21588f0f498d4ad43ca9e48db7e040758",
+    "count": 1,
+    "totals": {
+      "nodes": 8168,
+      "leaves": 25999,
+      "terms": 254723,
+      "zero_constant_strict_leaves": 1461,
+      "weak_only_leaves": 0
+    },
+    "by_case": {
+      "7": {
+        "bytes": 584625,
+        "nodes": 8168,
+        "leaves": 25999,
+        "terms": 254723,
+        "zero_constant_strict_leaves": 1461,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 18,
+        "max_coefficient": 1408
+      }
+    }
+  },
+  "rank": {
+    "path": "palettes/ranks.gz",
+    "sha256": "fea5ac29f46fd337369b6133d7daa4f27c52230bf7842f387c4adcd55ab8bce1",
+    "raw_sha256": "1faffab5d7427d74a3002c5074dc8b2164a3cc96aceee328e0bc7027061e807a",
+    "count": 58,
+    "totals": {
+      "nodes": 65395,
+      "leaves": 221652,
+      "terms": 1713209,
+      "zero_constant_strict_leaves": 186658,
+      "weak_only_leaves": 0
+    },
+    "by_case": {
+      "0123444": {
+        "bytes": 66906,
+        "nodes": 1063,
+        "leaves": 3735,
+        "terms": 28655,
+        "zero_constant_strict_leaves": 3094,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 15,
+        "max_coefficient": 112
+      },
+      "0124344": {
+        "bytes": 62621,
+        "nodes": 1022,
+        "leaves": 3537,
+        "terms": 26697,
+        "zero_constant_strict_leaves": 2969,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 14,
+        "max_coefficient": 256
+      },
+      "0124434": {
+        "bytes": 61988,
+        "nodes": 1010,
+        "leaves": 3511,
+        "terms": 26459,
+        "zero_constant_strict_leaves": 2974,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 15,
+        "max_coefficient": 256
+      },
+      "0124443": {
+        "bytes": 71138,
+        "nodes": 1098,
+        "leaves": 3865,
+        "terms": 30591,
+        "zero_constant_strict_leaves": 3218,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 14,
+        "max_coefficient": 280
+      },
+      "0132444": {
+        "bytes": 64939,
+        "nodes": 1059,
+        "leaves": 3691,
+        "terms": 27700,
+        "zero_constant_strict_leaves": 3087,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 192
+      },
+      "0134244": {
+        "bytes": 53321,
+        "nodes": 902,
+        "leaves": 3043,
+        "terms": 22668,
+        "zero_constant_strict_leaves": 2556,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 14,
+        "max_coefficient": 256
+      },
+      "0134424": {
+        "bytes": 64462,
+        "nodes": 1079,
+        "leaves": 3673,
+        "terms": 27450,
+        "zero_constant_strict_leaves": 3093,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 256
+      },
+      "0134442": {
+        "bytes": 83240,
+        "nodes": 1255,
+        "leaves": 4397,
+        "terms": 35957,
+        "zero_constant_strict_leaves": 3587,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 232
+      },
+      "0142344": {
+        "bytes": 63028,
+        "nodes": 1034,
+        "leaves": 3621,
+        "terms": 26808,
+        "zero_constant_strict_leaves": 3019,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 320
+      },
+      "0142434": {
+        "bytes": 103572,
+        "nodes": 1396,
+        "leaves": 5153,
+        "terms": 43515,
+        "zero_constant_strict_leaves": 4309,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 18,
+        "max_coefficient": 1024
+      },
+      "0142443": {
+        "bytes": 73061,
+        "nodes": 1161,
+        "leaves": 4093,
+        "terms": 31211,
+        "zero_constant_strict_leaves": 3431,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 14,
+        "max_coefficient": 256
+      },
+      "0143244": {
+        "bytes": 63229,
+        "nodes": 1032,
+        "leaves": 3591,
+        "terms": 26924,
+        "zero_constant_strict_leaves": 2947,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 320
+      },
+      "0143424": {
+        "bytes": 78165,
+        "nodes": 1183,
+        "leaves": 4141,
+        "terms": 32948,
+        "zero_constant_strict_leaves": 3428,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 17,
+        "max_coefficient": 1280
+      },
+      "0143442": {
+        "bytes": 82201,
+        "nodes": 1249,
+        "leaves": 4419,
+        "terms": 35357,
+        "zero_constant_strict_leaves": 3583,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 384
+      },
+      "0144234": {
+        "bytes": 56612,
+        "nodes": 941,
+        "leaves": 3227,
+        "terms": 24103,
+        "zero_constant_strict_leaves": 2719,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 256
+      },
+      "0144243": {
+        "bytes": 65733,
+        "nodes": 1074,
+        "leaves": 3659,
+        "terms": 28092,
+        "zero_constant_strict_leaves": 3054,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 256
+      },
+      "0144324": {
+        "bytes": 65728,
+        "nodes": 1077,
+        "leaves": 3713,
+        "terms": 28047,
+        "zero_constant_strict_leaves": 3098,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 256
+      },
+      "0144342": {
+        "bytes": 80553,
+        "nodes": 1267,
+        "leaves": 4353,
+        "terms": 34584,
+        "zero_constant_strict_leaves": 3564,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 14,
+        "max_coefficient": 384
+      },
+      "0144423": {
+        "bytes": 88997,
+        "nodes": 1417,
+        "leaves": 4929,
+        "terms": 38131,
+        "zero_constant_strict_leaves": 3950,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 14,
+        "max_coefficient": 256
+      },
+      "0144432": {
+        "bytes": 89716,
+        "nodes": 1404,
+        "leaves": 4881,
+        "terms": 38565,
+        "zero_constant_strict_leaves": 3832,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 176
+      },
+      "0213444": {
+        "bytes": 59003,
+        "nodes": 1002,
+        "leaves": 3353,
+        "terms": 25146,
+        "zero_constant_strict_leaves": 2919,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 15,
+        "max_coefficient": 160
+      },
+      "0214344": {
+        "bytes": 55193,
+        "nodes": 987,
+        "leaves": 3221,
+        "terms": 23371,
+        "zero_constant_strict_leaves": 2845,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 15,
+        "max_coefficient": 256
+      },
+      "0214434": {
+        "bytes": 67277,
+        "nodes": 1137,
+        "leaves": 3853,
+        "terms": 28624,
+        "zero_constant_strict_leaves": 3381,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 15,
+        "max_coefficient": 208
+      },
+      "0214443": {
+        "bytes": 66379,
+        "nodes": 1068,
+        "leaves": 3661,
+        "terms": 28452,
+        "zero_constant_strict_leaves": 3175,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 15,
+        "max_coefficient": 176
+      },
+      "0231444": {
+        "bytes": 52987,
+        "nodes": 923,
+        "leaves": 3159,
+        "terms": 22404,
+        "zero_constant_strict_leaves": 2756,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 12,
+        "max_coefficient": 256
+      },
+      "0234144": {
+        "bytes": 41411,
+        "nodes": 786,
+        "leaves": 2525,
+        "terms": 17393,
+        "zero_constant_strict_leaves": 2224,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 128
+      },
+      "0234414": {
+        "bytes": 42748,
+        "nodes": 826,
+        "leaves": 2625,
+        "terms": 17918,
+        "zero_constant_strict_leaves": 2296,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 14,
+        "max_coefficient": 256
+      },
+      "0241344": {
+        "bytes": 52583,
+        "nodes": 934,
+        "leaves": 3117,
+        "terms": 22222,
+        "zero_constant_strict_leaves": 2730,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 14,
+        "max_coefficient": 256
+      },
+      "0241434": {
+        "bytes": 64337,
+        "nodes": 1068,
+        "leaves": 3625,
+        "terms": 27011,
+        "zero_constant_strict_leaves": 3131,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 15,
+        "max_coefficient": 1024
+      },
+      "0241443": {
+        "bytes": 56219,
+        "nodes": 976,
+        "leaves": 3247,
+        "terms": 23873,
+        "zero_constant_strict_leaves": 2807,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 256
+      },
+      "0243144": {
+        "bytes": 48872,
+        "nodes": 861,
+        "leaves": 2883,
+        "terms": 20674,
+        "zero_constant_strict_leaves": 2478,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 12,
+        "max_coefficient": 288
+      },
+      "0244134": {
+        "bytes": 44663,
+        "nodes": 826,
+        "leaves": 2671,
+        "terms": 18827,
+        "zero_constant_strict_leaves": 2327,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 128
+      },
+      "0244143": {
+        "bytes": 49857,
+        "nodes": 902,
+        "leaves": 2917,
+        "terms": 21072,
+        "zero_constant_strict_leaves": 2508,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 12,
+        "max_coefficient": 256
+      },
+      "0244314": {
+        "bytes": 44873,
+        "nodes": 858,
+        "leaves": 2751,
+        "terms": 18822,
+        "zero_constant_strict_leaves": 2392,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 192
+      },
+      "0244413": {
+        "bytes": 60842,
+        "nodes": 1032,
+        "leaves": 3471,
+        "terms": 25914,
+        "zero_constant_strict_leaves": 2937,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 14,
+        "max_coefficient": 192
+      },
+      "0312444": {
+        "bytes": 59060,
+        "nodes": 1026,
+        "leaves": 3393,
+        "terms": 25111,
+        "zero_constant_strict_leaves": 2958,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 13,
+        "max_coefficient": 96
+      },
+      "0314244": {
+        "bytes": 105234,
+        "nodes": 1610,
+        "leaves": 5423,
+        "terms": 44644,
+        "zero_constant_strict_leaves": 4466,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 23,
+        "max_coefficient": 1024
+      },
+      "0314424": {
+        "bytes": 98831,
+        "nodes": 1551,
+        "leaves": 5209,
+        "terms": 42253,
+        "zero_constant_strict_leaves": 4385,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 18,
+        "max_coefficient": 448
+      },
+      "0321444": {
+        "bytes": 53730,
+        "nodes": 935,
+        "leaves": 3139,
+        "terms": 22791,
+        "zero_constant_strict_leaves": 2731,
+        "weak_only_leaves": 0,
+        "max_terms": 14,
+        "max_depth": 12,
+        "max_coefficient": 112
+      },
+      "0324144": {
+        "bytes": 64247,
+        "nodes": 1099,
+        "leaves": 3519,
+        "terms": 27302,
+        "zero_constant_strict_leaves": 3008,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 18,
+        "max_coefficient": 640
+      },
+      "0324414": {
+        "bytes": 83011,
+        "nodes": 1337,
+        "leaves": 4439,
+        "terms": 35343,
+        "zero_constant_strict_leaves": 3736,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 20,
+        "max_coefficient": 768
+      },
+      "0341244": {
+        "bytes": 55759,
+        "nodes": 977,
+        "leaves": 3239,
+        "terms": 23647,
+        "zero_constant_strict_leaves": 2834,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 12,
+        "max_coefficient": 224
+      },
+      "0341424": {
+        "bytes": 130773,
+        "nodes": 1782,
+        "leaves": 6271,
+        "terms": 55111,
+        "zero_constant_strict_leaves": 5224,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 19,
+        "max_coefficient": 1152
+      },
+      "0342144": {
+        "bytes": 48355,
+        "nodes": 868,
+        "leaves": 2873,
+        "terms": 20423,
+        "zero_constant_strict_leaves": 2483,
+        "weak_only_leaves": 0,
+        "max_terms": 14,
+        "max_depth": 12,
+        "max_coefficient": 208
+      },
+      "0342414": {
+        "bytes": 83952,
+        "nodes": 1348,
+        "leaves": 4503,
+        "terms": 35631,
+        "zero_constant_strict_leaves": 3808,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 19,
+        "max_coefficient": 768
+      },
+      "0344124": {
+        "bytes": 37475,
+        "nodes": 706,
+        "leaves": 2255,
+        "terms": 15775,
+        "zero_constant_strict_leaves": 1948,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 12,
+        "max_coefficient": 128
+      },
+      "0344214": {
+        "bytes": 40503,
+        "nodes": 764,
+        "leaves": 2461,
+        "terms": 17026,
+        "zero_constant_strict_leaves": 2121,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 12,
+        "max_coefficient": 128
+      },
+      "0412344": {
+        "bytes": 52528,
+        "nodes": 952,
+        "leaves": 3117,
+        "terms": 22195,
+        "zero_constant_strict_leaves": 2710,
+        "weak_only_leaves": 0,
+        "max_terms": 14,
+        "max_depth": 13,
+        "max_coefficient": 96
+      },
+      "0412434": {
+        "bytes": 97236,
+        "nodes": 1464,
+        "leaves": 4949,
+        "terms": 41231,
+        "zero_constant_strict_leaves": 4129,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 18,
+        "max_coefficient": 896
+      },
+      "0413244": {
+        "bytes": 92942,
+        "nodes": 1473,
+        "leaves": 4907,
+        "terms": 39497,
+        "zero_constant_strict_leaves": 4083,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 20,
+        "max_coefficient": 672
+      },
+      "0413424": {
+        "bytes": 102759,
+        "nodes": 1600,
+        "leaves": 5323,
+        "terms": 43838,
+        "zero_constant_strict_leaves": 4426,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 19,
+        "max_coefficient": 448
+      },
+      "0414234": {
+        "bytes": 126827,
+        "nodes": 1833,
+        "leaves": 6263,
+        "terms": 53800,
+        "zero_constant_strict_leaves": 5031,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 20,
+        "max_coefficient": 960
+      },
+      "0414324": {
+        "bytes": 141793,
+        "nodes": 1995,
+        "leaves": 6867,
+        "terms": 60502,
+        "zero_constant_strict_leaves": 5535,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 19,
+        "max_coefficient": 1024
+      },
+      "0421344": {
+        "bytes": 52583,
+        "nodes": 927,
+        "leaves": 3099,
+        "terms": 22265,
+        "zero_constant_strict_leaves": 2700,
+        "weak_only_leaves": 0,
+        "max_terms": 14,
+        "max_depth": 12,
+        "max_coefficient": 144
+      },
+      "0421434": {
+        "bytes": 97425,
+        "nodes": 1431,
+        "leaves": 4933,
+        "terms": 41215,
+        "zero_constant_strict_leaves": 4030,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 20,
+        "max_coefficient": 768
+      },
+      "0423144": {
+        "bytes": 64121,
+        "nodes": 1096,
+        "leaves": 3537,
+        "terms": 27249,
+        "zero_constant_strict_leaves": 3011,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 18,
+        "max_coefficient": 640
+      },
+      "0431244": {
+        "bytes": 50920,
+        "nodes": 902,
+        "leaves": 2983,
+        "terms": 21574,
+        "zero_constant_strict_leaves": 2592,
+        "weak_only_leaves": 0,
+        "max_terms": 14,
+        "max_depth": 12,
+        "max_coefficient": 168
+      },
+      "0432144": {
+        "bytes": 44105,
+        "nodes": 810,
+        "leaves": 2639,
+        "terms": 18601,
+        "zero_constant_strict_leaves": 2291,
+        "weak_only_leaves": 0,
+        "max_terms": 14,
+        "max_depth": 13,
+        "max_coefficient": 160
+      }
+    }
+  },
+  "second": {
+    "path": "palettes/second.gz",
+    "sha256": "154bc2732d91493268d5524c2574b746483e003f9862216da2b597d57065622d",
+    "raw_sha256": "93931d3f3031f44175cf845411f45c542de164c3475c0f257ec76cd305dac0ed",
+    "count": 1,
+    "totals": {
+      "nodes": 1495,
+      "leaves": 4875,
+      "terms": 40324,
+      "zero_constant_strict_leaves": 147,
+      "weak_only_leaves": 0
+    },
+    "by_case": {
+      "0424134": {
+        "bytes": 96144,
+        "nodes": 1495,
+        "leaves": 4875,
+        "terms": 40324,
+        "zero_constant_strict_leaves": 147,
+        "weak_only_leaves": 0,
+        "max_terms": 15,
+        "max_depth": 21,
+        "max_coefficient": 1024
+      }
+    }
+  },
+  "unique": {
+    "path": "palettes/unique.gz",
+    "sha256": "50aa914cd384ef9d781caf24b77f41f539baad050a2cbbddc7f9b5712a054229",
+    "raw_sha256": "a831b7cbdbbd32db70ea4dd7c03a949e207842b7ce718effb0b3f044cc4ee9fe",
+    "count": 8,
+    "totals": {
+      "nodes": 13483,
+      "leaves": 44698,
+      "terms": 331822,
+      "zero_constant_strict_leaves": 2775,
+      "weak_only_leaves": 16548
+    },
+    "by_case": {
+      "0/-1": {
+        "bytes": 54140,
+        "nodes": 1048,
+        "leaves": 3051,
+        "terms": 22521,
+        "zero_constant_strict_leaves": 51,
+        "weak_only_leaves": 1845,
+        "max_terms": 15,
+        "max_depth": 16,
+        "max_coefficient": 768
+      },
+      "0/+1": {
+        "bytes": 172548,
+        "nodes": 2874,
+        "leaves": 10233,
+        "terms": 72545,
+        "zero_constant_strict_leaves": 331,
+        "weak_only_leaves": 4555,
+        "max_terms": 15,
+        "max_depth": 18,
+        "max_coefficient": 704
+      },
+      "1/-1": {
+        "bytes": 54291,
+        "nodes": 1069,
+        "leaves": 3117,
+        "terms": 22632,
+        "zero_constant_strict_leaves": 62,
+        "weak_only_leaves": 1874,
+        "max_terms": 15,
+        "max_depth": 16,
+        "max_coefficient": 768
+      },
+      "1/+1": {
+        "bytes": 88957,
+        "nodes": 1423,
+        "leaves": 4797,
+        "terms": 37755,
+        "zero_constant_strict_leaves": 1275,
+        "weak_only_leaves": 846,
+        "max_terms": 15,
+        "max_depth": 20,
+        "max_coefficient": 960
+      },
+      "2/-1": {
+        "bytes": 68152,
+        "nodes": 1266,
+        "leaves": 3873,
+        "terms": 28736,
+        "zero_constant_strict_leaves": 65,
+        "weak_only_leaves": 2357,
+        "max_terms": 15,
+        "max_depth": 17,
+        "max_coefficient": 640
+      },
+      "2/+1": {
+        "bytes": 137876,
+        "nodes": 2167,
+        "leaves": 7731,
+        "terms": 57965,
+        "zero_constant_strict_leaves": 303,
+        "weak_only_leaves": 1489,
+        "max_terms": 15,
+        "max_depth": 25,
+        "max_coefficient": 768
+      },
+      "3/-1": {
+        "bytes": 90294,
+        "nodes": 1688,
+        "leaves": 5213,
+        "terms": 38087,
+        "zero_constant_strict_leaves": 109,
+        "weak_only_leaves": 2903,
+        "max_terms": 15,
+        "max_depth": 16,
+        "max_coefficient": 512
+      },
+      "3/+1": {
+        "bytes": 121797,
+        "nodes": 1948,
+        "leaves": 6683,
+        "terms": 51581,
+        "zero_constant_strict_leaves": 579,
+        "weak_only_leaves": 679,
+        "max_terms": 15,
+        "max_depth": 21,
+        "max_coefficient": 768
+      }
+    }
+  },
+  "locus": {
+    "path": "palettes/locus.gz",
+    "sha256": "59cb678d69b231f596e861f02bcf50d4ed15f5b344fd4fb18b514f42c32c5b38",
+    "raw_sha256": "5e7304e898174546c8112387719157705de35419be53ef1629f7d3b1bed00c1a",
+    "count": 20,
+    "totals": {
+      "nodes": 42389,
+      "leaves": 147506,
+      "terms": 1109381,
+      "zero_constant_strict_leaves": 10087,
+      "weak_only_leaves": 55220
+    },
+    "by_case": {
+      "((), None, 2)": {
+        "bytes": 137529,
+        "nodes": 2181,
+        "leaves": 7629,
+        "terms": 58637,
+        "zero_constant_strict_leaves": 982,
+        "weak_only_leaves": 3403,
+        "max_terms": 15,
+        "max_depth": 22,
+        "max_coefficient": 576
+      },
+      "((), 2, 8)": {
+        "bytes": 342283,
+        "nodes": 5297,
+        "leaves": 18117,
+        "terms": 145756,
+        "zero_constant_strict_leaves": 521,
+        "weak_only_leaves": 6942,
+        "max_terms": 15,
+        "max_depth": 26,
+        "max_coefficient": 1152
+      },
+      "((), 8, None)": {
+        "bytes": 103113,
+        "nodes": 1850,
+        "leaves": 5525,
+        "terms": 43462,
+        "zero_constant_strict_leaves": 145,
+        "weak_only_leaves": 3038,
+        "max_terms": 15,
+        "max_depth": 17,
+        "max_coefficient": 832
+      },
+      "((2,), None, 8)": {
+        "bytes": 126214,
+        "nodes": 1945,
+        "leaves": 6947,
+        "terms": 53857,
+        "zero_constant_strict_leaves": 728,
+        "weak_only_leaves": 1917,
+        "max_terms": 15,
+        "max_depth": 33,
+        "max_coefficient": 480
+      },
+      "((2,), 8, None)": {
+        "bytes": 217212,
+        "nodes": 3322,
+        "leaves": 11959,
+        "terms": 92700,
+        "zero_constant_strict_leaves": 1045,
+        "weak_only_leaves": 5776,
+        "max_terms": 15,
+        "max_depth": 25,
+        "max_coefficient": 512
+      },
+      "((2, 8), None, 12)": {
+        "bytes": 54987,
+        "nodes": 927,
+        "leaves": 3235,
+        "terms": 23275,
+        "zero_constant_strict_leaves": 363,
+        "weak_only_leaves": 995,
+        "max_terms": 15,
+        "max_depth": 23,
+        "max_coefficient": 256
+      },
+      "((2, 8), 12, None)": {
+        "bytes": 119650,
+        "nodes": 1921,
+        "leaves": 7057,
+        "terms": 50724,
+        "zero_constant_strict_leaves": 735,
+        "weak_only_leaves": 3782,
+        "max_terms": 15,
+        "max_depth": 25,
+        "max_coefficient": 256
+      },
+      "((2, 8, 12), None, 16)": {
+        "bytes": 36096,
+        "nodes": 615,
+        "leaves": 2201,
+        "terms": 15218,
+        "zero_constant_strict_leaves": 118,
+        "weak_only_leaves": 704,
+        "max_terms": 14,
+        "max_depth": 22,
+        "max_coefficient": 128
+      },
+      "((2, 8, 12), 16, None)": {
+        "bytes": 55399,
+        "nodes": 966,
+        "leaves": 3339,
+        "terms": 23353,
+        "zero_constant_strict_leaves": 367,
+        "weak_only_leaves": 1754,
+        "max_terms": 14,
+        "max_depth": 23,
+        "max_coefficient": 96
+      },
+      "((8,), None, 10)": {
+        "bytes": 218015,
+        "nodes": 3387,
+        "leaves": 11959,
+        "terms": 92103,
+        "zero_constant_strict_leaves": 510,
+        "weak_only_leaves": 3569,
+        "max_terms": 15,
+        "max_depth": 27,
+        "max_coefficient": 384
+      },
+      "((8,), 10, 12)": {
+        "bytes": 474159,
+        "nodes": 7210,
+        "leaves": 26805,
+        "terms": 200096,
+        "zero_constant_strict_leaves": 1753,
+        "weak_only_leaves": 5987,
+        "max_terms": 15,
+        "max_depth": 29,
+        "max_coefficient": 512
+      },
+      "((8,), 12, None)": {
+        "bytes": 144607,
+        "nodes": 2486,
+        "leaves": 8375,
+        "terms": 61225,
+        "zero_constant_strict_leaves": 281,
+        "weak_only_leaves": 3875,
+        "max_terms": 15,
+        "max_depth": 21,
+        "max_coefficient": 320
+      },
+      "((8, 10), None, 12)": {
+        "bytes": 42435,
+        "nodes": 748,
+        "leaves": 2541,
+        "terms": 17904,
+        "zero_constant_strict_leaves": 287,
+        "weak_only_leaves": 606,
+        "max_terms": 14,
+        "max_depth": 22,
+        "max_coefficient": 128
+      },
+      "((8, 10), 12, None)": {
+        "bytes": 118615,
+        "nodes": 2192,
+        "leaves": 6771,
+        "terms": 50269,
+        "zero_constant_strict_leaves": 202,
+        "weak_only_leaves": 3053,
+        "max_terms": 15,
+        "max_depth": 20,
+        "max_coefficient": 256
+      },
+      "((8, 10, 12), None, 14)": {
+        "bytes": 35329,
+        "nodes": 609,
+        "leaves": 2103,
+        "terms": 14856,
+        "zero_constant_strict_leaves": 163,
+        "weak_only_leaves": 502,
+        "max_terms": 13,
+        "max_depth": 23,
+        "max_coefficient": 256
+      },
+      "((8, 10, 12), 14, None)": {
+        "bytes": 49819,
+        "nodes": 843,
+        "leaves": 2861,
+        "terms": 21168,
+        "zero_constant_strict_leaves": 197,
+        "weak_only_leaves": 1334,
+        "max_terms": 15,
+        "max_depth": 21,
+        "max_coefficient": 160
+      },
+      "((8, 12), None, 14)": {
+        "bytes": 98251,
+        "nodes": 1589,
+        "leaves": 5691,
+        "terms": 41324,
+        "zero_constant_strict_leaves": 707,
+        "weak_only_leaves": 1683,
+        "max_terms": 15,
+        "max_depth": 26,
+        "max_coefficient": 256
+      },
+      "((8, 12), 14, None)": {
+        "bytes": 87045,
+        "nodes": 1608,
+        "leaves": 5187,
+        "terms": 36717,
+        "zero_constant_strict_leaves": 433,
+        "weak_only_leaves": 2491,
+        "max_terms": 15,
+        "max_depth": 17,
+        "max_coefficient": 192
+      },
+      "((8, 12, 14), None, 16)": {
+        "bytes": 56108,
+        "nodes": 919,
+        "leaves": 3297,
+        "terms": 23656,
+        "zero_constant_strict_leaves": 219,
+        "weak_only_leaves": 883,
+        "max_terms": 14,
+        "max_depth": 26,
+        "max_coefficient": 128
+      },
+      "((8, 12, 14), 16, None)": {
+        "bytes": 101610,
+        "nodes": 1774,
+        "leaves": 5907,
+        "terms": 43081,
+        "zero_constant_strict_leaves": 331,
+        "weak_only_leaves": 2926,
+        "max_terms": 15,
+        "max_depth": 20,
+        "max_coefficient": 128
+      }
+    }
+  },
+  "ties": {
+    "0243414": [
+      [
+        1,
+        2,
+        1,
+        "0412434"
+      ],
+      [
+        2,
+        2,
+        1,
+        "0143424"
+      ],
+      [
+        3,
+        6,
+        5,
+        "0142434"
+      ],
+      [
+        4,
+        2,
+        1,
+        "0342414"
+      ],
+      [
+        5,
+        4,
+        3,
+        "0342414"
+      ],
+      [
+        6,
+        6,
+        5,
+        "0142434"
+      ],
+      [
+        7,
+        12,
+        10,
+        "0142434"
+      ],
+      [
+        8,
+        4,
+        3,
+        "0234414"
+      ],
+      [
+        9,
+        8,
+        7,
+        "0234414"
+      ],
+      [
+        10,
+        8,
+        7,
+        "0134424"
+      ],
+      [
+        11,
+        24,
+        23,
+        "0132444"
+      ],
+      [
+        12,
+        20,
+        19,
+        "0213444"
+      ],
+      [
+        13,
+        20,
+        19,
+        "0213444"
+      ],
+      [
+        14,
+        60,
+        58,
+        "0123444"
+      ],
+      [
+        15,
+        60,
+        58,
+        "0123444"
+      ]
+    ],
+    "0424134": [
+      [
+        1,
+        2,
+        1,
+        "0341424"
+      ],
+      [
+        2,
+        2,
+        1,
+        "0414234"
+      ],
+      [
+        3,
+        6,
+        5,
+        "0341424"
+      ],
+      [
+        4,
+        2,
+        1,
+        "0421434"
+      ],
+      [
+        5,
+        4,
+        3,
+        "0241434"
+      ],
+      [
+        6,
+        6,
+        5,
+        "0412434"
+      ],
+      [
+        7,
+        12,
+        10,
+        "0142434"
+      ],
+      [
+        8,
+        4,
+        3,
+        "0324144"
+      ],
+      [
+        9,
+        4,
+        3,
+        "0324144"
+      ],
+      [
+        10,
+        8,
+        7,
+        "0314244"
+      ],
+      [
+        11,
+        12,
+        11,
+        "0314244"
+      ],
+      [
+        12,
+        20,
+        19,
+        "0231444"
+      ],
+      [
+        13,
+        20,
+        19,
+        "0231444"
+      ],
+      [
+        14,
+        60,
+        58,
+        "0123444"
+      ],
+      [
+        15,
+        60,
+        58,
+        "0123444"
+      ]
+    ]
+  },
+  "examples": {
+    "0243414": {
+      "split": [
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "widths": [
+        8,
+        12,
+        18,
+        14,
+        18,
+        10,
+        18
+      ],
+      "target": [
+        19,
+        18
+      ],
+      "witness": [
+        "0001010",
+        [
+          19,
+          11,
+          7,
+          -1,
+          1,
+          -9,
+          -3,
+          -19
+        ]
+      ],
+      "optima": 18,
+      "counts": {
+        "19": 18,
+        "21": 1,
+        "23": 8,
+        "25": 5,
+        "27": 12,
+        "29": 9,
+        "31": 12,
+        "33": 11,
+        "35": 3,
+        "37": 11,
+        "39": 5,
+        "41": 8,
+        "43": 7,
+        "45": 5,
+        "47": 1,
+        "49": 4,
+        "51": 2,
+        "53": 2,
+        "55": 2,
+        "57": 1,
+        "61": 1
+      }
+    },
+    "0424134": {
+      "split": [
+        [
+          1,
+          1
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          3,
+          17
+        ]
+      ],
+      "widths": [
+        2,
+        20,
+        12,
+        20,
+        8,
+        16,
+        20
+      ],
+      "target": [
+        21,
+        20
+      ],
+      "witness": [
+        "0001000",
+        [
+          21,
+          19,
+          -11,
+          -15,
+          1,
+          -7,
+          -15,
+          -21
+        ]
+      ],
+      "optima": 19,
+      "counts": {
+        "21": 19,
+        "23": 11,
+        "25": 1,
+        "27": 1,
+        "29": 12,
+        "31": 8,
+        "33": 10,
+        "35": 6,
+        "37": 7,
+        "39": 3,
+        "41": 12,
+        "43": 8,
+        "45": 4,
+        "47": 2,
+        "49": 6,
+        "51": 4,
+        "53": 1,
+        "55": 1,
+        "57": 4,
+        "59": 2,
+        "61": 2,
+        "63": 2,
+        "65": 1,
+        "67": 1
+      }
+    }
+  }
+}

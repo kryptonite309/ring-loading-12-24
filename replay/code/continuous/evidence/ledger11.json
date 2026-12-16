@@ -1,0 +1,63 @@
+{
+  "all_closed": 14300414936,
+  "all_nodes": 2371066596,
+  "scope": "bookkeeping only",
+  "trees": {
+    "10": {
+      "closed": 287485123,
+      "depth": 37,
+      "edges": 341910540,
+      "nodes": 54425418,
+      "paths_sha256": "a9ad58084ca3490a92e186dc2937812a58a7398c6166b3f82ae24f0bdb5e0a2c",
+      "pivots": 778578303,
+      "root_edges": 3745,
+      "rows": 306,
+      "shard_sha256": "55d9ab5592d1e5351eb9d6bce0d77fbcad8260a0394bef80ca1695eef4747488",
+      "shards": 2367,
+      "source_sha256": "23b18ddbe4042282699957c522d536d2f9d1e1e938103f636c48577f81c67203",
+      "subtree_edges": 341906795
+    },
+    "11": {
+      "closed": 14004546293,
+      "depth": 47,
+      "edges": 16319338922,
+      "nodes": 2314792630,
+      "paths_sha256": "dbcf47ced4f595712e493f247f16fe7dcbbe7d5a2a049d05fccec16a8d3d1938",
+      "pivots": 39623338039,
+      "root_edges": 28126,
+      "rows": 418,
+      "shard_sha256": "882c01ac1201c3b0295b5464555cbfddd5df51c6fbee8c2bcfd039a6d43a3570",
+      "shards": 17570,
+      "source_sha256": "bea7c379d952dd57340690680656f7a7cf68f3a05190bbb77185615ac9f61161",
+      "subtree_edges": 16319310796
+    },
+    "8": {
+      "closed": 288725,
+      "depth": 20,
+      "edges": 364799,
+      "nodes": 76075,
+      "paths_sha256": "d5cbd277b4adf02be83280f9961bc7f12ee5ee44db6f90609ea0c43d959e6047",
+      "pivots": 699223,
+      "root_edges": 290,
+      "rows": 152,
+      "shard_sha256": "c780b87bf45983642c5600950cc5d9046c4c1870e075435d60d62ab0278aa1a2",
+      "shards": 192,
+      "source_sha256": "23b18ddbe4042282699957c522d536d2f9d1e1e938103f636c48577f81c67203",
+      "subtree_edges": 364509
+    },
+    "9": {
+      "closed": 8094795,
+      "depth": 29,
+      "edges": 9867267,
+      "nodes": 1772473,
+      "paths_sha256": "ca0ee28ca74d0818f01ca1ec4f35f76f0e4e941b3c007eaf1db754155a4a7e18",
+      "pivots": 21112957,
+      "root_edges": 1715,
+      "rows": 232,
+      "shard_sha256": "c8006f3817c8e6dae6992f81352aedb1095515f96e961114e8b654dbbe1970da",
+      "shards": 1083,
+      "source_sha256": "23b18ddbe4042282699957c522d536d2f9d1e1e938103f636c48577f81c67203",
+      "subtree_edges": 9865552
+    }
+  }
+}

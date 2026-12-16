@@ -1,0 +1,78 @@
+{
+  "lower": {
+    "10": {
+      "denominator": 10,
+      "minimizing_words": 88,
+      "minimum_numerator": 11,
+      "total_words": 1024,
+      "without_last_numerator": 11
+    },
+    "11": {
+      "denominator": 10,
+      "minimizing_words": 176,
+      "minimum_numerator": 11,
+      "total_words": 2048,
+      "without_last_numerator": 11
+    },
+    "8": {
+      "denominator": 10,
+      "minimizing_words": 22,
+      "minimum_numerator": 11,
+      "total_words": 256,
+      "without_last_numerator": 7
+    },
+    "9": {
+      "denominator": 10,
+      "minimizing_words": 44,
+      "minimum_numerator": 11,
+      "total_words": 512,
+      "without_last_numerator": 11
+    }
+  },
+  "upper_records": {
+    "10": {
+      "add": 648114704,
+      "depth": 37,
+      "leaves": 287485123,
+      "nodes": 54425418,
+      "paths_sha256": "a9ad58084ca3490a92e186dc2937812a58a7398c6166b3f82ae24f0bdb5e0a2c",
+      "pivots": 778578303,
+      "rows": 306,
+      "shard_sha256": "55d9ab5592d1e5351eb9d6bce0d77fbcad8260a0394bef80ca1695eef4747488",
+      "shards": 2367
+    },
+    "11": {
+      "add": 31285723080,
+      "depth": 47,
+      "leaves": 14004546293,
+      "nodes": 2314792630,
+      "paths_sha256": "dbcf47ced4f595712e493f247f16fe7dcbbe7d5a2a049d05fccec16a8d3d1938",
+      "pivots": 39623338039,
+      "rows": 418,
+      "shard_sha256": "882c01ac1201c3b0295b5464555cbfddd5df51c6fbee8c2bcfd039a6d43a3570",
+      "shards": 17570
+    },
+    "8": {
+      "add": 672994,
+      "depth": 20,
+      "leaves": 288725,
+      "nodes": 76075,
+      "paths_sha256": "d5cbd277b4adf02be83280f9961bc7f12ee5ee44db6f90609ea0c43d959e6047",
+      "pivots": 699223,
+      "rows": 152,
+      "shard_sha256": "c780b87bf45983642c5600950cc5d9046c4c1870e075435d60d62ab0278aa1a2",
+      "shards": 192
+    },
+    "9": {
+      "add": 18448148,
+      "depth": 29,
+      "leaves": 8094795,
+      "nodes": 1772473,
+      "paths_sha256": "ca0ee28ca74d0818f01ca1ec4f35f76f0e4e941b3c007eaf1db754155a4a7e18",
+      "pivots": 21112957,
+      "rows": 232,
+      "shard_sha256": "c8006f3817c8e6dae6992f81352aedb1095515f96e961114e8b654dbbe1970da",
+      "shards": 1083
+    }
+  }
+}

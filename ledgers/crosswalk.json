@@ -1,0 +1,80 @@
+{
+  "count": 224558,
+  "manuscript_sha256": "41c5c015d521fdc8d031ee6a9efc58114d56aa773fe384b6c998161e2ad23d8d",
+  "orders": {
+    "10": {
+      "counts": {
+        "branches": 54425418,
+        "leaves": 287485123,
+        "max_depth": 38,
+        "terms": 4180275667,
+        "zero_constant_leaves": 49395755
+      },
+      "manifest_sha256": "584402b33b62a26959db04bb04aee0eeb6d105ec199ed2e0abb432894dae5c5a",
+      "matched_sample_bytes": 505030,
+      "old_checker_sha256": "866b862eb4eb0b4ded72f2c53aa8c9aac645cc4a10de1823eaff26195342901f",
+      "old_solver_sha256": "c926a5b41e496c0ff8f8d54dcd2f1f5abbd6477305c5bb9bcb882b507a3aa463",
+      "prefixes": 2367,
+      "root_sha256": "4ca345683dbc46017aad153c2c7e72c38d596f5e8413aa28ab40383bfc8f4c7c",
+      "source_ledger_sha256": "0f7c4b4bb502bdf86846591710ecca4b8d4ee63c004ff2494cb76ef0d92983e3",
+      "stream_bytes": 10939501101,
+      "table_row": "10&$11/10$&$11/10$&54425418&287485123&4180275667\\\\"
+    },
+    "11": {
+      "counts": {
+        "branches": 2314792630,
+        "leaves": 14004546293,
+        "max_depth": 48,
+        "terms": 230209210381,
+        "zero_constant_leaves": 2424531799
+      },
+      "manifest_sha256": "06078ca71107e10dbdc15ec7e7e30cf00b132734b04ed31d335655b40265001f",
+      "matched_sample_bytes": 27521157,
+      "old_checker_sha256": "c49a7783b850acf4efada9e4fc020f0c47abf0bb473dbbb8004fce152d7122d9",
+      "old_solver_sha256": "d3b66d77f3be6072d811d3dd6e656a4a248b2ebb593f02de462943daafa78800",
+      "prefixes": 17570,
+      "root_sha256": "cf1444bf733be4ac5a75b54f36b83afd288f5b9e0a707fac89d4ba992c3e9503",
+      "source_ledger_sha256": "5877871dddd95b72f3e6a1d73d04b8a311e21c88246181eaec0184c436f40448",
+      "stream_bytes": 653653475243,
+      "table_row": "11&$11/10$&$11/10$&2314792630&14004546293&230209210381\\\\"
+    },
+    "12": {
+      "counts": {
+        "branches": 21327016279,
+        "leaves": 136741623055,
+        "max_depth": 52,
+        "terms": 2400500757981,
+        "zero_constant_leaves": 11024240785
+      },
+      "manifest_sha256": "1eeea264db283e12b99bc29756f5b9032df4efa0ce157a0a11714a0bc518f6a0",
+      "matched_sample_bytes": 315733229,
+      "old_checker_sha256": "944a7a3e62848b64afdcd165d4906670d51cd8ddb058678e6a0c7d5a828bb6f5",
+      "old_solver_sha256": "212a703d0516f9f3d26e8cf7e74046c1b98a3b2e66c5c90c546fa4deb9db8f1a",
+      "prefixes": 203538,
+      "root_sha256": "bbc1f412effb7854f7c2a6ef3a571c0cf1ac3ba9af509bfdcb3de9bae04dd4b2",
+      "source_ledger_sha256": "31c1f312146a5b3b1527d0badca079f01586b923fb09a3a5828927a5431e812c",
+      "stream_bytes": 6771517791690,
+      "table_row": "12&$45/40$&$11/10$&21327016279&136741623055&2400500757981\\\\"
+    },
+    "9": {
+      "counts": {
+        "branches": 1772473,
+        "leaves": 8094795,
+        "max_depth": 30,
+        "terms": 102623929,
+        "zero_constant_leaves": 1304213
+      },
+      "manifest_sha256": "706f6c19e11f6ff9f2d20df3aa5ed031fa0fe802cb6d6910f2e62389a18583ab",
+      "matched_sample_bytes": 147062,
+      "old_checker_sha256": "730d1f86cfaebf9288cdee1ffe5b765c92ed1e4f5d10195d0e5cc7b2cff7ceff",
+      "old_solver_sha256": "f91de59d8dcba056f5df74a156c18e1354cb6efed24a51f111df4adabbec8d55",
+      "prefixes": 1083,
+      "root_sha256": "1c60fdcc5bd4bb5669bb0dede9c48ed138673bd7248d106a91c1573382bdc05d",
+      "source_ledger_sha256": "bd0386c0ad70850a2b2e6d72c2ddd826c2f355c53f4739defab4505f1e62e6a6",
+      "stream_bytes": 244218009,
+      "table_row": "9&$11/10$&$11/10$&1772473&8094795&102623929\\\\"
+    }
+  },
+  "scope": "Prefix ledgers, solver and checker counts, table, stored top and two archived streams per order. No new reconstruction in this comparison.",
+  "supplement_sha256": "c24417bb41e22e1c82090356f65535c2af6ddd690baab051913fc7a6dc23cc71"
+}

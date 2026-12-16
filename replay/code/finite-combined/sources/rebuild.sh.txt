@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")"
+export LEAN_NUM_THREADS=2
+export LC_ALL=C.UTF-8
+launcher=$(realpath ../../../../checks-local/round42/lean/lean.sh)
+python3 -B build.py 6
+python3 -B build.py 7
+stage=$(mktemp -d .rebuild.XXXXXXXX)
+echo "Fresh build in $stage"
+mkdir -p "$stage/C95"
+cp ../graph-lean/C95/Routing.lean ../graph-lean/C95/RoutingFinite.lean "$stage/C95/"
+cp C95/*.lean "$stage/C95/"
+cd "$stage"
+bash "$launcher" C95/Routing.lean C95/RoutingFinite.lean \
+  C95/FiniteNormalize.lean C95/FiniteTurns.lean C95/FinitePadding.lean \
+  C95/FiniteCore.lean C95/FiniteBridge.lean \
+  C95/Cases6.lean C95/Instantiate6.lean C95/Replay6.lean C95/Finite6.lean \
+  C95/Cases7.lean C95/Instantiate7.lean C95/Replay7Part*.lean C95/Replay7.lean C95/Finite7.lean
+bash "$launcher" env lean --stdin <<'LEAN'
+module
+public import C95.Finite6
+public import C95.Finite7
+#check C95.Cert.sequenceSix
+#check C95.Cert.sequenceSeven
+#print axioms C95.Cert.sequenceSix
+#print axioms C95.Cert.sequenceSeven
+LEAN
+

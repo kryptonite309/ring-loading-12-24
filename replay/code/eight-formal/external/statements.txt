@@ -1,0 +1,41 @@
+theorem C95.Ring.sequence_eight_iff :
+  forall {c : Real},
+  Iff (C95.Ring.SequenceBoundAt (OfNat.ofNat 8) c) (LE.le (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) c) :=
+  _
+
+theorem C95.Ring.edge_sixteen_to_seventeen :
+  forall {n : Nat} {c : Real},
+  LE.le (OfNat.ofNat 16) n → LE.le n (OfNat.ofNat 17) → Iff (C95.Ring.EdgeBoundAt n c)
+    (LE.le (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) c) :=
+  _
+
+theorem C95.Ring.peak_sixteen_to_seventeen :
+  forall {n : Nat} {c : Real},
+  LE.le (OfNat.ofNat 16) n → LE.le n (OfNat.ofNat 17) → Iff (C95.Ring.PeakBoundAt n c)
+    (LE.le (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)) c) :=
+  _
+
+theorem C95.Ring.prefix_eight (u v : Fin (OfNat.ofNat 8) → Real)
+  (hu : (forall (i : Fin (OfNat.ofNat 8)), LE.le (OfNat.ofNat 0) (u i)))
+  (hv : (forall (i : Fin (OfNat.ofNat 8)), LE.le (OfNat.ofNat 0) (v i)))
+  (hcap : (forall (i : Fin (OfNat.ofNat 8)), LE.le (HAdd.hAdd (u i) (v i)) (OfNat.ofNat 1))) :
+  Exists
+    (fun (z : Fin (OfNat.ofNat 8) → Real) =>
+    And (forall (i : Fin (OfNat.ofNat 8)), Or (Eq (z i) (Neg.neg (u i))) (Eq (z i) (v i)))
+      (forall (k : Fin (OfNat.ofNat 9)),
+      LE.le
+        (abs
+          (HSub.hSub
+            (HMul.hMul (OfNat.ofNat 2)
+              (Finset.sum (Finset.filter (fun (i : Fin (OfNat.ofNat 8)) => LT.lt (Fin.val i) (Fin.val k)) Finset.univ)
+                (fun (i : Fin (OfNat.ofNat 8)) => z i)))
+            (Finset.sum Finset.univ (fun (i : Fin (OfNat.ofNat 8)) => z i))))
+        (HDiv.hDiv (OfNat.ofNat 11) (OfNat.ofNat 10)))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

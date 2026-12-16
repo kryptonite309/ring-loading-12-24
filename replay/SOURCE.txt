@@ -1,0 +1,24 @@
+Source and scope
+
+The computational files were taken from a fixed review archive.
+Original archive SHA-256
+2face8d43f45589abf667dbeea8d3427765dea7190e2b6917cd6c88937da03b5
+Original inventory SHA-256
+c60cf2ff929efd0b517ff7cabb4bfa2c0433b7d1d5be83f63a486296e2d4de74
+
+All files under code/ and the root verify.py retain their original
+paths relative to the archive root and their exact bytes. The build
+checked the original inventory, including omitted files, then compared
+the retained bytes again after extracting the supplement. For each
+unchanged file its digest in MANIFEST.sha256 is the original digest.
+SOURCE.txt, README.txt, FILES.txt and MANIFEST.sha256 are new.
+The complete manuscript and its PDF are excluded.
+
+The following files are complete, unchanged sections of the frozen
+LaTeX source. They supply comparison data for table_audit.py.
+They are ancillary inputs and may have unresolved cross-references.
+    paper/certification.tex
+    paper/orders.tex
+    paper/realizations.tex
+The comparison concerns these source sections only. Check any
+reformatted tables, new text and rendered pages separately.

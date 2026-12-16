@@ -1,0 +1,40 @@
+{
+  "binary_sha256": "3257e8f191fa52a7b6544f56035f9241ba340bf83b803b0b42aee6be55674a92",
+  "columns": [
+    "code",
+    "nodes",
+    "leaves",
+    "add",
+    "pivots",
+    "depth",
+    "rows"
+  ],
+  "command": [
+    "g++",
+    "-std=c++20",
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-mprefer-vector-width=512",
+    "-DCOUNT=12",
+    "compact.cpp",
+    "-o",
+    "run"
+  ],
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "depth": 6,
+  "options": [
+    "--num",
+    "45",
+    "--den",
+    "40",
+    "--slack",
+    "1",
+    "--contract",
+    "--strategy",
+    "1"
+  ],
+  "source_sha256": "ce06be600bfc92145dc1dd4ee9fca78c2b97c4694908aedbddd61cc92e08ab3f"
+}

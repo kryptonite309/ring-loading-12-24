@@ -1,0 +1,21 @@
+{
+  "ledger": "prefixes-10.jsonl.gz",
+  "stream_bytes": 10939501101,
+  "top": {
+    "branches": 541,
+    "frontier": 2367,
+    "leaves": 838,
+    "max_depth": 4,
+    "terms": 2844,
+    "zero_constant_leaves": 573
+  },
+  "top_sha256": "4ca345683dbc46017aad153c2c7e72c38d596f5e8413aa28ab40383bfc8f4c7c",
+  "totals": {
+    "branches": 54425418,
+    "leaves": 287485123,
+    "max_depth": 38,
+    "terms": 4180275667,
+    "zero_constant_leaves": 49395755
+  },
+  "uncompressed_sha256": "0f7c4b4bb502bdf86846591710ecca4b8d4ee63c004ff2494cb76ef0d92983e3"
+}

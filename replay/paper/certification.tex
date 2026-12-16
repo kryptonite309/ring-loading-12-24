@@ -1,0 +1,159 @@
+\section{Integer verification of the cover}\label{sec:certificate}
+
+The order of cases in this calculation is essential only where a
+shorter bound is used. For $m=6,7,8$ we apply no contraction.
+For $m=9,10,11$ we use the preceding bound with $\delta=0$.
+At $m=12$ the difference $9/8-11/10=1/40$ permits a stricter root.
+Take $P=45$, $Q=40$, $s=1$. The smallest side now exceeds one
+and any two consecutive widths sum to more than $42$ in scaled units.
+We describe the checks in sufficient detail to separate the
+mathematical inference from the search heuristic.
+
+\subsection{A certificate at a leaf}
+
+Each row on a path has the form $a_i^\top x+b_i<0$. A certificate
+is a nonempty list of active row indices and positive integers
+$\lambda_i$ such that
+\begin{equation}\label{eq:dual}
+         \sum_i\lambda_i a_i=0,\qquad
+         \sum_i\lambda_i b_i\ge0 .
+\end{equation}
+Adding the indicated strict inequalities gives a contradiction,
+including when the second expression vanishes. A subset of the
+rows suffices. In particular, a contradiction from only the first
+few comparisons in a child also certifies that entire child.
+
+\sect{Finding an identity}
+The search program introduces a common margin $h$, imposing
+$a_i^\top x+b_i+h\le0$. A point in an open cell admits a positive
+margin, by finiteness. The first row bounds the margin by $Q$.
+A floating-point linear program seeks a positive margin or a
+candidate dual vector. At a candidate point, a separate search
+selects a sign word whose score is small. For example, if the
+visited partial sums have extremes $l,H$, the score of any
+completion is at least $H-l$. This helps in selecting a word.
+An inaccurate selection can change the size of a tree. Coverage
+holds for any choice, by Proposition~\ref{prop:cover}.
+
+A proposed contradiction is checked by integer arithmetic on the
+original rows. A second process, described below, receives only the
+choice of words and the identities. Neither checking procedure needs
+a tolerance for near equality. If a search fails, exceeds a resource
+limit or supplies an unverifiable identity, it cannot certify the
+bound.
+
+\subsection{Reconstructing the tree}
+
+Number a word by the integer with bit $j-1$ equal to one when
+$\sigma_j=1$. At the root, enter the rows in~\eqref{eq:base} in
+display order, using the interleaved order $u_1,v_1,\ldots,u_m,v_m$
+for the comparisons with $u_1$. Insert any contraction rows by
+increasing index and then the one-turn rows by increasing word
+number. Row indices are zero based. Each child extends this list
+by its threshold row and its comparisons in increasing order of
+the other turn. Restore the original list on returning from a child.
+
+The checker reads a preorder stream with the following instructions.
+\begin{itemize}
+\item \texttt{B} followed by a word number. The checker computes
+the turns itself. For each turn it adds the entire list of child
+rows, checks exactly one subtree and backtracks.
+\item \texttt{L} followed by a positive count and that many pairs
+of row index and multiplier. Check~\eqref{eq:dual} using only
+currently active rows.
+\item \texttt{F} at a prescribed split depth in the initial pass.
+Record the sequence of words and child indices on the stack. This
+creates one obligation to check the indicated subtree.
+\end{itemize}
+The count after \texttt{L} uses one byte. Other integers use unsigned
+base $128$, low digits first, with the high bit marking continuation.
+The count is at most $2m+1$, a multiplier is at most $2^{39}$ and
+every absolute entry, including constants, is at most $45$. Thus
+each partial sum is bounded by $25\cdot 2^{39}\cdot45<2^{50}$,
+well within signed 64-bit arithmetic. The short verifier for the
+three smallest trees uses unbounded Python integers.
+
+The initial pass generates the list of obligations from the checker
+stack. A second pass rebuilds each specified system from the root
+and disallows any further \texttt{F}. The checker rejects a bad
+word, row, count, weight, identity or stream boundary. The driver
+requires every recorded obligation exactly once and accepts only
+completed processes. Thus a prefix length or a claimed child count
+from the searcher cannot erase an unvisited case.
+
+\begin{proposition}\label{prop:replay}
+An accepted run, with its stated shorter bounds, proves the upper
+bound for its length in Table~\ref{tab:run}.
+\end{proposition}
+\begin{proof}
+At a leaf, the reconstructed rows include every row used in
+\eqref{eq:dual}. At a branch, each possible highest turn has one
+verified subtree. Induction first proves infeasibility at every
+recorded obligation, then at the root, where these obligations
+replace the split instructions. Apply Proposition~\ref{prop:cover}.
+\end{proof}
+
+\begin{tabhere}
+\caption{Reconstructed trees. A term is a row used in a leaf identity,
+counted with repetitions. The root pass is included. The first three
+trees are also supplied in full as compressed streams.}
+\label{tab:run}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrcrrr@{}}
+\toprule
+$m$&$P/Q$&Shorter bound&Branches&Leaves&Terms\\
+\midrule
+6&$1/1$&---&395&1\,009&8\,032\\
+7&$19/18$&---&8\,168&25\,999&254\,723\\
+8&$11/10$&---&76\,075&288\,725&3\,185\,891\\
+9&$11/10$&$11/10$&1\,772\,473&8\,094\,795&102\,623\,929\\
+10&$11/10$&$11/10$&54\,425\,418&287\,485\,123&4\,180\,275\,667\\
+11&$11/10$&$11/10$&2\,314\,792\,630&14\,004\,546\,293&230\,209\,210\,381\\
+12&$45/40$&$11/10$&21\,327\,016\,279&136\,741\,623\,055&2\,400\,500\,757\,981\\
+\bottomrule
+\end{tabular}
+\end{tabhere}
+
+For lengths eight through twelve the two processes used split depths
+$3,4,4,5,6$, respectively. They agreed on all $192$, $1\,083$,
+$2\,367$, $17\,570$ and $203\,538$ prefix keys, on the branch and
+leaf counts for each key,
+and on the deepest level of each subtree after accounting for the
+leaf level. The counts are reproducibility checks. The proof
+requires the actual identities and branch coverage. For large runs
+the identities are checked in transit. Repeating the proof requires
+regeneration of the stream. Both passes use a common search program.
+The second checker reconstructs each list of inequalities from the
+sign words without using the search program's constraint arrays.
+
+For length eleven an initial attempt exhausted the capacity of $400$
+active rows. The reported calculation restarted from the root with
+space for $1\,152$ rows. Its maximum observed use was $418$.
+The earlier incomplete attempt contributes no leaves to the table.
+
+\sect{Checks of the row translation}
+For lengths eight through twelve, a separate program constructs the
+coefficient of each selected entry directly from its side of the cut
+and the sign at the turn. It compares these rows with the output of
+the checker's own routines for every possible word and choice of turn.
+This tests $302$ root rows and $271\,616$ child rows across
+$7\,936$ words and $44\,288$ turn choices. The comparison tests the
+translation of the formulas. It does not decide whether a tree closes.
+For each length a valid short stream was also modified in twelve ways,
+including removal of a subtree and alteration of a multiplier. The
+checker rejected all sixty modified streams.
+
+A separate Python reader uses an explicit stack and arbitrary precision
+integers. At each length from eight to twelve it verifies the complete
+tree down to the split, including early leaves. It reconstructs the
+ordered list of keys and sign words byte for byte. For an offline check
+below each split we also supply the two complete jobs selected by the
+smallest hashes of manifest lines, with the length and a fixed tag
+prepended. These ten jobs test the reader against actual subtrees.
+They cannot replace the full second pass.
+
+Proposition~\ref{prop:replay} gives the upper bounds in the
+sequence row of Theorem~\ref{thm:table} by increasing length, using
+monotonicity for lengths two to five and the one-pair calculation
+in Section~\ref{sec:routing}. Lemma~\ref{lem:cross} gives the network
+upper bounds. We next prove the matching lower bounds.

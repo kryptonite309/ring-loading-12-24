@@ -1,0 +1,32 @@
+{
+  "binary_sha256": "3168236017cb704a185ec81614f01bf04e903c3a57a648c0f5986c217eacdeaa",
+  "command": [
+    "g++",
+    "-std=c++20",
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-DCOUNT=9",
+    "search.cpp",
+    "-o",
+    "run"
+  ],
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "depth": 4,
+  "options": [
+    "--num",
+    "11",
+    "--den",
+    "10",
+    "--slack",
+    "0",
+    "--tie",
+    "0",
+    "--strategy",
+    "1",
+    "--contract"
+  ],
+  "source_sha256": "23b18ddbe4042282699957c522d536d2f9d1e1e938103f636c48577f81c67203"
+}

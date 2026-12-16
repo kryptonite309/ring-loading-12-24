@@ -1,0 +1,16 @@
+{
+  "checked": {
+    "continuous": 7,
+    "orders": 4,
+    "ties": 2,
+    "witnesses": 4,
+    "cells": 7,
+    "networks": 3,
+    "counts": 3,
+    "variants": 3,
+    "lists": 8,
+    "links": 12,
+    "demand_pairs": 143
+  },
+  "corruptions_rejected": 6
+}

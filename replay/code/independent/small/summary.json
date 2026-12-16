@@ -1,0 +1,26 @@
+[
+  {
+    "n": 6,
+    "upper": "1/1",
+    "nodes": 395,
+    "leaves": 1009,
+    "terms": 8032,
+    "raw_sha256": "3a6f3edc868b4804d7d20f3840ed9adefa43afbcaf78c277ef83d0cb4caec9dd"
+  },
+  {
+    "n": 7,
+    "upper": "19/18",
+    "nodes": 8168,
+    "leaves": 25999,
+    "terms": 254723,
+    "raw_sha256": "37e85d711b6a58d630116b6e9976d8b21588f0f498d4ad43ca9e48db7e040758"
+  },
+  {
+    "n": 8,
+    "upper": "11/10",
+    "nodes": 76075,
+    "leaves": 288725,
+    "terms": 3185891,
+    "raw_sha256": "946992ac3d2a4264b53c76f28fc6c765e6a18b3a2a6b4cd6bab9311fd3279235"
+  }
+]

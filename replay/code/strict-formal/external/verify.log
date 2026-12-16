@@ -1,0 +1,50 @@
+C95.Cert.Strict.open_witness {m : ℕ} {c : ℝ} (hm : 3 ≤ m) (bad : ¬C95.Ring.SequenceBoundAt m c) :
+  ∃ x, C95.Cert.Strict.Inside hm x ∧ C95.Cert.Hard c x.1 x.2 ∧ C95.Cert.Strict.Wins hm c x
+'C95.Cert.Strict.open_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.contraction {n : ℕ} {B δ : ℝ} {u v : Fin (n + 2) → ℝ} (short : C95.Ring.SequenceBoundAt (n + 1) B)
+  (δ0 : 0 ≤ δ) (hu : ∀ (i : Fin (n + 2)), 0 ≤ u i) (hv : ∀ (i : Fin (n + 2)), 0 ≤ v i)
+  (cap : ∀ (i : Fin (n + 2)), u i + v i ≤ 1) (bad : C95.Cert.Hard (B + δ) u v) (a b : Fin (n + 2))
+  (adj : ↑b = if ↑a + 1 < n + 2 then ↑a + 1 else 0) : δ < u a ∧ δ < v a ∧ 1 + 2 * δ < u a + v a + (u b + v b)
+'C95.Cert.Strict.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.strict_witness {n : ℕ} {B δ : ℝ} (hm : 3 ≤ n + 2) (short : C95.Ring.SequenceBoundAt (n + 1) B)
+  (δ0 : 0 ≤ δ) (bad : ¬C95.Ring.SequenceBoundAt (n + 2) (B + δ)) :
+  ∃ x, C95.Cert.Strict.Inside hm x ∧ C95.Cert.Strict.Tight δ x ∧ C95.Cert.Strict.Wins hm (B + δ) x
+'C95.Cert.Strict.strict_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.dual_sound {k d : ℕ} {r : Fin k → C95.Cert.Strict.Row d} {w : Fin k → ℤ}
+  (cert : C95.Cert.Strict.Dual r w) (x : Fin d → ℝ) (h : ∀ (i : Fin k), C95.Cert.Strict.value (r i) x < 0) : False
+'C95.Cert.Strict.dual_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.cover_sound {m : ℕ} {T : ℝ} {hm : 3 ≤ m} {P : C95.Cert.Strict.Point m → Prop}
+  (h : C95.Cert.Strict.Cover hm T P) (x : C95.Cert.Strict.Point m) : P x → C95.Cert.Strict.Wins hm T x → False
+'C95.Cert.Strict.cover_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.from_plain {m : ℕ} {T : ℝ} {hm : 3 ≤ m}
+  (h : C95.Cert.Strict.Cover hm T fun x => C95.Cert.Strict.Inside hm x ∧ C95.Cert.Strict.Enter hm T x) :
+  C95.Ring.SequenceBoundAt m T
+'C95.Cert.Strict.from_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.from_short {n : ℕ} {T B δ : ℝ} {hm : 3 ≤ n + 2} (short : C95.Ring.SequenceBoundAt (n + 1) B)
+  (δ0 : 0 ≤ δ) (step : T = B + δ) (h : C95.Cert.Strict.Certified n hm T δ) : C95.Ring.SequenceBoundAt (n + 2) T
+'C95.Cert.Strict.from_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.through_eleven (eight : C95.Ring.SequenceBoundAt 8 (11 / 10))
+  (nine : C95.Cert.Strict.Certified 7 C95.Cert.Strict.through_eleven._proof_1 (11 / 10) 0)
+  (ten : C95.Cert.Strict.Certified 8 C95.Cert.Strict.through_eleven._proof_2 (11 / 10) 0)
+  (eleven : C95.Cert.Strict.Certified 9 C95.Cert.Strict.through_eleven._proof_3 (11 / 10) 0) :
+  C95.Ring.SequenceBoundAt 11 (11 / 10)
+'C95.Cert.Strict.through_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.through_twelve (eleven : C95.Ring.SequenceBoundAt 11 (11 / 10))
+  (twelve : C95.Cert.Strict.Certified 10 C95.Cert.Strict.through_twelve._proof_1 (45 / 40) (1 / 40)) :
+  C95.Ring.SequenceBoundAt 12 (9 / 8)
+'C95.Cert.Strict.through_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.obstruction (e : C95.Ring.SequenceBoundAt 11 (11 / 10)) :
+  (∀ m < 12, C95.Ring.SequenceBoundAt m (11 / 10)) ∧
+    (∀ n < 24, C95.Ring.EdgeBoundAt n (11 / 10)) ∧
+      (∀ c < 9 / 8, ¬C95.Ring.SequenceBoundAt 12 c) ∧ (∀ c < 9 / 8, ¬C95.Ring.PeakBoundAt 24 c) ∧ 11 / 10 < 9 / 8
+'C95.Cert.Strict.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.first_plateau (e : C95.Ring.SequenceBoundAt 11 (11 / 10)) (c : ℝ) :
+  (∀ (m : ℕ), 8 ≤ m → m ≤ 11 → (C95.Ring.SequenceBoundAt m c ↔ 11 / 10 ≤ c)) ∧
+    (∀ (n : ℕ), 16 ≤ n → n ≤ 23 → (C95.Ring.EdgeBoundAt n c ↔ 11 / 10 ≤ c)) ∧
+      ∀ (n : ℕ), 16 ≤ n → n ≤ 23 → (C95.Ring.PeakBoundAt n c ↔ 11 / 10 ≤ c)
+'C95.Cert.Strict.first_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+C95.Cert.Strict.second_plateau (t : C95.Ring.SequenceBoundAt 12 (9 / 8)) (c : ℝ) :
+  (C95.Ring.SequenceBoundAt 12 c ↔ 9 / 8 ≤ c) ∧
+    (∀ (n : ℕ), 24 ≤ n → n ≤ 25 → (C95.Ring.EdgeBoundAt n c ↔ 9 / 8 ≤ c)) ∧
+      ∀ (n : ℕ), 24 ≤ n → n ≤ 25 → (C95.Ring.PeakBoundAt n c ↔ 9 / 8 ≤ c)
+'C95.Cert.Strict.second_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]

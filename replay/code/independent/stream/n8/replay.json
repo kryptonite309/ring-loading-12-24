@@ -1,0 +1,20 @@
+{
+  "branches": 76075,
+  "complete": true,
+  "journal_sha256": "5f449552707890d3c1e54ef111ab4fc19919b813e2cc52f6a1aefaf4e781a669",
+  "leaves": 288725,
+  "manifest_sha256": "d07d86ff56a980967db5fdd502d192cd882f600c53b905339234b303e9407f8a",
+  "max_depth": 21,
+  "n": 8,
+  "required": 192,
+  "root": {
+    "branches": 52,
+    "frontier": 192,
+    "leaves": 47,
+    "max_depth": 3,
+    "terms": 163
+  },
+  "setup_sha256": "10cf1c2e2088091fbb4a2d6aff527b896d59e376502e83b1e0c03390f9c7d76a",
+  "terms": 3185891,
+  "verified": 192
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "n": 8,
+    "root_rows": 42,
+    "words": 256,
+    "turn_counts": {
+      "1": 16,
+      "3": 112,
+      "5": 112,
+      "7": 16
+    },
+    "actions": 1024,
+    "child_rows": 4608,
+    "checker_sha256": "55d7f0125f1b51e729b291f3d37810f883d9e59f25825668984daea572e866bf",
+    "output_sha256": "2e7b4ff77d8e144aab65aace861b3380a0bef2c68bc0ff917c5509c54eaf92e3"
+  },
+  {
+    "n": 9,
+    "root_rows": 56,
+    "words": 512,
+    "turn_counts": {
+      "1": 18,
+      "3": 168,
+      "5": 252,
+      "7": 72,
+      "9": 2
+    },
+    "actions": 2304,
+    "child_rows": 11520,
+    "checker_sha256": "55d7f0125f1b51e729b291f3d37810f883d9e59f25825668984daea572e866bf",
+    "output_sha256": "022fb0e4399ce1d9ac34f1bc279fb2bb36d66b4073815ef84b58fd1f1c34986d"
+  },
+  {
+    "n": 10,
+    "root_rows": 62,
+    "words": 1024,
+    "turn_counts": {
+      "1": 20,
+      "3": 240,
+      "5": 504,
+      "7": 240,
+      "9": 20
+    },
+    "actions": 5120,
+    "child_rows": 28160,
+    "checker_sha256": "55d7f0125f1b51e729b291f3d37810f883d9e59f25825668984daea572e866bf",
+    "output_sha256": "f4e0c8b48c65659ec396c895aab192a3a7684f1889b580b19fb9a425db2be305"
+  },
+  {
+    "n": 11,
+    "root_rows": 68,
+    "words": 2048,
+    "turn_counts": {
+      "1": 22,
+      "3": 330,
+      "5": 924,
+      "7": 660,
+      "9": 110,
+      "11": 2
+    },
+    "actions": 11264,
+    "child_rows": 67584,
+    "checker_sha256": "55d7f0125f1b51e729b291f3d37810f883d9e59f25825668984daea572e866bf",
+    "output_sha256": "ac80421a03a39f14838093797e486226613442deed0565f8c827ef6205d240c6"
+  },
+  {
+    "n": 12,
+    "root_rows": 74,
+    "words": 4096,
+    "turn_counts": {
+      "1": 24,
+      "3": 440,
+      "5": 1584,
+      "7": 1584,
+      "9": 440,
+      "11": 24
+    },
+    "actions": 24576,
+    "child_rows": 159744,
+    "checker_sha256": "dcd66c80ef922510c88d80eef53ce9cd038ce1af5915161686e74d70e582d2e8",
+    "output_sha256": "83d21685acf90aa9eade363f47a10dde7cd4ca0da15bf45ccc127f0d4dbcf80c"
+  }
+]

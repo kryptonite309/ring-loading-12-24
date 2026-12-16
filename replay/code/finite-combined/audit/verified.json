@@ -1,0 +1,471 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "threads": 1,
+  "seconds": 405.87,
+  "input_count": 52,
+  "input_manifest": "b3075f16243e0ccd2c51f3d8506301f0e3d4ac659b9907ced6618d5750ed55c4",
+  "regenerated": [
+    "Cases6.lean",
+    "Cases7.lean",
+    "Count14.lean",
+    "Count16.lean",
+    "Count24.lean",
+    "Graph14.lean",
+    "Graph16.lean",
+    "Graph24.lean",
+    "Instantiate6.lean",
+    "Instantiate7.lean",
+    "Replay6.lean",
+    "Replay7.lean",
+    "Replay7Part00.lean",
+    "Replay7Part01.lean",
+    "Replay7Part02.lean",
+    "Replay7Part03.lean",
+    "Replay7Part04.lean",
+    "Replay7Part05.lean",
+    "Replay7Part06.lean",
+    "Replay7Part07.lean"
+  ],
+  "modules": 39,
+  "module_seconds": {
+    "C95.Routing": 2.75,
+    "C95.RoutingFinite": 3.03,
+    "C95.FinitePadding": 1.08,
+    "C95.PairTree": 1.38,
+    "C95.Graph14": 1.42,
+    "C95.Graph16": 1.36,
+    "C95.Graph24": 1.81,
+    "C95.RealLoads": 2.09,
+    "C95.GraphOptima": 1.21,
+    "C95.Signed": 2.04,
+    "C95.Diameters": 2.63,
+    "C95.CountTree": 1.31,
+    "C95.Count14": 1.4,
+    "C95.Count16": 1.43,
+    "C95.Count24": 2.5,
+    "C95.GraphLower": 1.14,
+    "C95.FiniteNetwork": 1.68,
+    "C95.FiniteCore": 2.29,
+    "C95.FiniteNormalize": 3.27,
+    "C95.FiniteTurns": 1.76,
+    "C95.FiniteBridge": 1.93,
+    "C95.Cases6": 2.45,
+    "C95.Instantiate6": 5.67,
+    "C95.Replay6": 10.39,
+    "C95.Finite6": 1.1,
+    "C95.Cases7": 7.49,
+    "C95.Instantiate7": 10.65,
+    "C95.Replay7Part00": 39.15,
+    "C95.Replay7Part01": 35.99,
+    "C95.Replay7Part02": 36.12,
+    "C95.Replay7Part03": 35.82,
+    "C95.Replay7Part04": 31.07,
+    "C95.Replay7Part05": 33.02,
+    "C95.Replay7Part06": 36.45,
+    "C95.Replay7Part07": 33.95,
+    "C95.Replay7": 35.81,
+    "C95.Finite7": 1.18,
+    "C95.FiniteMain": 1.57,
+    "C95": 1.31
+  },
+  "theorem_count": 86,
+  "axioms": {
+    "C95.Ring.Lower.Tree.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Tree.tally_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Signed.reject_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Signed.real_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.normalized_flows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.split_normalization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.every_signing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.integral_minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.fractional_minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.achieved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.maximum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.realization24": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.rounding_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.sequence_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.both_lower_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.every_choice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.valid": [
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.fractional": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.tight_pair": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.recorded": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.aligned": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.denied": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.attained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.sequence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.exact_peaks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.optimal_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph14.gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.every_choice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.valid": [
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.fractional": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.tight_pair": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.recorded": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.aligned": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.denied": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.attained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.sequence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.exact_peaks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.optimal_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph16.gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.every_choice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.valid": [
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.fractional": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.tight_pair": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.recorded": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.aligned": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.denied": [
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.attained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.sequence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.exact_peaks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.optimal_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.Lower.Graph24.gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.normalize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.bad_turn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.Test.single": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.Test.several": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.sequence_of_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.Size6.instantiate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.Size6.impossible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.Size7.instantiate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.Size7.impossible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.sequenceSix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Cert.sequenceSeven": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.roundRouting": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.roundRoutingOfLength": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.SequenceBoundAt.shorten": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.SequenceBoundAt.edges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.EdgeBoundAt.peak": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.PeakBoundAt.shorten": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.PeakBoundAt.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.PeakBoundAt.unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.PeakBoundAt.fourteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.PeakBoundAt.sixteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.PeakBoundAt.twentyFour": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.edges_through_thirteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.edges_through_fifteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.peak_four_to_thirteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.peak_fourteen_to_fifteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.sequence_six_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.sequence_seven_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.peak_boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "C95.Ring.edge_boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

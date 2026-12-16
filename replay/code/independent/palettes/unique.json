@@ -1,0 +1,85 @@
+{
+  "order": "0243414",
+  "raw_sha256": "a831b7cbdbbd32db70ea4dd7c03a949e207842b7ce718effb0b3f044cc4ee9fe",
+  "tests": [
+    [
+      0,
+      -1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      -1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "rows": [
+    {
+      "nodes": 1048,
+      "leaves": 3051,
+      "terms": 22521
+    },
+    {
+      "nodes": 2874,
+      "leaves": 10233,
+      "terms": 72545
+    },
+    {
+      "nodes": 1069,
+      "leaves": 3117,
+      "terms": 22632
+    },
+    {
+      "nodes": 1423,
+      "leaves": 4797,
+      "terms": 37755
+    },
+    {
+      "nodes": 1266,
+      "leaves": 3873,
+      "terms": 28736
+    },
+    {
+      "nodes": 2167,
+      "leaves": 7731,
+      "terms": 57965
+    },
+    {
+      "nodes": 1688,
+      "leaves": 5213,
+      "terms": 38087
+    },
+    {
+      "nodes": 1948,
+      "leaves": 6683,
+      "terms": 51581
+    }
+  ],
+  "totals": {
+    "nodes": 13483,
+    "leaves": 44698,
+    "terms": 331822
+  }
+}

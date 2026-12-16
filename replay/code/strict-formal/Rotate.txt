@@ -1,0 +1,28 @@
+
+namespace C95.Cert.Strict
+
+/-- Put the two specified consecutive pairs first. The first pair is not
+interchanged. Only the width of the second is needed at a wraparound. -/
+theorem to_front {n : ℕ} {c : ℝ} {u v : Fin (n+2) → ℝ}
+    (hu : ∀ i, 0 ≤ u i) (hv : ∀ i, 0 ≤ v i) (cap : ∀ i, u i + v i ≤ 1)
+    (bad : Hard c u v) (a b : Fin (n+2))
+    (adj : b.val = if a.val+1 < n+2 then a.val+1 else 0) :
+    ∃ x y : Fin (n+2) → ℝ, (∀ i, 0 ≤ x i) ∧ (∀ i, 0 ≤ y i) ∧
+      (∀ i, x i + y i ≤ 1) ∧ Hard c x y ∧ x 0 = u a ∧ y 0 = v a ∧
+      x (Fin.succ 0) + y (Fin.succ 0) = u b + v b := by
+  have h : Failure c u v := ⟨hu,hv,cap,bad⟩
+  have zero : atOrigin a a = 0 := by
+    apply Fin.ext
+    change (if a.val < a.val then a.val+(n+2)-a.val else a.val-a.val) = 0
+    simp
+  have one : atOrigin a b = Fin.succ 0 := by
+    apply Fin.ext
+    change (if b.val < a.val then b.val+(n+2)-a.val else b.val-a.val) = 1
+    split_ifs at * <;> omega
+  have z := h.rotate a
+  refine ⟨_,_,z.left,z.right,z.cap,z.hard,?_,?_,?_⟩
+  · rw [← zero, side_apply, ite_eq_right (lt_irrefl a.val)]
+  · rw [← zero, side_apply, ite_eq_right (lt_irrefl a.val)]
+  · rw [← one, sides_add]
+
+end C95.Cert.Strict

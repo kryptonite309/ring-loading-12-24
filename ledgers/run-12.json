@@ -1,0 +1,23 @@
+{
+  "ledger": "prefixes-12.tsv.gz",
+  "stream_bytes": 6771517791690,
+  "top": {
+    "branches": 44363,
+    "bytes": 1478700,
+    "frontier": 203538,
+    "leaves": 102117,
+    "max_depth": 6,
+    "sha256": "bbc1f412effb7854f7c2a6ef3a571c0cf1ac3ba9af509bfdcb3de9bae04dd4b2",
+    "terms": 461324,
+    "zero_constant_leaves": 52459
+  },
+  "top_sha256": "bbc1f412effb7854f7c2a6ef3a571c0cf1ac3ba9af509bfdcb3de9bae04dd4b2",
+  "totals": {
+    "branches": 21327016279,
+    "leaves": 136741623055,
+    "max_depth": 52,
+    "terms": 2400500757981,
+    "zero_constant_leaves": 11024240785
+  },
+  "uncompressed_sha256": "31c1f312146a5b3b1527d0badca079f01586b923fb09a3a5828927a5431e812c"
+}

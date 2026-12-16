@@ -1,0 +1,56 @@
+{
+  "manifest": "50cceaa57f1dd10d015c821faf7ae7c8dfd0a9a7cd0ae2317cdc8a2576e297d3",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "checker": "nanoda_bin 0.4.17",
+  "tool_sha256": {
+    "leanexport": "8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5",
+    "nanoda_bin": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "kernel_replay": true,
+  "entry": "C95",
+  "roots": [
+    "C95.Ring.sequence_eight_iff",
+    "C95.Ring.edge_sixteen_to_seventeen",
+    "C95.Ring.peak_sixteen_to_seventeen",
+    "C95.Ring.prefix_eight"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "export_meta": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "version": "4.36.0"
+    }
+  },
+  "lines": 23094023,
+  "bytes": 1276859381,
+  "export_sha256": "15a3992473ebdbb7e2c6f0c0970163a2db7dd7735dcd0f144a3c85961ae08cbc",
+  "declarations": 23101,
+  "statements_sha256": "d5ec4b463cfaf9bc58e30dcafce6d76a9c269754172d95f0ba206a2ec9c60684",
+  "negative_controls": {
+    "last_theorem_id": 1910208,
+    "before": 21161455,
+    "after": 21159472,
+    "forbidden": {
+      "status": 1,
+      "diagnostic": "unpermitted axiom \"propext\""
+    },
+    "incorrect": {
+      "status": 101,
+      "diagnostic": "assertion failed: self.def_eq(u, v)"
+    }
+  },
+  "checker_config_sha256": "fdb09ca6feecaf4b16c0e0e6f4844b8e62eede6465075c375c3ca3f230fbbf7a",
+  "replay_sha256": "72eab55fdd83bfcbd03a33b766f7f6da241462cf0ee674d39be9082506569a68"
+}

@@ -1,0 +1,13 @@
+{
+  "n": 9,
+  "branches": 1772473,
+  "leaves": 8094795,
+  "terms": 102623929,
+  "max_depth": 30,
+  "verified": 1083,
+  "manifest_sha256": "706f6c19e11f6ff9f2d20df3aa5ed031fa0fe802cb6d6910f2e62389a18583ab",
+  "source": "23b18ddbe4042282699957c522d536d2f9d1e1e938103f636c48577f81c67203",
+  "tree_agrees_on_every_prefix": true,
+  "internal": "d3abe3d8f2ba0103449b6f286b83de37dda9e97ee1a07c4bfac301f2dbd883c2",
+  "stream": "b7dc378cd98d744b9cb02346345e8a8275243948dcde9122e3cff227ccca4a00"
+}
