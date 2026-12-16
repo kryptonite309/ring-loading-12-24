@@ -18,10 +18,10 @@ For pairs $(u_j,v_j)$ of nonnegative reals with $u_j+v_j\le 1$, choose $z_j\in\l
 
 We minimize the number of vertices. We make no minimality claim about the 21 demands. A separate length-twelve upper bound gives the last column of Theorem 1.
 
-| Number of pairs $m$ | $1$ | $2$–$6$ | $7$ | $8$–$11$ | $12$ |
+| Number of pairs $m$ | $1$ | $2\text{–}6$ | $7$ | $8\text{–}11$ | $12$ |
 |---|---:|---:|---:|---:|---:|
 | Worst sequence score $C_m$ | $1/2$ | $1$ | $19/18$ | $11/10$ | $9/8$ |
-| Number of vertices $n$ | $3$ | $4$–$13$ | $14$–$15$ | $16$–$23$ | $24$–$25$ |
+| Number of vertices $n$ | $3$ | $4\text{–}13$ | $14\text{–}15$ | $16\text{–}23$ | $24\text{–}25$ |
 | Worst ring gap $B_n$ | $1/2$ | $1$ | $19/18$ | $11/10$ | $9/8$ |
 
 ## Check both examples
